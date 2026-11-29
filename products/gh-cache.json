@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:01:31.944709+00:00",
+  "generatedAt": "2026-11-29T00:43:48.165576+00:00",
   "repos": {
     "guptaprakhariitr/vigil": {
       "pushed_at": "2026-06-27T07:27:57Z",
@@ -48,7 +48,7 @@
     },
     "guptaprakhariitr/glaze": {
       "pushed_at": "2026-06-24T04:47:21Z",
-      "stars": 4,
+      "stars": 5,
       "language": "Swift",
       "license": "AGPL-3.0",
       "release": {
