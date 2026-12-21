@@ -40,9 +40,9 @@ the InSnaps team publishes a small amount of its own reporting at \
 https://insnaps.app/news/ — original stories on companies, launches and events, \
 each one citing its sources. Nothing in the app's feed is written by InSnaps.
 - Pricing: free tier ($0 — personalized feed, all 32 topic domains, conflict \
-map, 15 articles a day on iPhone and Android, 20 on iPad, 30 on Mac, 5 article \
-listens a day). InSnaps Pro (monthly or yearly, plus a lifetime option in the \
-app): unlimited reading, no ads, cross-device sync, unlimited article audio. \
+map, 10 articles a day on iPhone and Android, 15 on iPad, 20 on Mac, 10 \
+narrated stories a day, 10 saved articles). InSnaps Pro (monthly or yearly, plus a lifetime option in the \
+app): unlimited reading, no ads, unlimited article audio, up to 200 saved articles. \
 Monthly and yearly start with a 1-week free trial for eligible new \
 subscribers. US price $2.99/month; the stores show local prices. Details: \
 https://insnaps.app/pro/
