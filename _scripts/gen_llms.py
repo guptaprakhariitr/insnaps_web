@@ -39,9 +39,13 @@ reporting from existing outlets and links out to the original article. Separatel
 the InSnaps team publishes a small amount of its own reporting at \
 https://insnaps.app/news/ — original stories on companies, launches and events, \
 each one citing its sources. Nothing in the app's feed is written by InSnaps.
-- Pricing: free tier ($0 — personalized feed, conflict map, monthly swipe \
-allowance). InSnaps Pro: $2.99/month, $24.99/year, or $149.99 lifetime — \
-unlimited swipes, ad-free, cross-device sync, unlimited article audio.
+- Pricing: free tier ($0 — personalized feed, all 32 topic domains, conflict \
+map, 15 articles a day on iPhone and Android, 20 on iPad, 30 on Mac, 5 article \
+listens a day). InSnaps Pro (monthly or yearly, plus a lifetime option in the \
+app): unlimited reading, no ads, cross-device sync, unlimited article audio. \
+Monthly and yearly start with a 1-week free trial for eligible new \
+subscribers. US price $2.99/month; the stores show local prices. Details: \
+https://insnaps.app/pro/
 - Platforms: iPhone, iPad, Mac (App Store), Android (Google Play).
 - Location: you pick a city explicitly. There is no silent background location \
 tracking, and the choice is changeable at any time.
@@ -83,6 +87,7 @@ def main():
         ("/answers/", "direct answers to common questions about news apps and coverage"),
         ("/blog/", "long-form writing on local news, coverage and news formats"),
         ("/news/", "original InSnaps reporting on companies, launches and events, with sources cited"),
+        ("/pro/", "what is free, what Pro adds, free trial, cancelling"),
         ("/support/", "help and contact"),
         ("/privacy/", "privacy policy"),
     ]:

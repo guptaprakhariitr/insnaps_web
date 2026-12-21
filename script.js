@@ -1,8 +1,6 @@
 (function () {
   'use strict';
 
-  var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN';
-  var APP_STORE = 'https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049';
 
   // ========================================
   // RSS FEED CONFIGURATION — Google News
@@ -150,25 +148,13 @@
   }
 
   // ========================================
-  // PLATFORM-AWARE DOWNLOAD MODAL
+  // DOWNLOAD MODAL
   // ========================================
+  // store.js opens it: .dl-btn sends iPhone/iPad/Mac to the App Store,
+  // Android to Google Play, and opens this modal on other desktops.
   var modal = document.getElementById('downloadModal');
   var modalClose = document.getElementById('modalClose');
   var modalOverlay = document.getElementById('modalOverlay');
-
-  function showDownloadModal() {
-    if (!modal) return;
-    if (isAndroid) {
-      window.open(PLAY_STORE, '_blank');
-      return;
-    }
-    if (isIOS || isMac) {
-      window.open(APP_STORE, '_blank');
-      return;
-    }
-    modal.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
 
   function hideModal() {
     if (!modal) return;
@@ -178,23 +164,6 @@
 
   if (modalClose) modalClose.addEventListener('click', hideModal);
   if (modalOverlay) modalOverlay.addEventListener('click', hideModal);
-
-  // Intercept all download buttons with class "dl-btn"
-  document.querySelectorAll('.dl-btn').forEach(function (btn) {
-    btn.addEventListener('click', function (e) {
-      e.preventDefault();
-      showDownloadModal();
-    });
-  });
-
-  // Nav CTA button
-  var navCta = document.querySelector('.nav-cta');
-  if (navCta) {
-    navCta.addEventListener('click', function (e) {
-      e.preventDefault();
-      showDownloadModal();
-    });
-  }
 
   // --- Optional iOS modal form toggle (if present in markup) ---
   var iosModalToggle = document.getElementById('iosModalFormToggle');
@@ -246,24 +215,28 @@
         var items = shuffleArray(cards.slice()).map(function (c) {
           return { title: c.title, label: c.source };
         });
-        if (!paint(items, 'just now')) throw new Error('empty snapshot');
+        // Say how old the snapshot really is (CI rebuilds it on a schedule).
+        var stamp = 'recently';
+        var at = d && d.generatedAt ? Date.parse(d.generatedAt) : NaN;
+        if (!isNaN(at)) {
+          var mins = Math.max(0, Math.round((Date.now() - at) / 60000));
+          stamp = mins < 2 ? 'just now' : mins < 60 ? mins + ' min ago'
+            : mins < 48 * 60 ? Math.round(mins / 60) + ' h ago'
+            : new Date(at).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+        }
+        if (!paint(items, stamp)) throw new Error('empty snapshot');
       })
       .catch(function () {
         // Last resort only: two feeds, not six.
         var picks = shuffleArray(RSS_FEEDS.slice()).slice(0, 2);
         fetchMultipleFeeds(picks).then(function (articles) {
           var items = articles.map(function (a) { return { title: a.title, label: a.feedLabel }; });
-          if (!paint(items, 'just now') && lastUpdateEl) lastUpdateEl.textContent = 'a few minutes ago';
+          paint(items, 'just now');
         }).catch(function () {
-          if (lastUpdateEl) lastUpdateEl.textContent = 'a few minutes ago';
         });
       });
   })();
 
-  if (lastUpdateEl && !tickerTrack) {
-    var mins = Math.floor(Math.random() * 8) + 2;
-    lastUpdateEl.textContent = mins + ' minutes ago';
-  }
 
   // ========================================
   // STICKY BANNER — auto-dismiss after 8s
@@ -486,10 +459,6 @@
   var fab = document.getElementById('fabDownload');
   var ctaSection = document.querySelector('.cta-final');
   if (fab) {
-    fab.addEventListener('click', function (e) {
-      e.preventDefault();
-      showDownloadModal();
-    });
     function updateFab() {
       var pastHero = window.scrollY > window.innerHeight * 0.6;
       var atCta = ctaSection && ctaSection.getBoundingClientRect().top < window.innerHeight;
@@ -729,13 +698,11 @@
   if (exitClose) exitClose.addEventListener('click', closeExitPopup);
   if (exitOverlay) exitOverlay.addEventListener('click', closeExitPopup);
 
-  // Exit popup iOS link opens the download modal
-  var exitIosLink = document.getElementById('exitIosLink');
-  if (exitIosLink) {
-    exitIosLink.addEventListener('click', function (e) {
-      e.preventDefault();
-      closeExitPopup();
-      showDownloadModal();
+  // Store links in the exit popup go straight to the store (store.js tags
+  // and tracks them); just close the popup behind them.
+  if (exitPopup) {
+    exitPopup.querySelectorAll('a[href^="http"]').forEach(function (a) {
+      a.addEventListener('click', closeExitPopup);
     });
   }
 

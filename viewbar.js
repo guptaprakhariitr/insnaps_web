@@ -12,8 +12,22 @@
 (function () {
   'use strict';
 
-  var APP_STORE = 'https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049';
-  var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree';
+  // Attributed store URLs come from store.js (InSnapsStore) when the page loads
+  // it; these tagged fallbacks cover pages that do not.
+  var APP_STORE = 'https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=other_viewbar&mt=8';
+  var PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree' +
+    '&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dother%26utm_campaign%3Dviewbar';
+
+  function storeUrl(which) {
+    if (window.InSnapsStore) return window.InSnapsStore.url(which, 'viewbar');
+    return which === 'play' ? PLAY_STORE : APP_STORE;
+  }
+
+  function goStore(which, newTab) {
+    if (window.InSnapsStore) window.InSnapsStore.track(which, 'viewbar');
+    if (newTab) window.open(storeUrl(which), '_blank', 'noopener');
+    else window.location.href = storeUrl(which);
+  }
   var SCHEME = 'insnaps';
   var ANDROID_PKG = 'com.prakshaappthree.appthree';
   var DISMISS_KEY = 'insnaps_viewbar_dismissed';
@@ -54,7 +68,7 @@
   function androidIntent(slug, withFallback) {
     return 'intent://topic/' + encodeURIComponent(slug) +
       '#Intent;scheme=' + SCHEME + ';package=' + ANDROID_PKG + ';' +
-      (withFallback ? 'S.browser_fallback_url=' + encodeURIComponent(PLAY_STORE) + ';' : '') +
+      (withFallback ? 'S.browser_fallback_url=' + encodeURIComponent(storeUrl('play')) + ';' : '') +
       'end';
   }
 
@@ -72,11 +86,11 @@
 
     if (!canOpenApp) {
       // Desktop has no app to open — send them to the store that fits.
-      window.open(isAndroid ? PLAY_STORE : APP_STORE, '_blank', 'noopener');
+      goStore('apple', true);
       return;
     }
     if (!slug) {
-      window.location.href = isAndroid ? PLAY_STORE : APP_STORE;
+      goStore(isAndroid ? 'play' : 'apple', false);
       return;
     }
     if (isAndroid) {
@@ -86,7 +100,7 @@
       window.location.href = customScheme(slug);
       // Nothing registered for the scheme means nothing happens, so hand off
       // to the store after a beat.
-      setTimeout(function () { window.location.href = APP_STORE; }, 1500);
+      setTimeout(function () { goStore('apple', false); }, 1500);
     }
   }
 
@@ -175,6 +189,7 @@
     platform: platform,
     canOpenApp: canOpenApp,
     slugify: slugify,
-    stores: { apple: APP_STORE, play: PLAY_STORE }
+    stores: { apple: APP_STORE, play: PLAY_STORE },
+    storeUrl: storeUrl
   };
 })();

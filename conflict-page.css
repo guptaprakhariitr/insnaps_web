@@ -30,6 +30,25 @@
   font-size: 0.9rem;
 }
 
+/* "Follow this conflict in the app" strip under the H1. Accent text on the
+   card background, not white on orange (2.84:1, fails AA). */
+.conflict-follow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--border-strong, var(--border));
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.conflict-follow:hover { background: var(--bg-card-hover, var(--bg-card)); }
+.conflict-follow img { border-radius: 6px; }
+
 .conflict-status-row {
   display: flex;
   align-items: center;

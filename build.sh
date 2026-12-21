@@ -4,8 +4,6 @@
 
 set -e
 SITE_URL="https://insnaps.app"
-PLAY_STORE="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN"
-APP_STORE="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049"
 DATA_FILE="_data/conflicts.json"
 NOW=$(date -u +"%Y-%m-%dT%H:%M:%S+00:00")
 YEAR=$(date +"%Y")
@@ -17,7 +15,9 @@ fi
 echo "==> Building conflict pages..."
 
 python3 -c "
-import json, os, html
+import json, os, html, sys
+sys.path.insert(0, '_scripts')
+from store_links import app_store_url, play_url, smart_banner, NAV_CTA, STORE_JS
 
 with open('$DATA_FILE') as f:
     conflicts = json.load(f)
@@ -47,8 +47,7 @@ for c in conflicts:
   <meta name=\"robots\" content=\"index, follow\">
   <link rel=\"canonical\" href=\"$SITE_URL/conflicts/{slug}/\">
   <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\">
-  <meta name=\"google-play-app\" content=\"app-id=com.prakshaappthree.appthree\">
-  <meta name=\"apple-itunes-app\" content=\"app-id=6762338049\">
+  {smart_banner('/t/' + slug)}
   <meta property=\"og:title\" content=\"{esc(c['seoTitle'])}\">
   <meta property=\"og:description\" content=\"{esc(c['summary'][:200])}\">
   <meta property=\"og:image\" content=\"$SITE_URL/insnaps_og.png\">
@@ -95,6 +94,7 @@ for c in conflicts:
   <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap\" rel=\"stylesheet\">
   <link rel=\"stylesheet\" href=\"/style.css\">
   <link rel=\"stylesheet\" href=\"/conflict-page.css\">\n  <link rel=\"stylesheet\" href=\"/city.css\">\n  <script defer src=\"/city.js\"></script>
+  {STORE_JS}
 </head>
 <body>
   <nav class=\"navbar scrolled\" id=\"navbar\">
@@ -106,7 +106,7 @@ for c in conflicts:
       <div class=\"nav-links\" id=\"navLinks\">
         <a href=\"/#blend\">How it works</a>\n        <a href=\"/live/\">Live</a>\n        <a href=\"/news/\">News</a>\n        <a href=\"/blog/\">Blog</a>\n
 
-        <a href=\"$PLAY_STORE\" target=\"_blank\" rel=\"noopener\" class=\"nav-cta\">Download Free</a>
+        {NAV_CTA}
       </div>
       <div class=\"nav-right\">
         <button class=\"theme-toggle\" id=\"themeToggle\" aria-label=\"Toggle light/dark mode\">
@@ -133,6 +133,11 @@ for c in conflicts:
         </div>
         <h1>{esc(c['h1'])}</h1>
         <p class=\"conflict-meta\">Tracking since {esc(str(c.get('startYear','')))} &middot; Updated regularly</p>
+        <a class=\"conflict-follow\" href=\"/t/{slug}\" data-slot=\"follow\">
+          <img src=\"/logo.png\" alt=\"\" width=\"22\" height=\"22\">
+          <span>Follow this conflict in the InSnaps app</span>
+          <span aria-hidden=\"true\">&rarr;</span>
+        </a>
       </header>
 
       <section class=\"conflict-summary\">
@@ -150,11 +155,11 @@ for c in conflicts:
           <h3>Track this conflict in real-time</h3>
           <p>Get live updates, interactive maps, and timeline data in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
-            <a href=\"$PLAY_STORE\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
+            <a href=\"{play_url('conflict', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
               Google Play
             </a>
-            <a href=\"$APP_STORE\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
+            <a href=\"{app_store_url('conflict', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z\"/></svg>
               App Store
             </a>
@@ -200,7 +205,9 @@ print(f'  Generated {len(conflicts)} conflict pages')
 echo "==> Building conflicts index..."
 
 python3 -c "
-import json, html
+import json, html, sys
+sys.path.insert(0, '_scripts')
+from store_links import app_store_url, play_url, smart_banner, NAV_CTA, STORE_JS
 
 with open('$DATA_FILE') as f:
     conflicts = json.load(f)
@@ -235,8 +242,7 @@ page = f'''<!DOCTYPE html>
   <meta name=\"robots\" content=\"index, follow\">
   <link rel=\"canonical\" href=\"$SITE_URL/conflicts/\">
   <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\">
-  <meta name=\"google-play-app\" content=\"app-id=com.prakshaappthree.appthree\">
-  <meta name=\"apple-itunes-app\" content=\"app-id=6762338049\">
+  {smart_banner('/conflicts/')}
   <meta property=\"og:title\" content=\"Active Conflicts & Wars in $YEAR | InSnaps : Swipe & Share Global News\">
   <meta property=\"og:description\" content=\"Track all active conflicts worldwide. 30+ wars monitored in real-time.\">
   <meta property=\"og:url\" content=\"$SITE_URL/conflicts/\">
@@ -247,6 +253,7 @@ page = f'''<!DOCTYPE html>
   <link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap\" rel=\"stylesheet\">
   <link rel=\"stylesheet\" href=\"/style.css\">
   <link rel=\"stylesheet\" href=\"/conflict-page.css\">\n  <link rel=\"stylesheet\" href=\"/city.css\">\n  <script defer src=\"/city.js\"></script>
+  {STORE_JS}
 </head>
 <body>
   <nav class=\"navbar scrolled\" id=\"navbar\">
@@ -256,7 +263,7 @@ page = f'''<!DOCTYPE html>
         <span class=\"nav-logo-text\">InSnaps</span>
       </a>
       <div class=\"nav-links\" id=\"navLinks\">\n        <a href=\"/#blend\">How it works</a>\n        <a href=\"/live/\">Live</a>\n        <a href=\"/news/\">News</a>\n        <a href=\"/blog/\">Blog</a>\n
-        <a href=\"$PLAY_STORE\" target=\"_blank\" rel=\"noopener\" class=\"nav-cta\">Download Free</a>
+        {NAV_CTA}
       </div>
       <div class=\"nav-right\">
         <button class=\"theme-toggle\" id=\"themeToggle\" aria-label=\"Toggle light/dark mode\">
@@ -282,11 +289,11 @@ page = f'''<!DOCTYPE html>
           <h3>Track all conflicts in real-time</h3>
           <p>Get live updates, interactive maps, and personalized alerts in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
-            <a href=\"$PLAY_STORE\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
+            <a href=\"{play_url('conflicts_index', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
               Google Play
             </a>
-            <a href=\"$APP_STORE\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
+            <a href=\"{app_store_url('conflicts_index', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z\"/></svg>
               App Store
             </a>
@@ -338,8 +345,7 @@ cat > blog/index.html << 'BLOGEOF'
   <meta name="description" content="Weekly geopolitics analysis, conflict updates, data-driven articles about wars, sanctions, diplomacy, and global security from the InSnaps : Swipe & Share Global News team.">
   <link rel="canonical" href="https://insnaps.app/blog/">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/blog/">
   <meta property="og:title" content="InSnaps : Swipe & Share Global News — Blog — Geopolitics Analysis & Conflict Insights">
   <meta property="og:description" content="Weekly data-driven analysis of global conflicts, wars, and geopolitics.">
   <meta property="og:url" content="https://insnaps.app/blog/">
@@ -349,6 +355,7 @@ cat > blog/index.html << 'BLOGEOF'
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/conflict-page.css">
+  <script defer src="/store.js"></script>
 </head>
 <body>
   <nav class="navbar scrolled" id="navbar">
@@ -358,7 +365,7 @@ cat > blog/index.html << 'BLOGEOF'
         <span class="nav-logo-text">InSnaps</span>
       </a>
       <div class="nav-links" id="navLinks">\n        <a href=\"/#blend\">How it works</a>\n        <a href=\"/live/\">Live</a>\n        <a href=\"/news/\">News</a>\n        <a href=\"/blog/\">Blog</a>\n
-        <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="nav-cta">Download Free</a>
+        <a href="/#download" class="nav-cta dl-btn" data-slot="nav">Download Free</a>
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -465,6 +472,9 @@ GH_TOKEN="${GH_TOKEN:-$(security find-generic-password -s decant-gh-release-pat 
 echo "==> Building sitemap.xml and llms.txt..."
 python3 _scripts/gen_sitemap.py
 python3 _scripts/gen_llms.py
+
+echo "==> Checking built pages (banner, store attribution, JSON-LD, nav button)..."
+python3 _scripts/check_site.py || { echo "  ! site check failed — see the list above"; exit 1; }
 
 echo "==> Build complete!"
 echo "    - $(ls conflicts/*/index.html 2>/dev/null | wc -l | tr -d ' ') conflict pages"

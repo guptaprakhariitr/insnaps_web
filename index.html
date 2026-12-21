@@ -21,8 +21,7 @@
   <link rel="alternate" hreflang="x-default" href="https://insnaps.app/">
   <link rel="alternate" type="application/rss+xml" title="InSnaps articles" href="https://insnaps.app/blog/feed.xml">
   <link rel="icon" type="image/png" href="logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/">
   <meta property="og:title" content="InSnaps — Your City. Your Country. Your World.">
   <meta property="og:description" content="Personalized local + global news feed. Swipe fast, save articles, and share stories instantly across devices.">
   <meta property="og:image" content="https://insnaps.app/insnaps_og.png">
@@ -47,9 +46,9 @@
     "applicationCategory": "NewsApplication",
     "operatingSystem": "Android, iOS, macOS",
     "offers": [
-      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier with personalized feed, explore, conflict map, and monthly swipe allowance" },
-      { "@type": "Offer", "price": "2.99", "priceCurrency": "USD", "description": "InSnaps Pro monthly — unlimited swipes, ad-free, sync, audio, clean share cards" },
-      { "@type": "Offer", "price": "24.99", "priceCurrency": "USD", "description": "InSnaps Pro yearly — save 31%" },
+      { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier: personalized feed, all 32 topic domains, conflict map, 15 articles a day on iPhone and Android" },
+      { "@type": "Offer", "price": "2.99", "priceCurrency": "USD", "description": "InSnaps Pro monthly (US price; 1-week free trial for eligible new subscribers) — unlimited reading, no ads, sync, unlimited audio, clean share cards" },
+      { "@type": "Offer", "price": "24.99", "priceCurrency": "USD", "description": "InSnaps Pro yearly (US price; 1-week free trial for eligible new subscribers)" },
       { "@type": "Offer", "price": "149.99", "priceCurrency": "USD", "description": "InSnaps Pro lifetime — pay once, own forever" }
     ],
     "description": "Stay informed faster with InSnaps, a personalized local and global news feed. Set your city, tune your news mix, swipe through headlines, save articles, and share stories instantly.",
@@ -156,6 +155,7 @@
   <link rel="stylesheet" href="/city.css">
   <script defer src="/livecards.js"></script>
   <script defer src="/city.js"></script>
+  <script defer src="/store.js"></script>
   <link rel="stylesheet" href="pulse.css">
   <link rel="stylesheet" href="home.css">
   <script type="application/json" id="conflictsGeoData">[{"slug":"ukraine-russia","title":"Ukraine-Russia War","status":"Active War","severity":"critical","lat":50.45,"lng":30.52},{"slug":"israel-palestine","title":"Israel-Palestine Conflict","status":"Active Conflict","severity":"critical","lat":31.50,"lng":34.47},{"slug":"sudan-civil-war","title":"Sudan Civil War","status":"Active War","severity":"critical","lat":15.50,"lng":32.56},{"slug":"myanmar-civil-war","title":"Myanmar Civil War","status":"Active War","severity":"critical","lat":19.75,"lng":96.12},{"slug":"yemen-war","title":"Yemen War","status":"Active Conflict","severity":"significant","lat":15.37,"lng":44.19},{"slug":"ethiopia-tigray","title":"Ethiopia Tigray","status":"Post-Ceasefire","severity":"significant","lat":13.50,"lng":39.48},{"slug":"dr-congo","title":"DR Congo Conflict","status":"Active Conflict","severity":"critical","lat":-1.68,"lng":29.22},{"slug":"syria-civil-war","title":"Syria Civil War","status":"Active Conflict","severity":"significant","lat":33.51,"lng":36.28},{"slug":"india-pakistan","title":"India-Pakistan Tensions","status":"Tensions","severity":"significant","lat":34.5,"lng":74.5},{"slug":"taiwan-strait","title":"Taiwan Strait","status":"Tensions","severity":"significant","lat":24.5,"lng":119.5},{"slug":"south-china-sea","title":"South China Sea","status":"Dispute","severity":"significant","lat":9.5,"lng":114.0},{"slug":"north-korea","title":"North Korea","status":"Tensions","severity":"significant","lat":39.04,"lng":125.76},{"slug":"somalia","title":"Somalia","status":"Active Conflict","severity":"significant","lat":2.05,"lng":45.32},{"slug":"libya","title":"Libya","status":"Political Crisis","severity":"limited","lat":32.89,"lng":13.19},{"slug":"iraq","title":"Iraq","status":"Post-Conflict","severity":"limited","lat":33.32,"lng":44.37},{"slug":"armenia-azerbaijan","title":"Armenia-Azerbaijan","status":"Post-War","severity":"limited","lat":39.8,"lng":46.7},{"slug":"haiti","title":"Haiti Crisis","status":"State Collapse","severity":"critical","lat":18.59,"lng":-72.31},{"slug":"central-african-republic","title":"Central African Republic","status":"Active Conflict","severity":"limited","lat":4.39,"lng":18.56},{"slug":"south-sudan","title":"South Sudan","status":"Active Conflict","severity":"significant","lat":4.86,"lng":31.57},{"slug":"afghanistan","title":"Afghanistan","status":"Taliban Rule","severity":"significant","lat":34.56,"lng":69.21},{"slug":"lebanon","title":"Lebanon","status":"Active Conflict","severity":"significant","lat":33.89,"lng":35.50},{"slug":"iran-tensions","title":"Iran Tensions","status":"Tensions","severity":"significant","lat":35.69,"lng":51.39},{"slug":"sahel-crisis","title":"Sahel Crisis","status":"Active Conflict","severity":"critical","lat":12.64,"lng":-8.0},{"slug":"cameroon-anglophone","title":"Cameroon Crisis","status":"Active Conflict","severity":"limited","lat":4.15,"lng":9.24},{"slug":"mozambique-cabo-delgado","title":"Mozambique","status":"Insurgency","severity":"limited","lat":-11.5,"lng":39.5},{"slug":"colombia","title":"Colombia","status":"Peace Process","severity":"limited","lat":4.71,"lng":-74.07},{"slug":"mexico-drug-war","title":"Mexico Drug War","status":"Active Conflict","severity":"significant","lat":19.43,"lng":-99.13},{"slug":"kashmir","title":"Kashmir","status":"Active Conflict","severity":"limited","lat":34.08,"lng":74.80},{"slug":"nagorno-karabakh","title":"Nagorno-Karabakh","status":"Post-Conflict","severity":"limited","lat":39.82,"lng":46.75},{"slug":"west-papua","title":"West Papua","status":"Insurgency","severity":"limited","lat":-2.53,"lng":140.72}]</script>
@@ -174,7 +174,7 @@
         <a href="/live/">Live</a>
         <a href="/news/">News</a>
         <a href="/blog/">Blog</a>
-        <a href="#" class="nav-cta dl-btn">Download Free</a>
+        <a href="#download" class="nav-cta dl-btn" data-slot="nav">Download Free</a>
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -190,7 +190,7 @@
 
   <!-- ======= NEWS TICKER ======= -->
   <div class="news-ticker" id="newsTicker">
-    <span class="news-ticker-label"><span class="ticker-dot"></span> LIVE</span>
+    <span class="news-ticker-label"><span class="ticker-dot"></span> Latest</span>
     <div class="news-ticker-track-wrapper">
     <div class="news-ticker-track" id="tickerTrack">
       <a href="https://news.google.com/search?q=Ukraine+Russia+war" target="_blank" rel="noopener">Ukraine-Russia: Frontline shifts reported near Zaporizhzhia</a>
@@ -216,13 +216,13 @@
   <!-- ======= LAST UPDATED BAR ======= -->
   <div class="last-updated-bar">
     <span class="update-dot"></span>
-    Sources refreshed <strong id="lastUpdateTime">moments ago</strong> &middot; Local, country, and global coverage in one feed
+    Headlines updated <strong id="lastUpdateTime">recently</strong> &middot; Local, country, and global coverage in one feed
   </div>
 
   <!-- ======= STICKY APP BANNER ======= -->
   <div class="app-banner" id="appBanner">
     <span class="app-banner-text">Build your city-first personalized news feed</span>
-    <a href="#" class="app-banner-btn dl-btn" aria-label="Download InSnaps : Swipe & Share Global News">Download free</a>
+    <a href="#download" class="app-banner-btn dl-btn" data-slot="banner" aria-label="Download InSnaps : Swipe & Share Global News">Download free</a>
     <button class="app-banner-close" id="appBannerClose" aria-label="Close banner">&times;</button>
   </div>
 
@@ -276,11 +276,11 @@
           </div>
 
           <div class="hp-actions">
-            <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" class="btn-primary" target="_blank" rel="noopener">
+            <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=home_hero&mt=8" class="btn-primary" target="_blank" rel="noopener" data-slot="hero">
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
               App Store
             </a>
-            <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&amp;hl=en_IN" class="btn-secondary" target="_blank" rel="noopener">
+            <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dhome%26utm_campaign%3Dhero" class="btn-secondary" target="_blank" rel="noopener" data-slot="hero">
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z"/></svg>
               Google Play
             </a>
@@ -292,6 +292,19 @@
           <div class="hp-stage-wrap">
             <div id="pulseStage"></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Real iPhone screenshots ──────────────────────────────── -->
+    <section class="hp-shots" aria-labelledby="hpShotsTitle">
+      <div class="hp-shots-inner">
+        <h2 class="hp-shots-title" id="hpShotsTitle">The app, as it runs on iPhone</h2>
+        <div class="hp-shots-row">
+          <figure><img src="/assets/ios-shot-1.webp" width="400" height="794" loading="lazy" decoding="async" alt="InSnaps feed on iPhone with My Feed, World and Around Me tabs"><figcaption>Your city and the world, one feed</figcaption></figure>
+          <figure><img src="/assets/ios-shot-2.webp" width="400" height="794" loading="lazy" decoding="async" alt="A topic page in InSnaps collecting articles from several outlets"><figcaption>One topic, every outlet</figcaption></figure>
+          <figure><img src="/assets/ios-shot-3.webp" width="400" height="794" loading="lazy" decoding="async" alt="Pulse narrating a news card in InSnaps"><figcaption>Listen hands-free with Pulse</figcaption></figure>
+          <figure><img src="/assets/ios-shot-4.webp" width="400" height="794" loading="lazy" decoding="async" alt="InSnaps topics screen with search, Trending Now and Around You"><figcaption>Follow what you care about</figcaption></figure>
         </div>
       </div>
     </section>
@@ -579,8 +592,8 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-label">Pricing</span>
-          <h2 class="section-title">Free for everyone. Pro for deeper usage.</h2>
-          <p class="section-desc">Use core personalization and reading flows for free, then upgrade for a smoother unlimited experience.</p>
+          <h2 class="section-title">Free for everyone. Pro removes the limits.</h2>
+          <p class="section-desc">The whole feed, every domain and the map are free. Pro adds unlimited reading and listening, and takes the ads away.</p>
         </div>
         <div class="pricing-grid reveal">
           <div class="pricing-card pricing-free">
@@ -589,35 +602,35 @@
               <p class="pricing-price">$0<span>/forever</span></p>
             </div>
             <ul class="pricing-features">
-              <li>Personalized geopolitics feed</li>
-              <li>Explore topics &amp; regions</li>
+              <li>Local + world news in one feed</li>
+              <li>All 32 topic domains</li>
               <li>Interactive conflict map</li>
-              <li>Monthly swipe allowance</li>
               <li>Shareable news cards</li>
-              <li>13 of 32 news domains</li>
+              <li>15 articles a day on iPhone and Android (20 on iPad, 30 on Mac)</li>
+              <li>5 article listens a day</li>
             </ul>
-            <a href="#download" class="pricing-btn pricing-btn-free">Get Started — It's Free</a>
+            <a href="#download" class="pricing-btn pricing-btn-free dl-btn" data-slot="pricing_free">Get the free app</a>
           </div>
           <div class="pricing-card pricing-pro">
-            <span class="pricing-badge">Best Value</span>
+            <span class="pricing-badge">1 week free</span>
             <div class="pricing-card-header">
               <h3>InSnaps Pro</h3>
-              <p class="pricing-price">$2.99<span>/month</span></p>
-              <p class="pricing-alt">or $24.99/year (save 31%) · $149.99 lifetime</p>
+              <p class="pricing-price">Try free<span> for 1 week</span></p>
+              <p class="pricing-alt">Monthly or yearly. US price $2.99/month or $24.99/year — your store shows your local price before you confirm.</p>
             </div>
             <ul class="pricing-features">
-              <li>Unlimited feed swipes</li>
-              <li>Ad-free experience</li>
-              <li>Sync across all devices</li>
+              <li>Unlimited reading</li>
+              <li>No ads</li>
               <li>Unlimited article audio</li>
+              <li>Sync across devices</li>
+              <li>Clean Pro share cards</li>
               <li>Submit editorials &amp; opinions</li>
-              <li>Clean Pro share cards (no ads)</li>
               <li>Everything in Free</li>
             </ul>
-            <a href="#download" class="pricing-btn pricing-btn-pro">Download &amp; Go Pro</a>
+            <a href="/pro/" class="pricing-btn pricing-btn-pro">See what Pro includes</a>
           </div>
         </div>
-        <p class="pricing-note reveal">Cancel anytime. Payment via Apple ID or Google Play. All platforms included in one subscription.</p>
+        <p class="pricing-note reveal">The free trial is for eligible new subscribers on the monthly and yearly plans. Cancel anytime in your Apple ID or Google Play subscriptions, at least 24 hours before the trial ends, and you are not charged. <a href="/pro/">Details</a></p>
       </div>
     </section>
 
@@ -634,11 +647,11 @@
             Swipe fast, save key stories, and share instantly across 32 topic domains.
           </p>
           <div class="cta-actions" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-            <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="store-badge">
+            <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dhome%26utm_campaign%3Dcta" target="_blank" rel="noopener" class="store-badge" data-slot="cta">
               <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z"/></svg>
               <span><small>GET IT ON</small><strong>Google Play</strong></span>
             </a>
-            <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" target="_blank" rel="noopener" class="store-badge store-badge-apple">
+            <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=home_cta&mt=8" target="_blank" rel="noopener" class="store-badge store-badge-apple" data-slot="cta">
               <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
               <span><small>DOWNLOAD ON</small><strong>App Store</strong></span>
             </a>
@@ -665,12 +678,12 @@
           <h5>Product</h5>
           <a href="#blend">How it works</a>
           <a href="#sources">Sources</a>
-          <a href="#pricing">Pricing</a>
+          <a href="/pro/">Pricing &amp; Pro</a>
           <a href="/privacy/">Privacy controls</a>
           <a href="/privacy/">Privacy policy</a>
           <a href="/support/">Support</a>
-          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener">Google Play</a>
-          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" target="_blank" rel="noopener">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dhome%26utm_campaign%3Dfooter" target="_blank" rel="noopener" data-slot="footer">Google Play</a>
+          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=home_footer&mt=8" target="_blank" rel="noopener" data-slot="footer">App Store</a>
         </div>
         <div class="footer-links-group">
           <h5>Explore</h5>
@@ -709,7 +722,7 @@
   </footer>
 
   <!-- Floating Download Button -->
-  <a href="#" class="fab-download dl-btn" id="fabDownload" aria-label="Download InSnaps : Swipe & Share Global News">
+  <a href="#download" class="fab-download dl-btn" data-slot="fab" id="fabDownload" aria-label="Download InSnaps : Swipe & Share Global News">
     <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M13 5v6h1.17L12 13.17 9.83 11H11V5h2m2-2H9v6H5l7 7 7-7h-4V3zm4 15H5v2h14v-2z"/></svg>
     <span class="fab-label">Download</span>
   </a>
@@ -726,11 +739,11 @@
         <h3 class="dl-modal-title">Get InSnaps : Swipe & Share Global News</h3>
         <p class="dl-modal-desc">Choose your platform</p>
         <div class="dl-modal-options">
-          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="dl-modal-btn dl-modal-android">
+          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dhome%26utm_campaign%3Dmodal" target="_blank" rel="noopener" class="dl-modal-btn dl-modal-android" data-slot="modal">
             <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z"/></svg>
             Download for Android
           </a>
-          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" target="_blank" rel="noopener" class="dl-modal-btn dl-modal-ios-btn">
+          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=home_modal&mt=8" target="_blank" rel="noopener" class="dl-modal-btn dl-modal-ios-btn" data-slot="modal">
             <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
             Download for iPhone · iPad · Mac
           </a>
@@ -743,7 +756,7 @@
   <div class="mid-scroll-cta" id="midScrollCta">
     <div class="mid-cta-inner">
       <span class="mid-cta-text">Tracking 30+ conflicts in real-time</span>
-      <a href="#" class="mid-cta-btn dl-btn">Get the App</a>
+      <a href="#download" class="mid-cta-btn dl-btn" data-slot="mid_cta">Get the App</a>
       <button class="mid-cta-close" id="midCtaClose" aria-label="Close">&times;</button>
     </div>
   </div>
@@ -756,17 +769,17 @@
       <h3>Don't miss the bigger picture</h3>
       <p>Set your city, tune your feed mix, and stay informed faster with personalized local and global coverage.</p>
       <div class="exit-popup-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="exit-popup-btn">
+        <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dhome%26utm_campaign%3Dexit_popup" target="_blank" rel="noopener" class="exit-popup-btn" data-slot="exit_popup">
           <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z"/></svg>
           Get it on Android
         </a>
-        <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" target="_blank" rel="noopener" class="exit-popup-ios-link" id="exitIosLink">Download for iPhone · iPad · Mac</a>
+        <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=home_exit_popup&mt=8" target="_blank" rel="noopener" class="exit-popup-ios-link" id="exitIosLink" data-slot="exit_popup">Download for iPhone · iPad · Mac</a>
       </div>
       <p class="exit-popup-sub">Privacy controls · Free</p>
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script defer src="script.js"></script>
   <script>
     // d3 + topojson are ~280KB for a section below the fold, so fetch them only
     // when the globe is close to view, then run the (guarded) init.
@@ -783,7 +796,13 @@
         srcs.forEach(function (src) {
           var s = document.createElement('script');
           s.src = src;
-          s.onload = function () { if (--left === 0 && window.__insnapsInitGlobe) window.__insnapsInitGlobe(); };
+          s.onload = function () {
+            if (--left !== 0) return;
+            // script.js is deferred: wait for it if d3 arrives first.
+            var go = function () { if (window.__insnapsInitGlobe) window.__insnapsInitGlobe(); };
+            if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
+            else go();
+          };
           s.onerror = function () { left--; };
           document.body.appendChild(s);
         });
@@ -795,9 +814,9 @@
       io.observe(viz);
     })();
   </script>
-  <script src="pulse.js"></script>
-  <script src="viewbar.js"></script>
-  <script src="home.js"></script>
+  <script defer src="pulse.js"></script>
+  <script defer src="viewbar.js"></script>
+  <script defer src="home.js"></script>
   <script>
     // Defer the social embeds until the community section is near the viewport.
     // Loading them eagerly cost ~60 third-party requests on first paint (and a

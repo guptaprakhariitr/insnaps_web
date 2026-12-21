@@ -40,8 +40,9 @@ OUT_DIR = os.path.join(ROOT, "blog")
 SITE_URL = "https://insnaps.app"
 APP_NAME = "InSnaps"
 GA_ID = "G-HQQCZ7SLN5"
-PLAY_STORE = "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"
-APP_STORE = "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049"
+from store_links import (  # noqa: E402
+    app_store_url, play_url, smart_banner, tag_store_links, normalize_app_store_slug,
+)
 
 DEFAULT_BUZZ = os.path.join(ROOT, "..", "buzz", "content", "insnaps")
 BUZZ_DIR = os.environ.get("BUZZ_CONTENT_DIR", DEFAULT_BUZZ)
@@ -315,6 +316,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
     slug = meta["slug"]
     url = f"{SITE_URL}/blog/{slug}/"
     img = meta.get("image") or f"{SITE_URL}/insnaps_og.png"
+    body_html = tag_store_links(normalize_app_store_slug(body_html), "blog")
 
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
@@ -328,8 +330,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{url}">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  {smart_banner('/blog/' + slug + '/')}
   <meta property="og:type" content="article">
   <meta property="og:title" content="{e(meta['title'])}">
   <meta property="og:description" content="{e(meta['description'])}">
@@ -374,8 +375,8 @@ def page_html(meta, body_html, ld_json, updated_iso):
         <p>Type any place on the homepage and the feed fills in — then get the app for the parts the web cannot do.</p>
         <div class="ans-cta-row">
           <a class="btn-primary" href="/">Try it</a>
-          <a class="btn-secondary" href="{APP_STORE}" target="_blank" rel="noopener">App Store</a>
-          <a class="btn-secondary" href="{PLAY_STORE}" target="_blank" rel="noopener">Google Play</a>
+          <a class="btn-secondary" href="{app_store_url('blog', 'cta')}" target="_blank" rel="noopener" data-slot="cta">App Store</a>
+          <a class="btn-secondary" href="{play_url('blog', 'cta')}" target="_blank" rel="noopener" data-slot="cta">Google Play</a>
         </div>
       </aside>
     </article>
@@ -503,6 +504,7 @@ def index_html(posts, updated_iso):
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{SITE_URL}/blog/">
   <link rel="icon" type="image/png" href="/logo.png">
+  {smart_banner("/blog/")}
   <meta property="og:type" content="website">
   <meta property="og:title" content="Reading | {APP_NAME}">
   <meta property="og:description" content="How local and world news actually reaches you.">

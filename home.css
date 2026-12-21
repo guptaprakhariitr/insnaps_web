@@ -627,3 +627,40 @@ body.has-viewbar { padding-bottom: 68px; }
   font-size: 0.76rem;
   color: var(--fg-muted);
 }
+
+/* ── real iPhone screenshots under the hero ─────────────────────── */
+.hp-shots { padding: 56px 0 24px; background: var(--bg); }
+.hp-shots-inner { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+.hp-shots-title {
+  margin: 0 0 20px;
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+.hp-shots-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(min(150px, 100%), 1fr));
+  gap: 18px;
+}
+.hp-shots-row figure { margin: 0; }
+.hp-shots-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+.hp-shots-row figcaption { margin-top: 10px; font-size: 0.9rem; color: var(--fg-secondary); text-align: center; }
+@media (max-width: 760px) {
+  .hp-shots-row {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+  .hp-shots-row figure { scroll-snap-align: start; }
+}

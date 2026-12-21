@@ -15,8 +15,9 @@ import json
 from datetime import datetime, timezone
 
 SITE_URL = "https://insnaps.app"
-PLAY_STORE = "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN"
-APP_STORE = "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049"
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from store_links import app_store_url, play_url, smart_banner, NAV_CTA, STORE_JS  # noqa: E402
 BLOG_DIR = "blog"
 YEAR = datetime.now().year
 APP_NAME = "InSnaps : Swipe & Share Global News"
@@ -150,8 +151,7 @@ def generate_blog_post(slug, config, articles):
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="{SITE_URL}/blog/{slug}/">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  {smart_banner('/blog/' + slug + '/')}
   <meta property="og:title" content="{esc(config['seo_title'])}">
   <meta property="og:description" content="{esc(config['description'])}">
   <meta property="og:image" content="{SITE_URL}/insnaps_og.png">
@@ -202,6 +202,7 @@ def generate_blog_post(slug, config, articles):
   <link rel="stylesheet" href="/blog.css">
   <link rel="stylesheet" href="/city.css">
   <script defer src="/city.js"></script>
+  {STORE_JS}
 </head>
 <body>
   <nav class="navbar scrolled" id="navbar">
@@ -216,7 +217,7 @@ def generate_blog_post(slug, config, articles):
         <a href="/news/">News</a>
         <a href="/blog/">Blog</a>
 
-        <a href="{PLAY_STORE}" target="_blank" rel="noopener" class="nav-cta">Download Free</a>
+        {NAV_CTA}
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -246,8 +247,8 @@ def generate_blog_post(slug, config, articles):
         <div class="cta-card">
           <h3>Track these stories in real-time</h3>
           <p>Get live updates, conflict maps, and personalized geopolitics news in <strong>{APP_NAME}</strong>.</p>
-          <a href="{PLAY_STORE}" target="_blank" rel="noopener" class="btn-primary">Google Play</a>
-          <a href="{APP_STORE}" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem">App Store</a>
+          <a href="{app_store_url('blog', 'cta')}" target="_blank" rel="noopener" class="btn-primary" data-slot="cta">App Store</a>
+          <a href="{play_url('blog', 'cta')}" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem" data-slot="cta">Google Play</a>
         </div>
       </section>
 
@@ -306,8 +307,7 @@ def generate_blog_index(posts_meta):
   <meta name="keywords" content="geopolitics blog, conflict analysis, war news, sanctions update, military news, diplomacy">
   <link rel="canonical" href="{SITE_URL}/blog/">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  {smart_banner('/blog/')}
   <meta property="og:title" content="{APP_NAME} — Blog — Geopolitics Analysis & Conflict Insights">
   <meta property="og:description" content="Weekly data-driven analysis of global conflicts, wars, and geopolitics.">
   <meta property="og:url" content="{SITE_URL}/blog/">
@@ -321,6 +321,7 @@ def generate_blog_index(posts_meta):
   <link rel="stylesheet" href="/blog.css">
   <link rel="stylesheet" href="/city.css">
   <script defer src="/city.js"></script>
+  {STORE_JS}
 </head>
 <body>
   <nav class="navbar scrolled" id="navbar">
@@ -335,7 +336,7 @@ def generate_blog_index(posts_meta):
         <a href="/news/">News</a>
         <a href="/blog/">Blog</a>
 
-        <a href="{PLAY_STORE}" target="_blank" rel="noopener" class="nav-cta">Download Free</a>
+        {NAV_CTA}
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -362,8 +363,8 @@ def generate_blog_index(posts_meta):
         <div class="cta-card">
           <h3>Get real-time updates in the app</h3>
           <p>Track 30+ conflicts live with interactive maps, ranked feeds, and personalized alerts.</p>
-          <a href="{PLAY_STORE}" target="_blank" rel="noopener" class="btn-primary">Google Play</a>
-          <a href="{APP_STORE}" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem">App Store</a>
+          <a href="{app_store_url('blog_index', 'cta')}" target="_blank" rel="noopener" class="btn-primary" data-slot="cta">App Store</a>
+          <a href="{play_url('blog_index', 'cta')}" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem" data-slot="cta">Google Play</a>
         </div>
       </section>
     </div>

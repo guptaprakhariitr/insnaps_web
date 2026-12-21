@@ -31,8 +31,11 @@ OUT_DIR = os.path.join(ROOT, "answers")
 SITE_URL = "https://insnaps.app"
 APP_NAME = "InSnaps"
 GA_ID = "G-HQQCZ7SLN5"
-PLAY_STORE = "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"
-APP_STORE = "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from store_links import (  # noqa: E402
+    APP_STORE, PLAY_STORE, NAV_CTA, STORE_JS, app_store_url, play_url, smart_banner,
+    tag_store_links, normalize_app_store_slug,
+)
 
 DEFAULT_BUZZ = os.path.join(ROOT, "..", "buzz", "content", "insnaps")
 BUZZ_DIR = os.environ.get("BUZZ_CONTENT_DIR", DEFAULT_BUZZ)
@@ -243,7 +246,7 @@ NAV = """  <nav class="navbar scrolled" id="navbar">
         <a href="/news/">News</a>
         <a href="/blog/">Blog</a>
 
-        <a href="{play}" target="_blank" rel="noopener" class="nav-cta">Download Free</a>
+        {cta}
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -254,7 +257,7 @@ NAV = """  <nav class="navbar scrolled" id="navbar">
       </div>
     </div>
   </nav>
-""".format(app=APP_NAME, play=PLAY_STORE)
+""".format(app=APP_NAME, cta=NAV_CTA)
 
 THEME_SCRIPT = """  <script>
     (function () {
@@ -273,7 +276,7 @@ THEME_SCRIPT = """  <script>
       });
     })();
   </script>
-"""
+""" + "  " + STORE_JS + "\n"
 
 
 def page_html(meta, body_html, faqs, h1, updated, authored=None):
@@ -324,7 +327,6 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
     ld = list(authored_nodes)
     if "Article" not in have:
         ld.append({
-            "@context": "https://schema.org",
             "@type": "Article",
             "headline": h1 or title,
             "description": desc,
@@ -341,7 +343,6 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
         })
     # The publisher entity itself is always emitted, authored or not.
     ld.append({
-        "@context": "https://schema.org",
         "@type": "Organization",
         "@id": org_id,
         "name": "InSnaps",
@@ -358,7 +359,6 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
     # FAQPage is the part answer engines actually consume.
     if faqs and "FAQPage" not in have:
         ld.append({
-            "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
                 {"@type": "Question", "name": q,
@@ -367,7 +367,6 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
             ],
         })
     ld.append({
-        "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
@@ -375,6 +374,12 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
             {"@type": "ListItem", "position": 3, "name": title, "item": url},
         ],
     })
+
+    for node in ld:
+        node.pop("@context", None)
+    ld = {"@context": "https://schema.org", "@graph": ld}
+
+    body_html = tag_store_links(normalize_app_store_slug(body_html), "answer")
 
     e = lambda s: html.escape(str(s), quote=True)
     return """<!DOCTYPE html>
@@ -389,8 +394,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{url}">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  {banner}
   <meta property="og:type" content="article">
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
@@ -424,8 +428,8 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
         <p>Type any place on earth on the homepage and watch the feed fill in — then get the app for the parts the web cannot do.</p>
         <div class="ans-cta-row">
           <a class="btn-primary" href="/">Try the town demo</a>
-          <a class="btn-secondary" href="{apple}" target="_blank" rel="noopener">App Store</a>
-          <a class="btn-secondary" href="{play}" target="_blank" rel="noopener">Google Play</a>
+          <a class="btn-secondary" href="{apple}" target="_blank" rel="noopener" data-slot="cta">App Store</a>
+          <a class="btn-secondary" href="{play}" target="_blank" rel="noopener" data-slot="cta">Google Play</a>
         </div>
       </aside>
     </article>
@@ -447,7 +451,9 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
 </html>
 """.format(ga=GA_ID, title=e(title), app=APP_NAME, desc=e(desc), url=e(url), site=SITE_URL,
            ld=json.dumps(ld, ensure_ascii=False), nav=NAV, h1=html.escape(h1 or title, quote=False),
-           updated_h=e(updated[:10]), body=body_html, apple=APP_STORE, play=PLAY_STORE,
+           updated_h=e(updated[:10]), body=body_html,
+           apple=app_store_url("answer", "cta"), play=play_url("answer", "cta"),
+           banner=smart_banner("/answers/%s/" % slug),
            year=datetime.now(timezone.utc).year, theme=THEME_SCRIPT)
 
 
@@ -504,6 +510,7 @@ def index_html(pages, updated):
   <meta name="description" content="Straight, sourced answers about local and world news apps — what covers your town, what to use instead of Inshorts or Ground News, and the honest trade-offs.">
   <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="{site}/answers/">
+  {banner}
   <meta property="og:type" content="website">
   <meta property="og:title" content="Answers | {app}">
   <meta property="og:description" content="Straight, sourced answers about local and world news apps.">
@@ -549,6 +556,7 @@ def index_html(pages, updated):
 </html>
 """.format(ga=GA_ID, app=APP_NAME, site=SITE_URL, ld=json.dumps(ld, ensure_ascii=False),
            nav=NAV, n=len(pages), updated_h=e(updated[:10]), cards=cards,
+           banner=smart_banner("/answers/"),
            year=datetime.now(timezone.utc).year, theme=THEME_SCRIPT)
 
 

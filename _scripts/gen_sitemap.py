@@ -29,6 +29,7 @@ STATIC = [
     ("/answers/", "0.85", "weekly"),
     ("/blog/", "0.8", "daily"),
     ("/news/", "0.85", "daily"),
+    ("/pro/", "0.8", "monthly"),
     ("/support/", "0.75", "monthly"),
     ("/products/", "0.6", "weekly"),
     ("/privacy/", "0.4", "yearly"),
