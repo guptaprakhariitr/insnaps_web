@@ -321,6 +321,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script async src="/clarity.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{GA_ID}');</script>
   <meta charset="UTF-8">
@@ -495,6 +496,7 @@ def index_html(posts, updated_iso):
     return f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script async src="/clarity.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{GA_ID}');</script>
   <meta charset="UTF-8">

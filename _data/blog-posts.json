@@ -1,49 +1,137 @@
 {
-  "generatedAt": "2026-12-24T14:47:29.408050+00:00",
+  "generatedAt": "2026-12-24T16:29:52.119640+00:00",
   "posts": [
+    {
+      "slug": "compare-how-outlets-cover-a-story",
+      "h1": "How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing",
+      "title": "How Do You Compare How Different Outlets Cover the Same Story?",
+      "description": "The short answer: Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb\u2026",
+      "read_min": 7,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/compare-how-outlets-cover-a-story-cover.svg",
+      "words": 1455
+    },
+    {
+      "slug": "daily-news-briefing-that-is-not-overwhelming",
+      "h1": "How Do You Get a Daily News Briefing That Isn\u2019t Overwhelming?",
+      "title": "How Do You Get a Daily News Briefing That Isn\u2019t Overwhelming?",
+      "description": "The short answer: Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same\u2026",
+      "read_min": 6,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/daily-news-briefing-that-is-not-overwhelming-cover.svg",
+      "words": 1301
+    },
+    {
+      "slug": "follow-a-news-story-across-outlets",
+      "h1": "How Do You Follow One News Story Across Many Outlets? A Simple System That Works",
+      "title": "How Do You Follow One News Story Across Many Outlets?",
+      "description": "The short answer: Name the story with a few stable keywords, then put every outlet\u2019s coverage of it in one place: a topic you follow in a news app, a news\u2026",
+      "read_min": 7,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/follow-a-news-story-across-outlets-cover.svg",
+      "words": 1552
+    },
+    {
+      "slug": "local-and-world-news-in-one-place",
+      "h1": "What Is the Best Way to Get Local and World News in One Place?",
+      "title": "What Is the Best Way to Get Local and World News in One Place?",
+      "description": "The short answer: Use one source that lets you set your own town and also covers the world, then choose the balance between them yourself. Most people end\u2026",
+      "read_min": 7,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/local-and-world-news-in-one-place-cover.svg",
+      "words": 1461
+    },
+    {
+      "slug": "share-a-news-topic-not-a-link",
+      "h1": "How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date",
+      "title": "How Do You Share a Whole News Topic Instead of One Link?",
+      "description": "The short answer: Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the\u2026",
+      "read_min": 6,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/share-a-news-topic-not-a-link-cover.svg",
+      "words": 1269
+    },
+    {
+      "slug": "stay-informed-without-doomscrolling",
+      "h1": "How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral",
+      "title": "How Do You Stay Informed Without Doomscrolling?",
+      "description": "The short answer: Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few\u2026",
+      "read_min": 6,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/stay-informed-without-doomscrolling-cover.svg",
+      "words": 1408
+    },
+    {
+      "slug": "track-a-war-or-conflict-reliably",
+      "h1": "How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine",
+      "title": "How Do You Track an Ongoing War or Conflict Reliably?",
+      "description": "The short answer: Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group\u2019s CrisisWatch and the\u2026",
+      "read_min": 7,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/track-a-war-or-conflict-reliably-cover.svg",
+      "words": 1443
+    },
+    {
+      "slug": "world-news-in-10-minutes-a-day",
+      "h1": "How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits",
+      "title": "How Can You Keep Up With World News in 10 Minutes a Day?",
+      "description": "The short answer: Split ten minutes into three parts: about four minutes to scan headlines from one source that mixes world and local news, about five\u2026",
+      "read_min": 7,
+      "published": "24 December 2026",
+      "published_iso": "2026-12-24",
+      "image": "https://insnaps.app/blog/assets/world-news-in-10-minutes-a-day-cover.svg",
+      "words": 1442
+    },
     {
       "slug": "how-much-local-vs-world",
       "h1": "How Much of Your Feed Should Be Local vs World News? Picking a Mix and Sticking to It",
       "title": "How Much of Your Feed Should Be Local vs World News?",
       "description": "The short answer: There is no universally correct ratio, and anyone who tells you \u201c70/30\u201d made it up. What matters is that the mix is a decision you made\u2026",
-      "read_min": 7,
+      "read_min": 8,
       "published": "1 August 2026",
       "published_iso": "2026-08-01",
       "image": "https://insnaps.app/blog/assets/how-much-local-vs-world-cover.svg",
-      "words": 1626
+      "words": 1788
     },
     {
       "slug": "is-your-news-app-personalised",
       "h1": "How to Tell If a News App Is Actually Personalised (Or Just Showing You What\u2019s Popular)",
       "title": "How to Tell If a News App Is Actually Personalised (Or Just\u2026",
       "description": "The short answer: Run four tests. Can you set your city by name and have it stick? Can you change the local\u2194global mix? Does the app re-rank for you, or\u2026",
-      "read_min": 8,
+      "read_min": 9,
       "published": "1 August 2026",
       "published_iso": "2026-08-01",
       "image": "https://insnaps.app/blog/assets/is-your-news-app-personalised-cover.svg",
-      "words": 1705
+      "words": 1872
     },
     {
       "slug": "listening-to-the-news",
       "h1": "Can You Just Listen to the News Instead of Reading It?",
       "title": "Can You Just Listen to the News Instead of Reading It?",
-      "description": "The short answer: Yes, and a lot of people already do. The Reuters Institute\u2019s Digital News Report 2025 puts podcasts at around 10% of news access, with\u2026",
+      "description": "The short answer: Yes, and a lot of people already do. The Reuters Institute\u2019s Digital News Report 2025 puts weekly news-podcast use in the US at about\u2026",
       "read_min": 8,
       "published": "1 August 2026",
       "published_iso": "2026-08-01",
       "image": "https://insnaps.app/blog/assets/listening-to-the-news-cover.svg",
-      "words": 1692
+      "words": 1778
     },
     {
       "slug": "news-deserts-what-to-do",
       "h1": "Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert",
       "title": "Your Town Has No Local Paper. Now What?",
-      "description": "The short answer: You are not imagining it. Northwestern\u2019s Medill State of Local News 2025 counted 213 US counties with no local news source at all\u2026",
-      "read_min": 8,
+      "description": "The short answer: You are not imagining it. Northwestern\u2019s Medill State of Local News 2025 counted 212 US counties with no local news source at all\u2026",
+      "read_min": 9,
       "published": "1 August 2026",
       "published_iso": "2026-08-01",
       "image": "https://insnaps.app/blog/assets/news-deserts-what-to-do-cover.svg",
-      "words": 1708
+      "words": 1879
     },
     {
       "slug": "what-counts-as-local-news",
@@ -54,7 +142,7 @@
       "published": "1 August 2026",
       "published_iso": "2026-08-01",
       "image": "https://insnaps.app/blog/assets/what-counts-as-local-news-cover.svg",
-      "words": 1661
+      "words": 1808
     }
   ]
 }

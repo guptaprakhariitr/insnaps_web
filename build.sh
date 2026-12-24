@@ -37,6 +37,7 @@ for c in conflicts:
     page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
+  <script async src=\"/clarity.js\"></script>
   <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5\"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
   <meta charset=\"UTF-8\">
@@ -232,6 +233,7 @@ for c in sorted(conflicts, key=lambda x: {'critical':0,'significant':1,'limited'
 page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
+  <script async src=\"/clarity.js\"></script>
   <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5\"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
   <meta charset=\"UTF-8\">
@@ -337,6 +339,7 @@ cat > blog/index.html << 'BLOGEOF'
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script async src="/clarity.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
   <meta charset="UTF-8">

@@ -141,6 +141,7 @@ def generate_blog_post(slug, config, articles):
     page = f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script async src="/clarity.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
   <meta charset="UTF-8">
@@ -298,6 +299,7 @@ def generate_blog_index(posts_meta):
     page = f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
+  <script async src="/clarity.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
   <meta charset="UTF-8">
