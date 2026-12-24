@@ -11,8 +11,7 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://insnaps.app/blog/middle-east-conflict/">
   <link rel="icon" type="image/png" href="/logo.png">
-  <meta name="google-play-app" content="app-id=com.prakshaappthree.appthree">
-  <meta name="apple-itunes-app" content="app-id=6762338049">
+  <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/blog/middle-east-conflict/">
   <meta property="og:title" content="Middle East Conflict Update — Gaza, Yemen, Iran News | InSnaps">
   <meta property="og:description" content="Latest news from Middle East conflicts including Israel-Palestine, Yemen, Iran tensions, and regional security.">
   <meta property="og:image" content="https://insnaps.app/insnaps_og.png">
@@ -63,6 +62,7 @@
   <link rel="stylesheet" href="/blog.css">
   <link rel="stylesheet" href="/city.css">
   <script defer src="/city.js"></script>
+  <script defer src="/store.js"></script>
 </head>
 <body>
   <nav class="navbar scrolled" id="navbar">
@@ -77,7 +77,7 @@
         <a href="/news/">News</a>
         <a href="/blog/">Blog</a>
 
-        <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="nav-cta">Download Free</a>
+        <a href="/#download" class="nav-cta dl-btn" data-slot="nav">Download Free</a>
       </div>
       <div class="nav-right">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
@@ -112,14 +112,14 @@
           <p>Can the war in Sudan widen into a regional conflict?  Al Jazeera</p>
         </article>
         <article class="blog-article-item">
-          <h3><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEd4QUN5WjN3YnZ1TUwzMFBHLURsdWx0Y3N5NXo4ZWF6MngwRmdiWE9fbWJWd0dya2M0c19NVThhRTZVRElvMXZQRnZiM1dGY2lhakpFVGUzbktIYTR4cFlNODhFZi1POVFoM3BFNC1aQnA2akRZVXdha3VsLU1QVl9Rc01ubTV2cE5rYjRNTGt1NWJfZlNyRXlval9WdUpOeVdRZ3pFMm9ad1R4VFdvTTJNMUp3b1AyUXZnRXBrU3hxZHVmaHJNZVRSa1hzUjTSAeIBQVVfeXFMTzVzOEVNWGJzZl9BYzZKSDE1ZEtVSzM2WkZLZ3o2ejE5Y1VKMjNHTkdfUFdmalBGQXZ6TTVlTVdhai1uNkNHSlVYZTA4bWlLSGJyNDU0SEh5NElzc3k3ckduZG5meDBrMWEyRG1OZW1Gc2VQVlJhNURRd29aaVRHRmdNaXNFdExDRjJfMXAyZXE5UFFGN1hoWkc5T3pfWjBSeFdTaEo4Y08wZ0ZWT3RmUnB5UXNoLUtHdWY2TVdWMjNxQmlNR0xuQndLcHFzdHhKeGhieTNKWUduSXRtZWd2UGM1Zw?oc=5" target="_blank" rel="noopener">Middle East conflict update for UAE residents: Trump, Iran, tanker attacks and Israel strikes - Gulf News</a></h3>
-          <p class="blog-article-meta">December 23, 2026 &middot; Gulf News</p>
-          <p>Middle East conflict update for UAE residents: Trump, Iran, tanker attacks and Israel strikes  Gulf News</p>
-        </article>
-        <article class="blog-article-item">
           <h3><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk56dnh3NlhYVlZ2UFNaVXEtMmEtOGlVWEN1SDg1UUVGaDg2WDIwcUUtWWhuRzAtbTBidnUzMXlyZDk2Yk1adEFRMDEzeGxQLW9mSmlsUnlCSFJsT2o2VHVHalpFMkZ4NjJDRGJMNUQycTJpeE1HOUQ0b3YtbUVTbklSclY1Zw?oc=5" target="_blank" rel="noopener">Iran Update, November 29, 2026 - Institute for the Study of War</a></h3>
           <p class="blog-article-meta">November 29, 2026 &middot; Institute for the Study of War</p>
           <p>Iran Update, November 29, 2026  Institute for the Study of War</p>
+        </article>
+        <article class="blog-article-item">
+          <h3><a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEd4QUN5WjN3YnZ1TUwzMFBHLURsdWx0Y3N5NXo4ZWF6MngwRmdiWE9fbWJWd0dya2M0c19NVThhRTZVRElvMXZQRnZiM1dGY2lhakpFVGUzbktIYTR4cFlNODhFZi1POVFoM3BFNC1aQnA2akRZVXdha3VsLU1QVl9Rc01ubTV2cE5rYjRNTGt1NWJfZlNyRXlval9WdUpOeVdRZ3pFMm9ad1R4VFdvTTJNMUp3b1AyUXZnRXBrU3hxZHVmaHJNZVRSa1hzUjTSAeIBQVVfeXFMTzVzOEVNWGJzZl9BYzZKSDE1ZEtVSzM2WkZLZ3o2ejE5Y1VKMjNHTkdfUFdmalBGQXZ6TTVlTVdhai1uNkNHSlVYZTA4bWlLSGJyNDU0SEh5NElzc3k3ckduZG5meDBrMWEyRG1OZW1Gc2VQVlJhNURRd29aaVRHRmdNaXNFdExDRjJfMXAyZXE5UFFGN1hoWkc5T3pfWjBSeFdTaEo4Y08wZ0ZWT3RmUnB5UXNoLUtHdWY2TVdWMjNxQmlNR0xuQndLcHFzdHhKeGhieTNKWUduSXRtZWd2UGM1Zw?oc=5" target="_blank" rel="noopener">Middle East conflict update for UAE residents: Trump, Iran, tanker attacks and Israel strikes - Gulf News</a></h3>
+          <p class="blog-article-meta">December 23, 2026 &middot; Gulf News</p>
+          <p>Middle East conflict update for UAE residents: Trump, Iran, tanker attacks and Israel strikes  Gulf News</p>
         </article>
         <article class="blog-article-item">
           <h3><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVndPVFV6TmIxaFlZNHNUbktXVDVSQ01BZ0FFalQzOFV6WE5IeXhqNmNCdXhaUlUxeVVxVzg5YVN1SlYxdmNjUEEzMkZfdE1LSlFsd1UyVWtRQ0VXX1lnMW9RV1E0Qmhsby1zU2N4bnplLUZ5TUY4Z184cmZNOWtHRVNkT3RKSFQ1MzFxU3VSUkU2cG5jZ2VMUWswNFRvSjRCOHJiZTNMTzZ4S3REVzBlbzNrM1pxVmlXRWV6VFYxNkxCeGJmUThFbEFkTEoyMGNUbHhQbm1qT3hPV1lTXzBV?oc=5" target="_blank" rel="noopener">The Middle East War’s Long Shadow: How the Middle East conflict is straining food, livelihoods and aid across six countries - ReliefWeb</a></h3>
@@ -147,8 +147,8 @@
         <div class="cta-card">
           <h3>Track these stories in real-time</h3>
           <p>Get live updates, conflict maps, and personalized geopolitics news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
-          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&hl=en_IN" target="_blank" rel="noopener" class="btn-primary">Google Play</a>
-          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem">App Store</a>
+          <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=blog_cta&mt=8" target="_blank" rel="noopener" class="btn-primary" data-slot="cta">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dblog%26utm_campaign%3Dcta" target="_blank" rel="noopener" class="btn-primary" style="margin-left:0.5rem" data-slot="cta">Google Play</a>
         </div>
       </section>
 
