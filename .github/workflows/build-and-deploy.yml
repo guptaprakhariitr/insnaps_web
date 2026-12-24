@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50   # IndexNow diffs against the previous tip
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -48,4 +50,16 @@ jobs:
           else
             git commit -m "chore: refresh live news layer, conflict pages, blog posts, and sitemap [$(date -u +'%Y-%m-%d %H:%MZ')]"
             git push
+          fi
+
+      # Tell Bing / IndexNow engines which pages changed. On a push, that is
+      # everything since the previous tip; on the cron, only this run's commit.
+      # Never fails the job (the script exits 0 on any ping error).
+      - name: IndexNow ping
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] && [ -n "${{ github.event.before }}" ] \
+             && git cat-file -e "${{ github.event.before }}" 2>/dev/null; then
+            python3 _scripts/indexnow.py --git-range "${{ github.event.before }}..HEAD"
+          else
+            python3 _scripts/indexnow.py --git-range "HEAD@{1}..HEAD" || true
           fi
