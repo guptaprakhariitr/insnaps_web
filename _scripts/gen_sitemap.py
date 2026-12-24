@@ -33,6 +33,7 @@ STATIC = [
     ("/support/", "0.75", "monthly"),
     ("/products/", "0.6", "weekly"),
     ("/privacy/", "0.4", "yearly"),
+    ("/terms/", "0.4", "yearly"),
     # CelebMonitor is a separate app but its legal pages live on this domain;
     # Google finds them regardless, so list them rather than leave them orphaned.
     ("/celebmonitor/privacy/", "0.3", "yearly"),
