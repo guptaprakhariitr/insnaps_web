@@ -24,6 +24,7 @@
   'use strict';
 
   var KEY = 'insnaps-city';
+  var GATE_KEY = 'insnaps-city-gate';   // 'skipped' once the visitor skips the gate
   var PHOTON = 'https://photon.komoot.io/api/';
   var NOMINATIM = 'https://nominatim.openstreetmap.org/search';
   var CITY_KEYS = ['city', 'town', 'village', 'municipality', 'hamlet', 'suburb', 'county'];
@@ -359,6 +360,7 @@
      (and the choice is remembered either way). */
   function gateEligible() {
     if (get()) return false;
+    try { if (localStorage.getItem(GATE_KEY) === 'skipped') return false; } catch (_) {}
     // Homepage only. The deep-link handlers (/a/, /t/) and the answer pages must
     // never be gated: a shared article link has to land in the app, and a
     // visitor arriving from an AI citation has to reach the answer.
@@ -379,6 +381,7 @@
             'role="combobox" aria-expanded="false" aria-controls="isGateList" aria-autocomplete="list" aria-label="Search for your city">' +
         '</div>' +
         '<ul class="hp-ac city-gate-list" id="isGateList" role="listbox" aria-label="City suggestions" hidden></ul>' +
+        '<button class="city-gate-skip" type="button">Skip for now</button>' +
       '</div>';
     document.body.appendChild(cover);
     document.documentElement.classList.add('city-gated');
@@ -398,6 +401,13 @@
 
     attach(cover.querySelector('#isGateInput'), cover.querySelector('#isGateList'),
            function () { track('city_gate_completed', {}); dismiss(); });
+
+    // The city can still be set later from the navbar chip.
+    cover.querySelector('.city-gate-skip').addEventListener('click', function () {
+      try { localStorage.setItem(GATE_KEY, 'skipped'); } catch (_) {}
+      track('city_gate_skipped', {});
+      dismiss();
+    });
 
     // Fade in on the next frame so the transition actually runs.
     requestAnimationFrame(function () {

@@ -269,3 +269,17 @@
   .conflicts-index-grid { grid-template-columns: 1fr; }
   .cta-card { padding: 1.5rem; }
 }
+
+/* Authored detail sections (_content/conflicts/*.html) */
+.conflict-detail { margin-bottom: 2.5rem; }
+.conflict-detail h2 { font-family: var(--font-display); font-size: 1.4rem; margin-bottom: 0.75rem; }
+.conflict-detail h3 { font-size: 1.05rem; margin: 1.25rem 0 0.35rem; }
+.conflict-detail p, .conflict-detail li, .conflict-detail td, .conflict-detail tbody th { color: var(--fg-secondary); line-height: 1.7; }
+.conflict-detail p { margin-bottom: 0.75rem; }
+.conflict-detail ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+.conflict-detail li { margin-bottom: 0.5rem; }
+.conflict-detail strong, .conflict-detail tbody th { color: var(--fg); }
+.conflict-detail p a, .conflict-detail li a { color: var(--accent); text-decoration: underline; }
+.conflict-table { overflow-x: auto; }
+.conflict-table table { width: 100%; border-collapse: collapse; }
+.conflict-table th, .conflict-table td { text-align: left; vertical-align: top; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border-strong); }

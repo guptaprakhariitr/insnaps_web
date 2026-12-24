@@ -102,16 +102,19 @@
   {
     "slug": "syria-civil-war",
     "title": "Syria Civil War",
-    "seoTitle": "Syria War — Updates, Timeline & Analysis | InSnaps : Swipe & Share Global News",
-    "h1": "Syria Conflict Monitor",
+    "seoTitle": "Is Syria Still at War? Who Controls What, Timeline | InSnaps",
+    "h1": "Syria Conflict: Is It Still a War, and Who Controls What?",
     "region": "Middle East",
-    "status": "Active Conflict",
+    "status": "Fragile Transition",
     "severity": "significant",
-    "keywords": "syria war update, syria civil war, syria conflict 2026, assad syria",
-    "parties": ["Syrian Government", "Opposition Forces", "Kurdish Forces (SDF)", "Various Factions"],
-    "summary": "Syria's civil war, which began in 2011, has left the country fragmented between multiple factions. While large-scale military operations have decreased, the conflict continues with ongoing airstrikes, insurgent activity, and unresolved political tensions.",
+    "keywords": "syria conflict, is syria at war, syria war, syria conflict map, who controls syria, syria war timeline",
+    "parties": ["Transitional Government", "Druze National Guard (Sweida)", "Israel", "Türkiye", "Islamic State group (ISIL)"],
+    "summary": "The war against the Assad government ended in December 2024, but Syria is not at peace. Who controls what, a timeline, dated maps and UN figures.",
     "startYear": 2011,
-    "deepLink": "insnaps://conflict/syria-civil-war"
+    "deepLink": "insnaps://conflict/syria-civil-war",
+    "detail": "syria-civil-war.html",
+    "reviewed": "25 December 2026",
+    "sources": [["EUAA, Country Guidance: Syria (December 2026), recent developments", "https://euaa.europa.eu/country-guidance-syria-2026/1-recent-developments-syria"], ["EUAA, Country Guidance: Syria (December 2026), areas of control", "https://euaa.europa.eu/country-guidance-syria-2026/31-areas-control-and-influence"], ["Security Council Report, Syria briefing (December 2026)", "https://www.securitycouncilreport.org/whatsinblue/2026/12/syria-briefing-and-consultations-23.php"], ["UN News, Security Council on Syria (December 2026)", "https://news.un.org/en/story/2026/12/1168990"], ["Political Geography Now, Syria control map (August 2026)", "https://www.polgeonow.com/2026/08/map-report-syria-situation-2026-update-kurdish-sdf-integration.html"]]
   },
   {
     "slug": "india-pakistan",

@@ -34,12 +34,21 @@ for c in conflicts:
     # 95-107 chars and Google cut off the descriptive half.
     seo_title = c['seoTitle'].replace('InSnaps : Swipe & Share Global News', 'InSnaps')
 
+    # Optional authored body: _content/conflicts/<slug>.html, named by 'detail'.
+    # It replaces the one-paragraph overview; 'reviewed' and 'sources' go with it.
+    overview = f'<section class=\"conflict-summary\">\n        <h2>Overview</h2>\n        <p>{esc(c[\"summary\"])}</p>\n      </section>'
+    meta_note = 'Updated regularly'
+    source_note = 'Sources include Reuters, BBC, Al Jazeera, UCDP, and other verified outlets.'
+    if c.get('detail'):
+        with open(os.path.join('_content/conflicts', c['detail']), encoding='utf-8') as d:
+            overview = d.read().strip()
+        meta_note = 'Last reviewed ' + esc(c['reviewed'])
+        source_note = 'Sources: ' + '; '.join(f'<a href=\"{esc(u)}\" target=\"_blank\" rel=\"noopener\">{esc(t)}</a>' for t, u in c['sources']) + '.'
+
     page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
-  <script async src=\"/clarity.js\"></script>
-  <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5\"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
+  <script src=\"/analytics.js\"></script>
   <meta charset=\"UTF-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
   <title>{esc(seo_title)}</title>
@@ -133,7 +142,7 @@ for c in conflicts:
           <span class=\"conflict-region\">{esc(c['region'])}</span>
         </div>
         <h1>{esc(c['h1'])}</h1>
-        <p class=\"conflict-meta\">Tracking since {esc(str(c.get('startYear','')))} &middot; Updated regularly</p>
+        <p class=\"conflict-meta\">Since {esc(str(c.get('startYear','')))} &middot; {meta_note}</p>
         <a class=\"conflict-follow\" href=\"/t/{slug}\" data-slot=\"follow\">
           <img src=\"/logo.png\" alt=\"\" width=\"22\" height=\"22\">
           <span>Follow this conflict in the InSnaps app</span>
@@ -141,10 +150,7 @@ for c in conflicts:
         </a>
       </header>
 
-      <section class=\"conflict-summary\">
-        <h2>Overview</h2>
-        <p>{esc(c['summary'])}</p>
-      </section>
+      {overview}
 
       <section class=\"conflict-parties\">
         <h2>Key Parties</h2>
@@ -153,8 +159,8 @@ for c in conflicts:
 
       <section class=\"conflict-cta\">
         <div class=\"cta-card\">
-          <h3>Track this conflict in real-time</h3>
-          <p>Get live updates, interactive maps, and timeline data in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
+          <h3>Follow this conflict in the app</h3>
+          <p>Get the world map of active conflicts, a timeline and related news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflict', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
@@ -169,7 +175,7 @@ for c in conflicts:
       </section>
 
       <section class=\"conflict-disclaimer\">
-        <p>This page provides a summary for informational purposes. For the latest real-time updates, open <strong>InSnaps : Swipe & Share Global News</strong>. Sources include Reuters, BBC, Al Jazeera, UCDP, and other verified outlets.</p>
+        <p>This page provides a summary for informational purposes. For the latest real-time updates, open <strong>InSnaps : Swipe & Share Global News</strong>. {source_note}</p>
       </section>
     </div>
   </main>
@@ -233,9 +239,7 @@ for c in sorted(conflicts, key=lambda x: {'critical':0,'significant':1,'limited'
 page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
-  <script async src=\"/clarity.js\"></script>
-  <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5\"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
+  <script src=\"/analytics.js\"></script>
   <meta charset=\"UTF-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
   <title>Active Conflicts & Wars in $YEAR — Global Conflict Tracker | InSnaps</title>
@@ -289,7 +293,7 @@ page = f'''<!DOCTYPE html>
       <section class=\"conflict-cta\" style=\"margin-top:3rem\">
         <div class=\"cta-card\">
           <h3>Track all conflicts in real-time</h3>
-          <p>Get live updates, interactive maps, and personalized alerts in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
+          <p>Get the world map of active conflicts, timelines and related news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflicts_index', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
@@ -339,9 +343,7 @@ cat > blog/index.html << 'BLOGEOF'
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <script async src="/clarity.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
+  <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog — Geopolitics Analysis & Conflict Insights | InSnaps</title>

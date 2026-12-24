@@ -187,12 +187,15 @@
   transition: opacity 420ms ease;
 }
 .city-gate.is-shown { opacity: 1; }
+/* Keep the skip button clear of the consent bar on short screens. */
+body:has(> .ck-bar) .city-gate { padding-bottom: 230px; }
 
 html.city-gated,
 html.city-gated body { overflow: hidden; }
 /* Hold the page itself back until the gate is answered, then fade it in. */
-html.city-gated body > *:not(.city-gate) { opacity: 0; }
-html.city-gate-done body > *:not(.city-gate) {
+/* .ck-bar is the consent bar (analytics.js): invisible but clickable is worse than visible. */
+html.city-gated body > *:not(.city-gate):not(.ck-bar) { opacity: 0; }
+html.city-gate-done body > *:not(.city-gate):not(.ck-bar) {
   animation: city-site-in 460ms ease forwards;
 }
 @keyframes city-site-in { from { opacity: 0; } to { opacity: 1; } }
@@ -220,6 +223,20 @@ html.city-gate-done body > *:not(.city-gate) {
   color: var(--fg-secondary);
 }
 .city-gate-panel .city-dlg-field { text-align: left; }
+.city-gate-skip {
+  margin-top: 14px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  background: none;
+  color: var(--fg-secondary);
+  font: inherit;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.city-gate-skip:hover { color: var(--fg); }
 .city-gate-list {
   position: static;
   margin-top: 8px;
@@ -230,5 +247,5 @@ html.city-gate-done body > *:not(.city-gate) {
 
 @media (prefers-reduced-motion: reduce) {
   .city-gate, .city-gate-panel { transition: none; }
-  html.city-gate-done body > *:not(.city-gate) { animation: none; opacity: 1; }
+  html.city-gate-done body > *:not(.city-gate):not(.ck-bar) { animation: none; opacity: 1; }
 }

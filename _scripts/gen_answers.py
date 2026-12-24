@@ -385,9 +385,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
     return """<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <script async src="/clarity.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{ga}');</script>
+  <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title} | {app}</title>
@@ -503,9 +501,7 @@ def index_html(pages, updated):
     return """<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <script async src="/clarity.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','{ga}');</script>
+  <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Answers | {app}</title>

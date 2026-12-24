@@ -141,9 +141,7 @@ def generate_blog_post(slug, config, articles):
     page = f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <script async src="/clarity.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
+  <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{esc(config['seo_title'])}</title>
@@ -299,9 +297,7 @@ def generate_blog_index(posts_meta):
     page = f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <script async src="/clarity.js"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQQCZ7SLN5"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}};gtag('js',new Date());gtag('config','G-HQQCZ7SLN5');</script>
+  <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog — Geopolitics Analysis & Conflict Insights | {APP_NAME}</title>
