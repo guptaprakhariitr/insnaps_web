@@ -65,7 +65,7 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [Cheaper Ground News Alternative](https://insnaps.app/answers/ground-news-alternative-cheaper/)
 - [Inshorts Alternative: Honest Comparison](https://insnaps.app/answers/inshorts-alternative/)
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
-- [News App That Actually Covers My Town](https://insnaps.app/answers/news-app-that-covers-my-town/)
+- [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
 - [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/)
 
 ## Conflict tracker
