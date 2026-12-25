@@ -283,3 +283,12 @@
 .conflict-table { overflow-x: auto; }
 .conflict-table table { width: 100%; border-collapse: collapse; }
 .conflict-table th, .conflict-table td { text-align: left; vertical-align: top; padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--border-strong); }
+
+/* A four-column table is unreadable on a phone: show each row as a block. */
+@media (max-width: 720px) {
+  .conflict-table-stack thead { display: none; }
+  .conflict-table-stack table, .conflict-table-stack tbody, .conflict-table-stack tr, .conflict-table-stack th, .conflict-table-stack td { display: block; }
+  .conflict-table-stack tr { padding: 0.9rem 0; border-bottom: 1px solid var(--border-strong); }
+  .conflict-table-stack th, .conflict-table-stack td { padding: 0.15rem 0; border-bottom: 0; }
+  .conflict-table-stack td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--fg); }
+}

@@ -35,14 +35,17 @@ for c in conflicts:
     seo_title = c['seoTitle'].replace('InSnaps : Swipe & Share Global News', 'InSnaps')
 
     # Optional authored body: _content/conflicts/<slug>.html, named by 'detail'.
-    # It replaces the one-paragraph overview; 'reviewed' and 'sources' go with it.
+    # It replaces the one-paragraph overview; 'reviewed' and 'sources'
+    # also work without it, for a page whose one paragraph has a date and sources.
     overview = f'<section class=\"conflict-summary\">\n        <h2>Overview</h2>\n        <p>{esc(c[\"summary\"])}</p>\n      </section>'
     meta_note = 'Updated regularly'
     source_note = 'Sources include Reuters, BBC, Al Jazeera, UCDP, and other verified outlets.'
     if c.get('detail'):
         with open(os.path.join('_content/conflicts', c['detail']), encoding='utf-8') as d:
             overview = d.read().strip()
+    if c.get('reviewed'):
         meta_note = 'Last reviewed ' + esc(c['reviewed'])
+    if c.get('sources'):
         source_note = 'Sources: ' + '; '.join(f'<a href=\"{esc(u)}\" target=\"_blank\" rel=\"noopener\">{esc(t)}</a>' for t, u in c['sources']) + '.'
 
     page = f'''<!DOCTYPE html>
@@ -52,7 +55,7 @@ for c in conflicts:
   <meta charset=\"UTF-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
   <title>{esc(seo_title)}</title>
-  <meta name=\"description\" content=\"{esc(c['summary'][:160])}\">
+  <meta name=\"description\" content=\"{esc(c['summary'] if len(c['summary'])<=160 else c['summary'][:159].rsplit(' ',1)[0].rstrip(',.;:')+'…')}\">
   <meta name=\"keywords\" content=\"{esc(c.get('keywords',''))}\">
   <meta name=\"robots\" content=\"index, follow\">
   <link rel=\"canonical\" href=\"$SITE_URL/conflicts/{slug}/\">
@@ -73,8 +76,8 @@ for c in conflicts:
     \"@graph\": [
     {{
       \"@type\": \"Article\",
-      \"headline\": \"{esc(c['title'])}\",
-      \"description\": \"{esc(c['summary'][:200])}\",
+      \"headline\": {json.dumps(c['title'], ensure_ascii=False)},
+      \"description\": {json.dumps(c['summary'], ensure_ascii=False)},
       \"url\": \"$SITE_URL/conflicts/{slug}/\",
       \"inLanguage\": \"en\",
       \"isAccessibleForFree\": true,
@@ -236,21 +239,33 @@ for c in sorted(conflicts, key=lambda x: {'critical':0,'significant':1,'limited'
         <span class=\"conflict-index-region\">{esc(c['region'])}</span>
       </a>'''
 
+# Authored part of the index: _content/conflicts/_index.html (the list of wars)
+# and _data/conflicts_index.json (title, review date, FAQ, sources).
+esc = lambda s: html.escape(str(s))
+with open('_data/conflicts_index.json', encoding='utf-8') as f:
+    ix = json.load(f)
+with open('_content/conflicts/_index.html', encoding='utf-8') as f:
+    ix_body = f.read().strip()
+faq_html = ''.join(f'<h3>{esc(q)}</h3><p>{esc(a)}</p>' for q, a in ix['faq'])
+src_html = '; '.join(f'<a href=\"{esc(u)}\" target=\"_blank\" rel=\"noopener\">{esc(t)}</a>' for t, u in ix['sources'])
+faq_ld = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+    {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in ix['faq']]}, ensure_ascii=False)
+
 page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
   <script src=\"/analytics.js\"></script>
   <meta charset=\"UTF-8\">
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">
-  <title>Active Conflicts & Wars in $YEAR — Global Conflict Tracker | InSnaps</title>
-  <meta name=\"description\" content=\"Track all active conflicts and wars worldwide in $YEAR. Interactive conflict map, live updates from Reuters, BBC, UCDP. Monitor 30+ ongoing wars and crises.\">
-  <meta name=\"keywords\" content=\"active conflicts 2026, ongoing wars 2026, list of active conflicts, global conflict tracker, world wars map, conflict monitor\">
+  <title>{esc(ix['title'])}</title>
+  <meta name=\"description\" content=\"{esc(ix['description'])}\">
+  <meta name=\"keywords\" content=\"ongoing wars, wars happening now, list of ongoing wars, current wars, active conflicts, countries at war\">
   <meta name=\"robots\" content=\"index, follow\">
   <link rel=\"canonical\" href=\"$SITE_URL/conflicts/\">
   <link rel=\"icon\" type=\"image/png\" href=\"/logo.png\">
   {smart_banner('/conflicts/')}
-  <meta property=\"og:title\" content=\"Active Conflicts & Wars in $YEAR | InSnaps : Swipe & Share Global News\">
-  <meta property=\"og:description\" content=\"Track all active conflicts worldwide. 30+ wars monitored in real-time.\">
+  <meta property=\"og:title\" content=\"{esc(ix['h1'])}\">
+  <meta property=\"og:description\" content=\"{esc(ix['description'])}\">
   <meta property=\"og:url\" content=\"$SITE_URL/conflicts/\">
   <meta property=\"og:type\" content=\"website\">
   <meta property=\"og:image\" content=\"$SITE_URL/insnaps_og.png\">
@@ -260,6 +275,7 @@ page = f'''<!DOCTYPE html>
   <link rel=\"stylesheet\" href=\"/style.css\">
   <link rel=\"stylesheet\" href=\"/conflict-page.css\">\n  <link rel=\"stylesheet\" href=\"/city.css\">\n  <script defer src=\"/city.js\"></script>
   {STORE_JS}
+  <script type=\"application/ld+json\">{faq_ld}</script>
 </head>
 <body>
   <nav class=\"navbar scrolled\" id=\"navbar\">
@@ -284,15 +300,27 @@ page = f'''<!DOCTYPE html>
   <main class=\"conflict-page\">
     <div class=\"container\">
       <nav class=\"breadcrumb\"><a href=\"/\">Home</a> &rsaquo; <span>Conflicts</span></nav>
-      <header class=\"conflict-header\" style=\"margin-bottom:3rem\">
-        <h1>Active Conflicts & Wars — {$YEAR}</h1>
-        <p class=\"conflict-meta\">Tracking {len(conflicts)} conflicts and crises worldwide. Updated regularly.</p>
+      <header class=\"conflict-header\">
+        <h1>{esc(ix['h1'])}</h1>
+        <p class=\"conflict-meta\">Last reviewed {esc(ix['reviewed'])}</p>
       </header>
+
+      {ix_body}
+
+      <section class=\"conflict-detail\">
+        <h2>Common questions</h2>
+        {faq_html}
+      </section>
+
+      <section class=\"conflict-detail\">
+        <h2>All {len(conflicts)} conflicts and tensions we track</h2>
+      </section>
       <div class=\"conflicts-index-grid\">{cards}
       </div>
+      <p class=\"conflict-meta\" style=\"margin-top:2rem\">Sources: {src_html}.</p>
       <section class=\"conflict-cta\" style=\"margin-top:3rem\">
         <div class=\"cta-card\">
-          <h3>Track all conflicts in real-time</h3>
+          <h3>Follow a conflict in the app</h3>
           <p>Get the world map of active conflicts, timelines and related news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflicts_index', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
