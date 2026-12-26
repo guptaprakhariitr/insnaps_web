@@ -426,22 +426,63 @@
   },
   {
     "slug": "afghanistan",
-    "title": "Afghanistan Under Taliban",
-    "seoTitle": "Afghanistan Taliban Update — Security & Humanitarian Tracker | InSnaps : Swipe & Share Global News",
-    "h1": "Afghanistan Situation Monitor",
+    "title": "Afghanistan Conflict",
+    "seoTitle": "Is Afghanistan Still at War? Taliban, Pakistan Strikes, Timeline | InSnaps",
+    "h1": "Afghanistan Conflict: Is It Still a War, and Who Is Fighting?",
     "region": "Asia",
-    "status": "Taliban Rule, Armed Opposition",
+    "status": "Border Conflict With Pakistan",
     "severity": "significant",
-    "keywords": "afghanistan taliban update, afghanistan 2026, taliban government, isis afghanistan",
+    "keywords": "is afghanistan at war, afghanistan conflict, afghanistan pakistan conflict, who controls afghanistan, afghanistan war timeline",
     "parties": [
       "Taliban Government",
-      "ISIS-K",
-      "National Resistance Front"
+      "Pakistan",
+      "NRF and AFF (armed opposition)",
+      "Islamic State Khorasan Province (ISKP)"
     ],
-    "summary": "Since the Taliban takeover in August 2021, Afghanistan faces a severe humanitarian crisis, economic collapse, and ongoing security threats from ISIS-K. The country remains internationally isolated, with women's rights severely curtailed.",
+    "summary": "The war for control ended in 2021, but Afghanistan and Pakistan are in open conflict and armed groups attack the Taliban. Who is fighting, and a timeline.",
     "startYear": 2001,
     "escalationYear": 2021,
-    "deepLink": "insnaps://conflict/afghanistan"
+    "deepLink": "insnaps://conflict/afghanistan",
+    "detail": "afghanistan.html",
+    "reviewed": "26 December 2026",
+    "sources": [
+      [
+        "Al Jazeera, Afghanistan and Pakistan strikes (23–24 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+      ],
+      [
+        "AP via Arab News, Afghan retaliation claim (24 December 2026)",
+        "https://www.arabnews.com/world/afghanistan-claims-retaliatory-overnight-strikes-on-a-pakistani-intelligence-site-3017607"
+      ],
+      [
+        "CFR Global Conflict Tracker, Afghanistan and Pakistan",
+        "https://www.cfr.org/global-conflict-tracker/conflict/war-afghanistan"
+      ],
+      [
+        "Security Council Report, Afghanistan (December 2026)",
+        "https://www.securitycouncilreport.org/monthly-forecast/2026-12/afghanistan-36.php"
+      ],
+      [
+        "EUAA, Country Guidance: Afghanistan, recent security events (June 2026)",
+        "https://www.euaa.europa.eu/country-guidance-afghanistan/security-situation-afghanistan-recent-events"
+      ],
+      [
+        "Afghanistan International on the IFRC report (December 2026)",
+        "https://www.afintl.com/en/202612164337"
+      ],
+      [
+        "Long War Journal on the UN report (16 December 2026)",
+        "https://www.longwarjournal.org/archives/2026/12/un-report-verified-anti-taliban-resistance-attacks-surge-sevenfold-year-over-year.php"
+      ],
+      [
+        "Al Jazeera, Taliban recognition (August 2026)",
+        "https://www.aljazeera.com/economy/2026/8/20/taliban-secures-pragmatic-global-alliances-without-formal-recognition"
+      ],
+      [
+        "UNICEF, Afghanistan appeal",
+        "https://www.unicef.org/appeals/afghanistan"
+      ]
+    ]
   },
   {
     "slug": "lebanon",
