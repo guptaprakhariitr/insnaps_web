@@ -41,7 +41,7 @@ Underneath: aggregation from **many publishers, including Reuters, BBC, Al Jazee
 |---|---|---|---|---|
 | Format | Visual swipe cards; Pulse mode narrated + auto-advancing | 60-word text briefs, swipeable | Story pages with bias breakdown | Local feed + community posts |
 | Story length | Card summary, full article one tap away; Reading depth slider | Fixed at ≤60 words | Full articles offsite | Mixed |
-| Narration / audio | Yes — text-to-speech; 10 narrated stories a day free, unlimited on Pro | Text briefs | No | No |
+| Narration / audio | Yes — text-to-speech; 10 narrated stories a day free, unlimited on Pro | Text briefs | Short Audio Briefings of the top stories | No |
 | Local level | Named localities worldwide, where English-language coverage exists; local and national boosted 3× | India-centric national categories | Local feed by location; not its focus | US metros/ZIPs only |
 | Languages | Interface in 11 languages; **news English-only** | English and Hindi news | English | English |
 | Bias comparison | No | No | Yes — best in category | No |
@@ -91,6 +91,7 @@ Don't take it on faith, and we'd rather say so plainly: InSnaps is an early-stag
 - InSnaps on Google Play: https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree
 - InSnaps on the App Store: https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 - Ground News (bias comparison; current plans on its site): https://ground.news/
+- Ground News on the App Store (Audio Briefings): https://apps.apple.com/us/app/ground-news/id1324203419
 
 ## Structured Data (JSON-LD)
 
@@ -104,7 +105,7 @@ Don't take it on faith, and we'd rather say so plainly: InSnaps is an early-stag
       "description": "Inshorts does 60-word text briefs, India-first. InSnaps adds narrated visual cards, named localities, and a mix you control. Free plan with limits; Pro from $2.99/mo.",
       "image": "https://insnaps.app/answers/assets/inshorts-alternative-hero.jpg",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-26",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

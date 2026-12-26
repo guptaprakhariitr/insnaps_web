@@ -80,31 +80,61 @@
   {
     "slug": "yemen-war",
     "title": "Yemen War",
-    "seoTitle": "Yemen War: Houthis, Aden and Saudi Arabia, December 2026 | InSnaps : Swipe & Share Global News",
-    "h1": "Yemen Conflict Monitor",
+    "seoTitle": "War in Yemen 2026: Map in Words, Who Controls What, Timeline | InSnaps",
+    "h1": "War in Yemen: Who Controls What, and What Is Happening Now",
     "region": "Middle East",
     "status": "Active War",
     "severity": "critical",
-    "keywords": "yemen war update, houthi, yemen conflict 2026, yemen crisis, red sea attacks",
+    "keywords": "war in yemen map, yemen war, is there still a war in yemen, who controls yemen, houthi map, yemen conflict timeline",
     "parties": [
       "Houthi Movement (Ansar Allah)",
+      "Yemeni Government",
       "Saudi-led Coalition",
-      "Yemeni Government"
+      "Southern Transitional Council (STC)"
     ],
-    "summary": "Yemen's war intensified again in 2026. The Houthis started an offensive in September and advanced toward Aden, the seat of the internationally recognised government. The Houthis and Saudi Arabia exchange cross-border strikes, and the city of Taiz is under siege.",
+    "summary": "Yes, Yemen is still at war. Who controls Sanaa, Taiz, Aden, Marib and the Red Sea coast, why the 2022 truce collapsed, and a dated timeline.",
     "startYear": 2014,
     "deepLink": "insnaps://conflict/yemen-war",
-    "reviewed": "25 December 2026",
+    "reviewed": "26 December 2026",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "Al Jazeera, maps of control over ten years (20 October 2026)",
+        "https://www.aljazeera.com/news/2026/10/20/yemen-maps-show-10-years-of-changing-control"
       ],
       [
-        "Security Council Report, Yemen, December 2026",
-        "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php"
+        "Al Jazeera, Taiz and famine warning (22 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine"
+      ],
+      [
+        "Al Jazeera, attacks on Saudi power stations (19 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      ],
+      [
+        "Al Jazeera, siege of Taiz (11 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"
+      ],
+      [
+        "Associated Press via Naharnet, air strikes in Houthi-held areas (16 December 2026)",
+        "https://naharnet.com/stories/en/324470-houthis-report-airstrikes-in-rebel-held-areas-of-yemen"
+      ],
+      [
+        "The National, government claims on Mocha (5 October 2026)",
+        "https://www.thenationalnews.com/news/gulf/2026/10/05/yemen-government-forces-claim-bab-al-mandeb-gains-as-saudi-coalition-says-100-jets-join-houthi-offensive/"
+      ],
+      [
+        "Al Jazeera, how the truce broke down (July 2026)",
+        "https://www.aljazeera.com/features/2026/7/14/why-yemens-long-no-war-no-peace-deadlock-may-be-ending"
+      ],
+      [
+        "CFR Global Conflict Tracker, Yemen",
+        "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+      ],
+      [
+        "UNICEF, Yemen appeal 2027 (PDF)",
+        "https://www.unicef.org/media/187211/file/2027-HAC-Appeal-Yemen.pdf"
       ]
-    ]
+    ],
+    "detail": "yemen-war.html"
   },
   {
     "slug": "ethiopia-tigray",

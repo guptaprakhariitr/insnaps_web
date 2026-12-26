@@ -16,6 +16,8 @@ A lazy story gets told about young people and news: they don't care. The data sa
 
 The Reuters Institute *Digital News Report 2025* found social-video news consumption rose from **52% in 2020 to 65% in 2025** across markets, and that among **18–24-year-olds, 44% name social media and video networks as their main news source** ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary)). It also found a growing share of people actively avoiding news; for under-35s that is partly because news feels **too hard to understand**: across countries, under-35s are much more likely to say the news is too hard to follow or understand.
 
+The 2026 report adds AI chatbots to that group: globally, more than half (**52%**) of respondents aged 18–24 now say that social media, video networks and AI chatbots are their main way of getting news ([Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf)).
+
 Read those together and the conclusion is uncomfortable for news apps: the audience has moved to a visual, narrated, auto-advancing, thumb-driven format, and most news apps still ship a reverse-chronological list of headlines linking to long articles. Competition for a 22-year-old's attention is not another newspaper, it's a vertical video feed.
 
 There's a second problem. Medill's *State of Local News 2025* counted **212 US counties with no local news source at all**, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/)). When local news disappears, people fall back on social feeds. A news app that only does national politics doesn't fill that gap.
@@ -43,9 +45,23 @@ Everything else in the app runs on the same "you set it" principle:
 | **Apple News** | Magazine-style article lists | Some narrated audio stories (News+) | Limited, mostly US/UK/AU/CA metros | Free; News+ paid |
 | **Google News** | Headline cards + article links | Read-aloud via assistant, not a built-in card format | Metro-level, thins out fast | Free |
 | **SmartNews** | Mass aggregated headline lists | No | Some US local channels | Free |
-| **Ground News** | Story pages with bias/ownership breakdown | No | Local feed by location; not its focus | Free tier; paid plans (see ground.news) |
+| **Ground News** | Story pages with bias/ownership breakdown | Short Audio Briefings of the top stories | Local feed by location; not its focus | Free tier; paid plans (see ground.news) |
 
 Honest read: **Inshorts is better if you want fast text briefs about India**: mature, huge, and very good at that one job. **Ground News is better if you want to see how left, centre and right framed the same story**: its comparison and Blindspot features are the category standard and InSnaps has no equivalent. InSnaps' claim is the combination: a narrated visual format, a mix you control, and coverage that reaches your actual town.
+
+## If you want a daily digest for work, not a feed
+
+Many young professionals don't need another app. They need one short summary before work. For that, a free email newsletter is often the better choice:
+
+| Digest | Good for | Format |
+|---|---|---|
+| **1440** | A broad daily summary: business, science, health, society, world | Free daily email |
+| **TLDR** | People who work in tech or startups | Free daily email |
+| **theSkimm** | The day's top headlines, aimed at women | Daily email |
+| **The Morning (New York Times)** | Understanding what happened and why it matters; for readers in the US and Canada | Daily email |
+| **InSnaps** | News about your own town next to world news, read or listened to | App: free plan with ads and daily limits; optional daily briefings by notification |
+
+We found no public data on how many Gen Z professionals read each digest, so this list is sorted by use, not by popularity. The simple rule: choose an email if you want an editor to pick the news and then stop. Choose an app if you want to pick the topics and the place yourself.
 
 ## What it won't do
 
@@ -64,6 +80,9 @@ InSnaps (insnaps.app) is one strong fit if the format is why you don't use news 
 ### Is there a news app that works like a short-video feed?
 Pulse mode is the closest thing inside a real news app: image, typed caption, text-to-speech, auto-advancing cards, swipe to move on. The difference from a social video feed is what's behind each card: sourced stories from outlets including Reuters, BBC, Al Jazeera and NPR, rather than creator commentary.
 
+### Which news digest is good for Gen Z professionals?
+1440 for a broad daily email, TLDR for tech, and theSkimm for headlines aimed at women. They arrive once a day, and 1440 and TLDR say they are free. If you also want news about your own town, or want to listen, an app such as InSnaps fits better. We found no public data that ranks digests by Gen Z readers.
+
 ### Do young people actually avoid news, or just long articles?
 The Reuters Institute's 2025 report suggests it's largely the packaging: social-video news grew from 52% of people in 2020 to 65% in 2025, 44% of 18–24s call social media and video networks their main news source, and under-35s are much more likely to say the news is too hard to follow or understand. The appetite is there; the wall-of-text delivery is what's skipped.
 
@@ -76,6 +95,12 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
 ## Sources
 
 - Reuters Institute, *Digital News Report 2025*: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
+- Reuters Institute, *Digital News Report 2026*: https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf
+- 1440: https://join1440.com/today
+- TLDR: https://tldr.tech/
+- theSkimm newsletters: https://www.theskimm.com/newsletters
+- The Morning, New York Times: https://www.nytimes.com/newsletters/morning-briefing
+- Ground News on the App Store (Audio Briefings): https://apps.apple.com/us/app/ground-news/id1324203419
 - Medill / Northwestern, *The State of Local News 2025*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
 - InSnaps, official site: https://insnaps.app
 - InSnaps free plan, Pro and free trial (first-party): https://insnaps.app/pro/
@@ -95,7 +120,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse narrates 10 stories a day free; Pro from $2.99/mo. Honest limits: English-only, early-stage app.",
       "image": "https://insnaps.app/answers/assets/best-news-app-for-gen-z-hero.jpg",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-26",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

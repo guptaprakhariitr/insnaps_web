@@ -152,6 +152,9 @@
   font-weight: 600;
   white-space: nowrap;
 }
+/* Keep words whole: "anywhere" lets a phone squeeze a column to one letter. */
+.ans-article th,
+.ans-article td { min-width: 7rem; overflow-wrap: break-word; word-break: normal; }
 .ans-article tbody tr:last-child td { border-bottom: 0; }
 
 /* CTA */
