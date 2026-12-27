@@ -707,18 +707,74 @@
   {
     "slug": "west-papua",
     "title": "West Papua Independence Movement",
-    "seoTitle": "West Papua Independence Movement — Updates & Analysis | InSnaps : Swipe & Share Global News",
-    "h1": "West Papua Conflict Monitor",
+    "seoTitle": "West Papua Conflict 2026: What Is Happening, Map in Words, Timeline | InSnaps",
+    "h1": "West Papua Conflict: What Is Happening Now, and Why",
     "region": "Asia-Pacific",
     "status": "Active Insurgency",
     "severity": "limited",
-    "keywords": "west papua independence, west papua conflict, free papua movement, opn",
+    "keywords": "west papua conflict, west papua independence, free papua movement, is there a war in west papua, papua riots december 2026, west papua timeline",
     "parties": [
       "Indonesia",
       "West Papua National Liberation Army (TPNPB)"
     ],
-    "summary": "The West Papua independence movement has intensified in recent years, with the armed wing of the Free Papua Movement carrying out increased attacks against Indonesian security forces. The conflict remains one of the least covered globally.",
+    "summary": "Yes, West Papua has a long-running armed conflict. What happened in the December 2026 riots, who is fighting, the six provinces, and a dated timeline.",
     "startYear": 1963,
-    "deepLink": "insnaps://conflict/west-papua"
+    "deepLink": "insnaps://conflict/west-papua",
+    "reviewed": "27 December 2026",
+    "detail": "west-papua.html",
+    "sources": [
+      [
+        "Human Rights Watch, violence in Indonesia’s Papua provinces (17 December 2026)",
+        "https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest"
+      ],
+      [
+        "ABC News (Australia), independence conflict (12 December 2026)",
+        "https://www.abc.net.au/news/2026-12-12/papua-forgotten-independence-war-on-australia-doorstep/107484492"
+      ],
+      [
+        "Al Jazeera, protests and referendum call (10 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/10/hundreds-of-papuans-protest-in-indonesia-call-for-independence-referendum"
+      ],
+      [
+        "ABC News (Australia), evacuations and hoax arrests (9 December 2026)",
+        "https://www.abc.net.au/news/2026-12-09/thousands-evacuated-after-papua-violence-hoax-arrests/107479110"
+      ],
+      [
+        "Al Jazeera, police death toll (4 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      ],
+      [
+        "Asia News Network, unrest in Papua cities (December 2026)",
+        "https://asianews.network/at-least-47-killed-thousands-flee-homes-as-deadly-unrest-grips-indonesias-papua-region/"
+      ],
+      [
+        "Asia News Network, civil groups on the response (December 2026)",
+        "https://asianews.network/civil-groups-warn-against-security-heavy-approach-to-unrest-in-indonesias-papua/"
+      ],
+      [
+        "Human Rights Monitor, displacement update (November 2026)",
+        "https://humanrightsmonitor.org/reports/idp-update-november26-security-operations-and-new-troop-deployments-trigger-further-displacements-across-west-papua/"
+      ],
+      [
+        "Human Rights Monitor, committee report on 2026 (19 October 2026)",
+        "https://humanrightsmonitor.org/news/dpd-papua-special-committee-reports-124000-displaced-and-59-killed-in-2026/"
+      ],
+      [
+        "Human Rights Monitor, Tambrauw (23 December 2026)",
+        "https://humanrightsmonitor.org/case/military-raid-in-tambrauw-allegedly-accompanied-by-extrajudicial-killing-torture-and-civilian-displacement/"
+      ],
+      [
+        "Asia News Network, Kembru killings (April 2026)",
+        "https://asianews.network/rights-body-suspects-soldiers-behind-killing-of-civilians-in-indonesias-papua/"
+      ],
+      [
+        "Al Jazeera, pilot freed (21 September 2024)",
+        "https://www.aljazeera.com/news/2024/9/21/indonesian-pilot-phillip-mehrtens-freed-by-papua-rebels-after-19-months"
+      ],
+      [
+        "National Security Archive, the 1969 Act of Free Choice",
+        "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB128/"
+      ]
+    ]
   }
 ]

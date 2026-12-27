@@ -175,9 +175,19 @@ def is_english(text):
     return True
 
 
+def _load_fold():
+    """The accent table of t/index.html, so that this build uses the shared slug contract."""
+    with open(os.path.join(os.path.dirname(__file__), "..", "t", "index.html"), encoding="utf-8") as f:
+        m = re.search(r"ASCII_FOLD\s*=\s*\{(.*?)\};", f.read(), re.S)
+    return str.maketrans(dict(re.findall(r"'([^']+)'\s*:\s*'([^']*)'", m.group(1))))
+
+
+_FOLD = _load_fold()
+
+
 def slugify(text):
     """Same normalization as t/index.html and the app's topicSlug()."""
-    s = (text or "").strip().lower()
+    s = (text or "").strip().lower().translate(_FOLD)
     s = re.sub(r"[\s_]+", "-", s)
     s = re.sub(r"[^a-z0-9-]", "", s)
     s = re.sub(r"-{2,}", "-", s).strip("-")
