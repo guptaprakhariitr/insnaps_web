@@ -8,10 +8,13 @@ Now one script runs after every generator and reads what they actually wrote.
 
 lastmod is per-URL and real where we know it (a post's dateModified, a
 conflict's updated stamp). Faking a fresh lastmod on 50 URLs every night trains
-crawlers to ignore the field.
+crawlers to ignore the field. Until 27 Dec 2026 a page without a known date got the build
+time anyway; now it gets no lastmod, and only pages that really change with every build
+(home, live, blog and news roundups) get the build time.
 """
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 from xml.sax.saxutils import escape
@@ -54,12 +57,22 @@ def iso_day(value):
     if not value:
         return None
     v = str(value).strip()
-    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d", "%Y-%m-%dT%H:%M:%SZ"):
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d", "%Y-%m-%dT%H:%M:%SZ", "%d %B %Y"):
         try:
             return datetime.strptime(v.replace("+00:00", "+0000"), fmt).strftime("%Y-%m-%d")
         except ValueError:
             continue
     return v[:10] if len(v) >= 10 and v[4] == "-" else None
+
+
+def page_modified(rel):
+    """dateModified from the JSON-LD of a built page: the date its writer set."""
+    try:
+        with open(os.path.join(ROOT, rel, "index.html"), encoding="utf-8") as f:
+            m = re.search(r'"dateModified":\s*"([^"]+)"', f.read())
+    except OSError:
+        return None
+    return iso_day(m.group(1)) if m else None
 
 
 def main():
@@ -71,23 +84,24 @@ def main():
         if loc in seen:
             return
         seen.add(loc)
-        urls.append((loc, priority, freq, lastmod or NOW))
+        urls.append((loc, priority, freq, lastmod or (NOW if freq in ("hourly", "daily") else None)))
 
+    index_reviewed = iso_day((load("_data/conflicts_index.json") or {}).get("reviewed"))
     for path, pri, freq in STATIC:
         # Only list a page that is actually on disk.
         rel = "index.html" if path == "/" else path.strip("/") + "/index.html"
         if os.path.isfile(os.path.join(ROOT, rel)):
-            add(path, pri, freq)
+            add(path, pri, freq, index_reviewed if path == "/conflicts/" else None)
         else:
             print(f"  ! {path} not built — left out of the sitemap", file=sys.stderr)
 
     conflicts = load("_data/conflicts.json") or []
     for c in conflicts:
-        add(f"/conflicts/{c['slug']}/", "0.7", "weekly", iso_day(c.get("updated")))
+        add(f"/conflicts/{c['slug']}/", "0.7", "weekly", iso_day(c.get("updated") or c.get("reviewed")))
 
     answers = (load("_data/answers.json") or {}).get("pages") or []
     for a in answers:
-        add(f"/answers/{a['slug']}/", "0.8", "monthly", iso_day(a.get("updated")))
+        add(f"/answers/{a['slug']}/", "0.8", "monthly", page_modified(f"answers/{a['slug']}"))
 
     # Long-form posts rank higher than the machine-built RSS roundups: they are
     # the pages written to be worth landing on.
@@ -96,7 +110,7 @@ def main():
     for p in posts:
         post_slugs.add(p["slug"])
         add(f"/blog/{p['slug']}/", "0.8", "monthly",
-            iso_day(p.get("published_iso") or p.get("published")))
+            page_modified(f"blog/{p['slug']}") or iso_day(p.get("published_iso") or p.get("published")))
 
     # Original reporting. Ranked with /answers/ rather than the roundups: these
     # are the pages written to be landed on from a search for the subject.
@@ -119,7 +133,7 @@ def main():
     for loc, pri, freq, lastmod in urls:
         out += ["  <url>",
                 f"    <loc>{escape(loc)}</loc>",
-                f"    <lastmod>{lastmod}</lastmod>",
+                *([f"    <lastmod>{lastmod}</lastmod>"] if lastmod else []),
                 f"    <changefreq>{freq}</changefreq>",
                 f"    <priority>{pri}</priority>",
                 "  </url>"]
