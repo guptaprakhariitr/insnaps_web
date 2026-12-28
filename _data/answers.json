@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:06:04.525771+00:00",
+  "generatedAt": "2026-12-28T05:12:49.032764+00:00",
   "pages": [
     {
       "slug": "best-news-app-for-gen-z",
@@ -36,6 +36,12 @@
       "title": "News App That Reads Headlines Aloud",
       "target": "news app that reads headlines aloud",
       "description": "InSnaps narrates news as auto-playing visual cards: 10 stories a day free, unlimited on Pro from $2.99/mo. Honest limits: synthetic voice, English-only news."
+    },
+    {
+      "slug": "newsbreak-alternative-outside-us",
+      "title": "NewsBreak Outside the US: 6 Alternatives",
+      "target": "NewsBreak alternative outside the US",
+      "description": "NewsBreak is a US app: Apple does not list it in Canada, the UK, India or Australia. What to use for local news in each country, and what each app lacks."
     }
   ]
 }

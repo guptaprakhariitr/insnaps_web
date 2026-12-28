@@ -16,7 +16,7 @@ The news-app market split in two and stayed there.
 
 On one side are the global aggregators: Google News, SmartNews, Apple News, Ground News. Good at the world, structurally weak at your street: their local layer depends on indexed metro publishers, so it thins out fast and mostly stops at national borders.
 
-On the other side are local apps. NewsBreak is the clearest example: dense US ZIP-and-metro coverage, community posts, real traction, but it is local-first and US-only.
+On the other side are local apps. NewsBreak is the clearest example: dense US ZIP-and-metro coverage, community posts, real traction, but it is local-first and US-only. (Outside the US, see [NewsBreak alternatives by country](https://insnaps.app/answers/newsbreak-alternative-outside-us/).)
 
 So the workaround is running two or three apps and merging them in your head. That's friction you pay every morning, and when you *do* merge them into one aggregator the world always wins: a feed ranked by raw popularity puts a national election story above your school-board vote every time, so "one feed" becomes "world news with a local tab you stop opening."
 
@@ -100,7 +100,7 @@ Not a straight replacement. Ground News' bias and ownership comparison is genuin
       "description": "One feed for your town and the world, with a slider you control. InSnaps has a free plan with limits; Pro from $2.99/mo. Honest limits: English-only news, early-stage indie app.",
       "image": "https://insnaps.app/answers/assets/local-and-world-news-in-one-app-hero.jpg",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-28",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

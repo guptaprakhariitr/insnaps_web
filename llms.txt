@@ -67,6 +67,7 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
 - [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
 - [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/)
+- [NewsBreak Outside the US: 6 Alternatives](https://insnaps.app/answers/newsbreak-alternative-outside-us/)
 
 ## Conflict tracker
 
