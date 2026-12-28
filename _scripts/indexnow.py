@@ -43,7 +43,7 @@ def sitemap_urls():
 
 def path_to_url(path):
     """blog/x/index.html -> https://insnaps.app/blog/x/ ; index.html -> /"""
-    if not path.endswith(".html"):
+    if not path.endswith(".html") or path.startswith(("t/", "a/")):   # /t/ and /a/ are noindex
         return None
     p = path[: -len("index.html")] if path.endswith("index.html") else path
     return SITE + "/" + p

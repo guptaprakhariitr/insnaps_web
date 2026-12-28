@@ -146,7 +146,7 @@ for c in conflicts:
         </div>
         <h1>{esc(c['h1'])}</h1>
         <p class=\"conflict-meta\">Since {esc(str(c.get('startYear','')))} &middot; {meta_note}</p>
-        <a class=\"conflict-follow\" href=\"/t/{slug}\" data-slot=\"follow\">
+        <a class=\"conflict-follow\" href=\"/t/{slug}/\" data-slot=\"follow\">
           <img src=\"/logo.png\" alt=\"\" width=\"22\" height=\"22\">
           <span>Follow this conflict in the InSnaps app</span>
           <span aria-hidden=\"true\">&rarr;</span>
@@ -492,6 +492,16 @@ if updated != page:
     print(f'  Updated {path} with {len(topics)} conflict topics')
 else:
     print(f'  {path} already in sync ({len(topics)} topics)')
+
+# The follow button on a conflict page opens /t/<slug>/. Give each one a real page:
+# before, the address answered 404 and only JavaScript saved it. The app reads the
+# topic from the path, not from ?topic=, so the link keeps the slug in the path.
+import os
+for slug in topics:
+    os.makedirs(f't/{slug}', exist_ok=True)
+    with open(f't/{slug}/index.html', 'w', encoding='utf-8') as f:
+        f.write(updated)
+print(f'  Wrote {len(topics)} topic pages')
 "
 
 echo "==> Refreshing live news layer..."

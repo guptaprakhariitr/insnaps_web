@@ -41,7 +41,7 @@ Everything else in the app runs on the same "you set it" principle:
 | App | Format | Audio / narration | Local level | Price |
 |---|---|---|---|---|
 | **InSnaps** | Vertical visual cards; Pulse mode auto-plays image + typed caption + narration | Yes — text-to-speech; 10 narrated stories a day free, unlimited on Pro | Named localities worldwide, where English-language coverage exists; boosted 3× | Free plan with daily limits and ads · Pro $2.99/mo · $24.99/yr · $149.99 lifetime (US) |
-| **Inshorts** | 60-word text briefs, swipeable | Text briefs | India-centric national categories | Free |
+| **Inshorts** | 60-word briefs, swipeable, plus Video Shorts | None named in its listing | India-centric national categories | Free |
 | **Apple News** | Magazine-style article lists | Some narrated audio stories (News+) | Limited, mostly US/UK/AU/CA metros | Free; News+ paid |
 | **Google News** | Headline cards + article links | Read-aloud via assistant, not a built-in card format | Metro-level, thins out fast | Free |
 | **SmartNews** | Mass aggregated headline lists | No | Some US local channels | Free |
@@ -120,7 +120,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse narrates 10 stories a day free; Pro from $2.99/mo. Honest limits: English-only, early-stage app.",
       "image": "https://insnaps.app/answers/assets/best-news-app-for-gen-z-hero.jpg",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-28",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",
