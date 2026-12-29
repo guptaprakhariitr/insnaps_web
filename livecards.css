@@ -433,3 +433,22 @@
   /* The update line is three clauses; let it breathe instead of wrapping mid-phrase. */
   .live-updated { font-size: 0.74rem; line-height: 1.5; }
 }
+
+/* Hold the space of the filters and the wall while the headlines load: without it the
+   page jumped (layout shift 0.32 on 29 Dec 2026, the good limit is 0.1). */
+.live-filters { min-height: 3.4rem; }
+.live-wall.is-loading { min-height: 150vh; }
+
+/* The same headlines as text, written into the page by _scripts/gen_live_static.py. */
+.live-text { margin-top: 3rem; }
+.live-text > h2 { font-family: var(--font-display); font-size: 1.35rem; margin: 0 0 0.4rem; }
+.live-text > p { color: var(--fg-secondary); font-size: 0.92rem; margin: 0 0 1.6rem; }
+.live-text-grid { display: grid; gap: 2rem 2.2rem; }
+@media (min-width: 620px)  { .live-text-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .live-text-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.live-text h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 0.7rem; }
+.live-text ul { list-style: none; padding: 0; margin: 0; }
+.live-text li { padding: 0.6rem 0; border-top: 1px solid var(--border); line-height: 1.5; font-size: 0.94rem; }
+.live-text li a { color: var(--fg); text-decoration: none; }
+.live-text li a:hover { text-decoration: underline; }
+.live-text li span { display: block; margin-top: 0.15rem; font-size: 0.8rem; color: var(--fg-secondary); }

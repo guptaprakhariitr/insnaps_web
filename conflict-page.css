@@ -292,3 +292,10 @@
   .conflict-table-stack th, .conflict-table-stack td { padding: 0.15rem 0; border-bottom: 0; }
   .conflict-table-stack td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--fg); }
 }
+
+/* Map image (drawn by _scripts/gen_maps.py) and links to other conflict pages. */
+.conflict-map { margin: 0 0 1.25rem; }
+.conflict-map img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 10px; }
+.conflict-map figcaption { margin-top: 0.6rem; font-size: 0.88rem; line-height: 1.6; color: var(--fg-secondary); }
+.conflict-related ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: 0.6rem 1.5rem; }
+.conflict-related li span { font-size: 0.85rem; opacity: 0.75; margin-left: 0.35rem; }

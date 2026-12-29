@@ -2,6 +2,7 @@
 slug: skyroot-vikram-orbit
 section: companies
 title: Skyroot reached orbit on the first try. Now it has to prove a launch business
+search_title: Skyroot Valuation, Founders and Revenue After Vikram-1
 dateline: Hyderabad
 published: 23 August 2026
 summary: Vikram-1 put payloads into a 450 km orbit on 18 July 2026, making Skyroot the first private Indian company to reach orbit. It did so on FY25 revenue of Rs 32 crore against a Rs 99.7 crore loss.

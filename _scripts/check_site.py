@@ -106,7 +106,7 @@ def main():
 
     # The follow button of each conflict page opens /t/<slug>/, which must be a real page.
     topic_pages = ["t/%s/index.html" % d for d in os.listdir(os.path.join(ROOT, "conflicts"))
-                   if os.path.isdir(os.path.join(ROOT, "conflicts", d))]
+                   if d != "assets" and os.path.isdir(os.path.join(ROOT, "conflicts", d))]
     for required in ["a/index.html", "t/index.html", "store.js"] + topic_pages:
         if not os.path.isfile(os.path.join(ROOT, required)):
             failures.setdefault(required, []).append(("missing", "required file is missing"))

@@ -2,6 +2,7 @@
 slug: navi-prosus-markdown
 section: companies
 title: Sachin Bansal took outside money for the first time, at a third less than he wanted
+search_title: Navi Valuation, Owner and Losses: Inside the Prosus Round
 dateline: Bengaluru
 published: 23 August 2026
 summary: Navi accepted $100 million from Prosus at about a $1.3 billion valuation on 19 August 2026, its first institutional capital in eight years and roughly 35% below the $2 billion Bansal sought in 2024, weeks before a third attempt at an IPO.

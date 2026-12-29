@@ -2,6 +2,7 @@
 slug: carpl-ai-audit
 section: companies
 title: CARPL sells the tools to check whether medical AI works. Its own FDA clearance checks nothing clinical
+search_title: CARPL.ai Funding, Founder and What Its FDA Clearance Covers
 dateline: New Delhi
 published: 23 August 2026
 summary: CARPL.ai raised $10 million led by the IFC in July 2026 to run a platform that validates and monitors other companies' radiology AI. Its own FDA clearance is for image management, and carries no diagnostic performance claim.

@@ -2,6 +2,7 @@
 slug: sarvam-ai-sovereign-stack
 section: companies
 title: Sarvam took the government's compute and gave the weights away
+search_title: Sarvam AI Valuation, Founders and Open Models Explained
 dateline: Bengaluru
 published: 22 August 2026
 summary: Sarvam AI reached a $1.5 billion valuation in June 2026 on a $234 million Series B led by HCLTech, four months after open-sourcing two foundation models trained on IndiaAI Mission compute under Apache 2.0.

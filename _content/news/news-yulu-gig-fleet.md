@@ -2,6 +2,7 @@
 slug: yulu-gig-fleet
 section: companies
 title: Yulu stopped being a bike-share company. Now it rents to the people delivering your groceries
+search_title: Yulu Revenue, Funding and Valuation: Now a Gig-Rider Fleet
 dateline: Bengaluru
 published: 23 August 2026
 summary: Yulu raised $93 million in August 2026, of which $63 million is equity and $30 million debt. About 95% of its revenue now comes from renting electric two-wheelers to gig delivery riders, and it ended FY25 with under Rs 10 crore of cash.

@@ -44,7 +44,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # t/ and products/gh-cache.json are also rewritten by build.sh.
-          git add conflicts/ blog/ sitemap.xml insnaps_og.png t/ products/gh-cache.json _data/live/ _data/answers.json answers/ _content/
+          git add conflicts/ blog/ sitemap.xml insnaps_og.png t/ products/gh-cache.json _data/live/ _data/answers.json answers/ live/ _content/
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else

@@ -2,6 +2,7 @@
 slug: snitch-offline-profit
 section: companies
 title: Snitch was an online brand. Its growth now comes from shops
+search_title: Snitch Valuation, FY26 Revenue and Profit: Shops Drive Growth
 dateline: Bengaluru
 published: 22 August 2026
 summary: Snitch reported FY26 revenue up about 80% to roughly Rs 900 crore and its first profitable year, with offline stores growing at about 75% year on year and a target of 300 outlets by the end of 2026.

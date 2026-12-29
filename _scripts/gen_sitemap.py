@@ -95,6 +95,8 @@ def main():
         else:
             print(f"  ! {path} not built — left out of the sitemap", file=sys.stderr)
 
+    images = {f"{SITE_URL}/conflicts/{k}/": f"{SITE_URL}/conflicts/assets/{m['file']}"
+              for k, m in (load("_data/maps.json") or {}).items()}
     conflicts = load("_data/conflicts.json") or []
     for c in conflicts:
         add(f"/conflicts/{c['slug']}/", "0.7", "weekly", iso_day(c.get("updated") or c.get("reviewed")))
@@ -129,13 +131,15 @@ def main():
                 add(f"/blog/{name}/", "0.6", "daily")
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+           ' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for loc, pri, freq, lastmod in urls:
         out += ["  <url>",
                 f"    <loc>{escape(loc)}</loc>",
                 *([f"    <lastmod>{lastmod}</lastmod>"] if lastmod else []),
                 f"    <changefreq>{freq}</changefreq>",
                 f"    <priority>{pri}</priority>",
+                *([f"    <image:image><image:loc>{images[loc]}</image:loc></image:image>"] if loc in images else []),
                 "  </url>"]
     out.append("</urlset>")
 

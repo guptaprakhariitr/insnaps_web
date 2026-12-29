@@ -2,6 +2,7 @@
 slug: wispr-flow-voice-pivot
 section: companies
 title: Wispr spent three years on a wristband that read silent speech. The test harness became a $2 billion company
+search_title: Wispr Flow Valuation and Funding: $2 Billion, ARR Not Disclosed
 dateline: San Francisco
 published: 22 August 2026
 summary: Wispr raised $280 million at a $2 billion valuation on 17 August 2026 for a dictation app that began life as scaffolding for the neural wristband it spent its first three years failing to ship.

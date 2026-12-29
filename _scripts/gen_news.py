@@ -268,7 +268,7 @@ def article_page(meta, body_html, ld_json, updated_iso):
   <script src="/analytics.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{e(meta['title'])} | {APP_NAME} News</title>
+  <title>{e(meta['title'])} | {meta['title_suffix']}</title>
   <meta name="description" content="{e(meta['description'])}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{url}">
@@ -439,7 +439,7 @@ def index_page(stories, updated_iso):
             "hasPart": [
                 {"@type": "NewsArticle", "headline": s["h1"],
                  "url": f"{SITE_URL}/news/{s['slug']}/",
-                 "datePublished": s["published_iso"], "dateModified": updated_iso}
+                 "datePublished": s["published_iso"], "dateModified": s["updated_iso"]}
                 for s in stories
             ],
         },
@@ -713,7 +713,9 @@ def main():
         meta = {
             "slug": slug,
             "h1": h1,
-            "title": seo_title(h1),
+            # What people type ("<company> valuation"); the headline stays the H1.
+            "title": front.get("search_title") or seo_title(h1),
+            "title_suffix": APP_NAME if front.get("search_title") else APP_NAME + " News",
             "section": section,
             "dateline": front.get("dateline", ""),
             "description": desc,
@@ -721,6 +723,8 @@ def main():
             "words": words,
             "published": front.get("published", ""),
             "published_iso": iso_date(front.get("published"), updated_iso),
+            # The date a person last changed the story, not the build date.
+            "updated_iso": iso_date(front.get("updated") or front.get("published"), updated_iso),
             "about_name": front.get("about_name", ""),
             "about_url": front.get("about_url", ""),
             "about_type": front.get("about_type", "Organization"),
@@ -747,7 +751,7 @@ def main():
         out_dir = os.path.join(OUT_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(article_page(meta, body_html, build_ld(meta, faqs, updated_iso), updated_iso))
+            f.write(article_page(meta, body_html, build_ld(meta, faqs, meta["updated_iso"]), meta["updated_iso"]))
 
         print(f"  + /news/{slug}/  ({section}, {meta['words']}w, "
               f"{meta['read_min']} min, {len(meta['citations'])} cited sources)")

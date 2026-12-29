@@ -80,7 +80,7 @@
   {
     "slug": "yemen-war",
     "title": "Yemen War",
-    "seoTitle": "War in Yemen 2026: Map in Words, Who Controls What, Timeline | InSnaps",
+    "seoTitle": "War in Yemen Map 2026: Who Controls What, Timeline | InSnaps",
     "h1": "War in Yemen: Who Controls What, and What Is Happening Now",
     "region": "Middle East",
     "status": "Active War",
@@ -92,7 +92,7 @@
       "Saudi-led Coalition",
       "Southern Transitional Council (STC)"
     ],
-    "summary": "Yes, Yemen is still at war. Who controls Sanaa, Taiz, Aden, Marib and the Red Sea coast, why the 2022 truce collapsed, and a dated timeline.",
+    "summary": "Map of the war in Yemen, December 2026: who controls Sanaa, Taiz, Aden, Marib and the Red Sea coast, why the truce collapsed, and a dated timeline.",
     "startYear": 2014,
     "deepLink": "insnaps://conflict/yemen-war",
     "reviewed": "26 December 2026",
@@ -192,7 +192,7 @@
   {
     "slug": "syria-civil-war",
     "title": "Syria Civil War",
-    "seoTitle": "Is Syria Still at War? Who Controls What, Timeline | InSnaps",
+    "seoTitle": "Syria Conflict Map 2026: Is Syria Still at War? | InSnaps",
     "h1": "Syria Conflict: Is It Still a War, and Who Controls What?",
     "region": "Middle East",
     "status": "Fragile Transition",
@@ -707,7 +707,7 @@
   {
     "slug": "west-papua",
     "title": "West Papua Independence Movement",
-    "seoTitle": "West Papua Conflict 2026: What Is Happening, Map in Words, Timeline | InSnaps",
+    "seoTitle": "West Papua Conflict Map 2026: What Is Happening | InSnaps",
     "h1": "West Papua Conflict: What Is Happening Now, and Why",
     "region": "Asia-Pacific",
     "status": "Active Insurgency",
@@ -774,6 +774,88 @@
       [
         "National Security Archive, the 1969 Act of Free Choice",
         "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB128/"
+      ]
+    ]
+  },
+  {
+    "slug": "us-cuba",
+    "onMap": false,
+    "title": "United States and Cuba",
+    "seoTitle": "Is the US at War With Cuba? Havana Strikes Explained | InSnaps",
+    "h1": "Is the US at War With Cuba? The Havana Strikes Explained",
+    "region": "Americas",
+    "status": "Active Conflict",
+    "severity": "significant",
+    "keywords": "is the us at war with cuba, us cuba strikes, why did the us attack cuba, us cuba war, cuba war map, what is happening in cuba",
+    "parties": [
+      "United States",
+      "Cuba"
+    ],
+    "summary": "The US struck Havana on 28 December 2026. What was hit, why, what Cuba says, whether Congress approved it, casualties and a dated timeline.",
+    "startYear": 2026,
+    "deepLink": "insnaps://conflict/us-cuba",
+    "reviewed": "29 December 2026",
+    "detail": "us-cuba.html",
+    "sources": [
+      [
+        "PBS News, what we know about the strike (28 December 2026)",
+        "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+      ],
+      [
+        "CNBC, Trump and Caine press conference (28 December 2026)",
+        "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+      ],
+      [
+        "Reuters via The Korea Times, strikes on Havana (29 December 2026)",
+        "https://www.koreatimes.co.kr/world/20261229/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana"
+      ],
+      [
+        "BBC News, the strike and the reaction (28 December 2026)",
+        "https://www.bbc.com/news/articles/ckz66p2x3lzeo"
+      ],
+      [
+        "BBC News, analysts on the drones (28 December 2026)",
+        "https://www.bbc.com/news/articles/c6d99q3lgje4o"
+      ],
+      [
+        "Associated Press via PBS News, international law (28 December 2026)",
+        "https://www.pbs.org/newshour/world/heres-why-experts-say-the-u-s-attack-on-cuba-violates-international-law"
+      ],
+      [
+        "Reuters via Yahoo News, Security Council meeting (29 December 2026)",
+        "https://www.yahoo.com/news/articles/un-chief-calls-restraint-security-152649900.html"
+      ],
+      [
+        "CBS News, reactions and flights (28 December 2026)",
+        "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+      ],
+      [
+        "CBS News, UN and Congress (29 December 2026)",
+        "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+      ],
+      [
+        "Associated Press via PBS News, Senate vote (28 April 2026)",
+        "https://www.pbs.org/newshour/politics/senate-republicans-reject-attempt-to-end-trumps-blockade-of-cuba"
+      ],
+      [
+        "Associated Press via PBS News, offer to mediate (27 December 2026)",
+        "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
+      ],
+      [
+        "Associated Press via PBS News, timeline since the 1950s",
+        "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade"
+      ],
+      [
+        "Security Council Report, background (28 December 2026)",
+        "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+      ],
+      [
+        "Council on Foreign Relations, US pressure on Cuba (updated 28 December 2026)",
+        "https://www.cfr.org/articles/trumps-maximum-pressure-campaign-on-cuba-explained"
+      ],
+      [
+        "UN News, needs in Cuba (15 December 2026)",
+        "https://news.un.org/en/story/2026/12/1169010"
       ]
     ]
   }

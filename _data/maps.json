@@ -1,0 +1,75 @@
+{
+  "yemen-war": {
+    "file": "war-in-yemen-map-december-2026.png", "country": "Yemen", "box": [41.6, 11.9, 53.6, 18.6],
+    "title": "War in Yemen: who holds the main towns, December 2026",
+    "note": "Towns named in the table on this page. Front lines are not drawn. Reviewed 26 December 2026.",
+    "alt": "Map of the war in Yemen, December 2026: Sanaa, Saada and Hodeidah held by the Houthis; Aden, Marib, Mukalla and al-Ghaydah held by the government; Taiz held by the government but besieged; Mocha taken by the Houthis, later status disputed",
+    "legend": {
+      "h": ["#b4472f", "Held by the Houthis"],
+      "g": ["#2f6b8a", "Held by the internationally recognised government"],
+      "s": ["#d08a1d", "Held by the government, surrounded by the Houthis"],
+      "d": ["#6b5b95", "Taken by the Houthis in September 2026; the government says it retook the town (not verified)"]
+    },
+    "labels": [["SAUDI ARABIA", 46.6, 18.2], ["OMAN", 53.2, 17.7], ["Red Sea", 42.2, 14.1], ["Gulf of Aden", 48.4, 12.8]],
+    "places": [
+      {"n": "Saada", "lat": 16.94, "lon": 43.76, "k": "h"},
+      {"n": "Sanaa", "lat": 15.35, "lon": 44.21, "k": "h", "at": "t"},
+      {"n": "Hodeidah", "lat": 14.80, "lon": 42.95, "k": "h"},
+      {"n": "Marib", "lat": 15.46, "lon": 45.32, "k": "g"},
+      {"n": "Taiz", "lat": 13.58, "lon": 44.02, "k": "s"},
+      {"n": "Mocha", "lat": 13.32, "lon": 43.25, "k": "d", "at": "b"},
+      {"n": "Aden", "lat": 12.79, "lon": 45.03, "k": "g"},
+      {"n": "Mukalla (Hadramawt)", "lat": 14.54, "lon": 49.12, "k": "g", "at": "t"},
+      {"n": "al-Ghaydah (al-Mahra)", "lat": 16.21, "lon": 52.18, "k": "g", "at": "l"}
+    ]
+  },
+  "syria-civil-war": {
+    "file": "syria-conflict-map-december-2026.png", "country": "Syria", "box": [34.6, 32.0, 42.8, 37.5],
+    "title": "Syria conflict map: who is where, December 2026",
+    "note": "Source: EUAA, October 2026. No front lines. The UN regards the Golan as occupied Syrian land.",
+    "alt": "Syria conflict map, December 2026: Damascus under the transitional government, Sweida under the Druze National Guard, Israeli forces around Quneitra, Turkish forces around Afrin, Tal Abyad and Ras al-Ayn, Russian bases at Hmeimim and Tartous, ISIL attacks in Deir ez-Zor",
+    "legend": {
+      "g": ["#2f6b8a", "Transitional government (it holds most of the country)"],
+      "z": ["#2e8b6f", "Druze National Guard"],
+      "i": ["#b4472f", "Israeli occupation, in parts of the area"],
+      "t": ["#d08a1d", "Turkish military presence"],
+      "r": ["#6b5b95", "Russian base"],
+      "x": ["#2a2723", "Area with most attacks by the Islamic State group (ISIL)"]
+    },
+    "labels": [["TÜRKIYE", 37.8, 37.3], ["IRAQ", 42.1, 34.3], ["JORDAN", 37.6, 32.15], ["LEBANON", 35.85, 33.95]],
+    "places": [
+      {"n": "Damascus", "lat": 33.51, "lon": 36.29, "k": "g"},
+      {"n": "Sweida", "lat": 32.71, "lon": 36.57, "k": "z"},
+      {"n": "Quneitra", "lat": 33.13, "lon": 35.82, "k": "i", "at": "b"},
+      {"n": "Afrin", "lat": 36.51, "lon": 36.87, "k": "t"},
+      {"n": "Tal Abyad", "lat": 36.69, "lon": 38.95, "k": "t", "at": "b"},
+      {"n": "Ras al-Ayn", "lat": 36.85, "lon": 40.07, "k": "t", "at": "b"},
+      {"n": "Hmeimim", "lat": 35.41, "lon": 35.95, "k": "r"},
+      {"n": "Tartous", "lat": 34.89, "lon": 35.88, "k": "r"},
+      {"n": "Deir ez-Zor", "lat": 35.34, "lon": 40.14, "k": "x"}
+    ]
+  },
+  "west-papua": {
+    "file": "west-papua-conflict-map-december-2026.png", "country": "Indonesia", "box": [129.6, -9.3, 143.4, 1.0],
+    "title": "West Papua conflict map: where events were reported",
+    "note": "Places named in the table on this page. It does not show control. Reviewed 27 December 2026.",
+    "alt": "West Papua conflict map: riots or unrest in December 2026 in Jayapura, Wamena, Manokwari, Sorong, Nabire and Timika; armed clashes in Paniai; other events in Nduga and Merauke",
+    "legend": {
+      "u": ["#b4472f", "Riots or unrest, December 2026"],
+      "c": ["#6b5b95", "Armed clashes and displacement since late October 2026"],
+      "o": ["#2f6b8a", "Other event on this page (hostage case of 2023, protest against large projects)"]
+    },
+    "labels": [["PAPUA", 142.2, -5.3], ["NEW GUINEA", 142.2, -5.65], ["Pacific Ocean", 137.8, 0.2], ["Arafura Sea", 135.0, -8.0]],
+    "places": [
+      {"n": "Jayapura", "lat": -2.53, "lon": 140.70, "k": "u", "at": "l"},
+      {"n": "Wamena", "lat": -4.10, "lon": 138.95, "k": "u"},
+      {"n": "Manokwari", "lat": -0.86, "lon": 134.06, "k": "u"},
+      {"n": "Sorong", "lat": -0.88, "lon": 131.25, "k": "u"},
+      {"n": "Nabire", "lat": -3.37, "lon": 135.50, "k": "u", "at": "l"},
+      {"n": "Timika", "lat": -4.53, "lon": 136.89, "k": "u", "at": "b"},
+      {"n": "Paniai", "lat": -3.93, "lon": 136.37, "k": "c"},
+      {"n": "Nduga", "lat": -4.65, "lon": 138.39, "k": "o", "at": "b"},
+      {"n": "Merauke", "lat": -8.49, "lon": 140.40, "k": "o", "at": "l"}
+    ]
+  }
+}

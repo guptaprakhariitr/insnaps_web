@@ -22,7 +22,17 @@ from store_links import app_store_url, play_url, smart_banner, NAV_CTA, STORE_JS
 with open('$DATA_FILE') as f:
     conflicts = json.load(f)
 
-for c in conflicts:
+# Map images (drawn by _scripts/gen_maps.py) and links to other conflict pages.
+# The links go round in a circle, so that every page gets links and Google finds all of them.
+with open('_data/maps.json', encoding='utf-8') as f:
+    maps = json.load(f)
+
+def related(i, count=6):
+    ring = conflicts[i + 1:] + conflicts[:i]
+    near = [r for r in ring if r['region'] == conflicts[i]['region']][:count - 2]
+    return near + [r for r in ring if r not in near][:count - len(near)]
+
+for n, c in enumerate(conflicts):
     slug = c['slug']
     out_dir = f'conflicts/{slug}'
     os.makedirs(out_dir, exist_ok=True)
@@ -48,6 +58,15 @@ for c in conflicts:
     if c.get('sources'):
         source_note = 'Sources: ' + '; '.join(f'<a href=\"{esc(u)}\" target=\"_blank\" rel=\"noopener\">{esc(t)}</a>' for t, u in c['sources']) + '.'
 
+    m = maps.get(slug)
+    og_image = '$SITE_URL/conflicts/assets/' + m['file'] if m else '$SITE_URL/insnaps_og.png'
+    image_ld = '\"image\": ' + json.dumps(og_image) + ',\n      ' if m else ''
+    # 'onMap': false = the app's conflict map (it starts from the CFR tracker) is not known to hold it.
+    on_map = c.get('onMap', True)
+    follow = 'Follow this conflict' if on_map else 'Read the news on ' + esc(c['title'])
+    follow_text = 'Get the world map of active conflicts, a timeline and related news' if on_map else 'Get news from your town and the world in one feed'
+    related_html = ''.join(f'<li><a href=\"/conflicts/{r[\"slug\"]}/\">{esc(r[\"title\"])}</a> <span>{esc(r[\"region\"])}</span></li>' for r in related(n))
+
     page = f'''<!DOCTYPE html>
 <html lang=\"en\" data-theme=\"light\">
 <head>
@@ -63,13 +82,13 @@ for c in conflicts:
   {smart_banner('/t/' + slug)}
   <meta property=\"og:title\" content=\"{esc(c['seoTitle'])}\">
   <meta property=\"og:description\" content=\"{esc(c['summary'][:200])}\">
-  <meta property=\"og:image\" content=\"$SITE_URL/insnaps_og.png\">
+  <meta property=\"og:image\" content=\"{og_image}\">
   <meta property=\"og:url\" content=\"$SITE_URL/conflicts/{slug}/\">
   <meta property=\"og:type\" content=\"article\">
   <meta name=\"twitter:card\" content=\"summary_large_image\">
   <meta name=\"twitter:title\" content=\"{esc(c['seoTitle'])}\">
   <meta name=\"twitter:description\" content=\"{esc(c['summary'][:200])}\">
-  <meta name=\"twitter:image\" content=\"$SITE_URL/insnaps_og.png\">
+  <meta name=\"twitter:image\" content=\"{og_image}\">
   <script type=\"application/ld+json\">
   {{
     \"@context\": \"https://schema.org\",
@@ -79,7 +98,7 @@ for c in conflicts:
       \"headline\": {json.dumps(c['title'], ensure_ascii=False)},
       \"description\": {json.dumps(c['summary'], ensure_ascii=False)},
       \"url\": \"$SITE_URL/conflicts/{slug}/\",
-      \"inLanguage\": \"en\",
+      {image_ld}\"inLanguage\": \"en\",
       \"isAccessibleForFree\": true,
       \"publisher\": {{\"@id\": \"$SITE_URL/#organization\"}},
       \"author\": {{\"@id\": \"$SITE_URL/#organization\"}},
@@ -148,7 +167,7 @@ for c in conflicts:
         <p class=\"conflict-meta\">Since {esc(str(c.get('startYear','')))} &middot; {meta_note}</p>
         <a class=\"conflict-follow\" href=\"/t/{slug}/\" data-slot=\"follow\">
           <img src=\"/logo.png\" alt=\"\" width=\"22\" height=\"22\">
-          <span>Follow this conflict in the InSnaps app</span>
+          <span>{follow} in the InSnaps app</span>
           <span aria-hidden=\"true\">&rarr;</span>
         </a>
       </header>
@@ -162,8 +181,8 @@ for c in conflicts:
 
       <section class=\"conflict-cta\">
         <div class=\"cta-card\">
-          <h3>Follow this conflict in the app</h3>
-          <p>Get the world map of active conflicts, a timeline and related news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
+          <h3>{follow} in the app</h3>
+          <p>{follow_text} in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflict', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
@@ -175,6 +194,12 @@ for c in conflicts:
             </a>
           </div>
         </div>
+      </section>
+
+      <section class=\"conflict-detail conflict-related\">
+        <h2>Other conflicts</h2>
+        <ul>{related_html}</ul>
+        <p><a href=\"/conflicts/\">All ongoing wars in one list</a> &middot; <a href=\"/live/\">Today’s headlines</a> &middot; <a href=\"/answers/news-app-with-conflict-map/\">The InSnaps conflict map</a></p>
       </section>
 
       <section class=\"conflict-disclaimer\">
@@ -510,6 +535,7 @@ print(f'  Wrote {len(topics)} topic pages')
 
 echo "==> Refreshing live news layer..."
 python3 _scripts/gen_live_feed.py || echo "  (skipped — kept existing _data/live snapshot)"
+python3 _scripts/gen_live_static.py
 
 echo "==> Refreshing GitHub snapshot for /products..."
 GH_TOKEN="${GH_TOKEN:-$(security find-generic-password -s decant-gh-release-pat -w 2>/dev/null || true)}" \
