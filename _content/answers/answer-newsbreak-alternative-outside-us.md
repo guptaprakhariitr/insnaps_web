@@ -1,6 +1,6 @@
 ---
-title: NewsBreak Outside the US: 6 Alternatives
-description: NewsBreak is a US app: Apple does not list it in Canada, the UK, India or Australia. What to use for local news in each country, and what each app lacks.
+title: NewsBreak Alternative Outside the US
+description: NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available.
 target: NewsBreak alternative outside the US
 slug: newsbreak-alternative-outside-us
 date: 2026-12-28
@@ -8,71 +8,65 @@ date: 2026-12-28
 
 # What is a good NewsBreak alternative outside the US?
 
-**The short answer:** NewsBreak is built for local news in the United States. In Canada, use **CBC News**. In the UK, use **BBC News** with your postcode. In India, use **Way2News** for short district news in eight Indian languages, or **Dailyhunt** for a larger feed in 14 languages. In many countries, **Google News** has a Local section where you can add more than one place. If you want one named town and the world in the same feed, use **InSnaps** (insnaps.app, our app); its news is in English only. None of them has NewsBreak's neighborhood comments.
+**The short answer:** InSnaps (insnaps.app, our app) is made for this: you name your town in any country, and its stories share one feed with your country and the world. NewsBreak is built for local news in the United States, and Apple does not list it in Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps runs on iPhone, iPad, Mac and Android, and you can start on the free plan. In the US, the UK, Canada, Australia and India the news is in English.
 
 ## Can you use NewsBreak in your country?
 
 On 28 December 2026 we looked up NewsBreak in Apple's store for seven countries. It is in the US store. It is not in the stores of Canada, the UK, Ireland, Australia, New Zealand or India. The App Store listing itself speaks to "locals across the U.S."
 
-Google Play shows a page for the app in more countries. That does not mean that it has news about your town: check for local stories before you keep it.
+Google Play shows a page for the app in more countries, but the listing is about local news in the US.
 
-## Which app to use, by country
+## What InSnaps gives you outside the US
 
-| Where you live | Try first | What it does | What it lacks |
-|---|---|---|---|
-| Canada | **CBC News** | Regional headlines for Toronto, Montreal, Vancouver, Halifax and Calgary | One publisher; the listing names five city regions, so check that yours is there |
-| UK | **BBC News** | Local stories and weather from the postcode in your BBC account | One publisher |
-| India | **Way2News** or **Dailyhunt** | Way2News: short news from your state, district and village. Dailyhunt: articles and videos in 14 languages | Built for India |
-| Many countries | **Google News** | A Local section with news outlets near you; you can choose several places | A small town can have few stories |
-| Any country, in English | **InSnaps** (our app) | You name a town; its stories share one feed with your country and the world | English only; the free plan has ads and daily limits |
+| | **InSnaps** | **NewsBreak** |
+|---|---|---|
+| Built for | Your town, your country and the world, in any country | Local news in the United States |
+| In Apple's store in Canada, the UK, Ireland, Australia, New Zealand and India | Yes | No (28 December 2026) |
+| A slider for local and world news | Yes | Not named in its listing |
+| Read aloud | Yes, Pulse plays story after story | Not named in its listing |
 
-An example: you live in Wagga Wagga, Australia, and your parents live in Nanded, India. NewsBreak is not built for either. In InSnaps you can name one of them as your place and follow the other as a topic. In Google News you can add both to the Local section. If your parents read Marathi, Way2News suits them better than either.
+An example: you live in Wagga Wagga, Australia, and your parents live in Nanded, India. In InSnaps you set one of them as your place and follow the other as a topic. Both towns and the world news are then in one app. In our own tests the feed worked for both, and also for Tromsø in Norway and for Bhilwara and Jhunjhunu in India.
 
-## Test an app on your town in five minutes
+## Set it up for your town in two minutes
 
-1. Search for your town by name, not for the nearest big city.
-2. Open the first five local stories. Are they about your town?
-3. Look at the dates. Old stories mean that the app has few sources there.
-4. Look for the publisher's name on each story.
+1. Install InSnaps and search for your town by name, not for the nearest big city.
+2. Move the **News scope** slider toward Local for more of your town, or toward World for more of everything else.
+3. Search for a second place, such as the town where your family lives, and follow it as a topic.
+4. Turn on **Pulse** when your hands are busy. It reads story after story aloud.
 
-Keep the app that passes more of these checks. The longer version is on our page [how to find a news app that covers your city](https://insnaps.app/answers/news-app-that-covers-my-town/).
+Each card names its publisher and opens the publisher's full article. More on this: [how to find a news app that covers your city](https://insnaps.app/answers/news-app-that-covers-my-town/).
 
-## What InSnaps does, and what it won't do
+## Good to know
 
-InSnaps shows news as cards that you swipe. You name your place, and a slider sets how much is local and how much is world news. Each card opens the publisher's full article. In our own tests the feed worked for Wagga Wagga in Australia, Tromsø in Norway, and Bhilwara, Jhunjhunu and Nanded in India.
-
-- **The news is in English only.** If your town's paper writes in Marathi or Norwegian, InSnaps misses those stories.
-- **A small town has fewer stories.** If nobody writes about it in English, no setting can change that.
-- **There are no neighborhood posts or comments.** NewsBreak has them; InSnaps does not.
-- **The free plan has ads and daily limits:** 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories and 10 saved articles. InSnaps Pro has no ads, unlimited reading and audio, and up to 200 saved articles, for $2.99 a month in the US; your store shows your local price.
-- **It is a small, early-stage app.** NewsBreak says that more than 45 million people in the US use it.
-
-If you live in the US and want only local news, NewsBreak is the stronger choice.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+- **Free plan.** The full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the limits and the ads.
+- **Local supply.** Your feed shows what outlets publish about your town. A larger town has more stories a day than a small one.
 
 ## FAQ
 
 ### Is NewsBreak available in Canada or the UK?
-Not in Apple's App Store. On 28 December 2026 NewsBreak was in the US store, but not in the stores of Canada, the UK, Ireland, Australia, New Zealand or India. Google Play shows a page for it in more countries, but its listing is about local news in the US.
+Not in Apple's App Store. On 28 December 2026 NewsBreak was in the US store, but not in the stores of Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps is available there: you name your town and get local and world news in one feed.
 
-### What is the best local news app in Canada?
-CBC News is a good first try. Its listing names regional headlines for Toronto, Montreal, Vancouver, Halifax and Calgary, and it is free. For a smaller town, compare it with the Local section of Google News and with InSnaps, where you name the town yourself.
+### What app gives local news in Canada, the UK or Australia?
+InSnaps does. You search for your town by name, and local and national stories get a 3× ranking boost, so world news does not bury them. In our own tests it built a working feed for Wagga Wagga in Australia.
 
 ### Is there an app like NewsBreak for India?
-Way2News is the closest for short local news: its listing names state, district and village news in eight Indian languages. Dailyhunt is larger and names 14 languages. For English news about your town together with world news, try InSnaps.
+InSnaps works for Indian towns, with news in English: our own tests gave working feeds for Bhilwara, Jhunjhunu and Nanded. Your town, India and the world are in one feed, and Pulse can read it to you.
 
 ### Is there a free NewsBreak alternative?
-Yes. Google News, BBC News, CBC News, Way2News and Dailyhunt are free to install. InSnaps has a free plan with ads and daily limits.
+Yes. The InSnaps free plan costs $0 and has the full local and world feed, all 32 topic domains and the conflict map, with ads and daily limits.
+
+### How much does InSnaps cost?
+The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers.
 
 ## Sources
 
-- NewsBreak on the App Store (US; read 28 December 2026): https://apps.apple.com/us/app/id1132762804
-- Apple's store lookup for NewsBreak in Canada (0 results on 28 December 2026): https://itunes.apple.com/lookup?id=1132762804&country=ca
-- CBC News on the App Store (regions): https://apps.apple.com/ca/app/cbc-news-breaking-local/id417988800
-- BBC News on the App Store (local news by postcode): https://apps.apple.com/gb/app/bbc-news-uk-world-stories/id377382255
-- Google News on the App Store (Local section, several places): https://apps.apple.com/gb/app/google-news/id459182288
-- Way2News on the App Store (languages, district and village news): https://apps.apple.com/in/app/way2news-short-news-app/id1021537384
-- Dailyhunt on Google Play (languages): https://play.google.com/store/apps/details?id=com.eterno
-- InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
+- NewsBreak listing on the US App Store, and Apple's store lookup for the other six countries, both read 28 December 2026
+- InSnaps, official site: https://insnaps.app
+- InSnaps free plan, Pro and free trial: https://insnaps.app/pro/
+- InSnaps, public conflict pages: https://insnaps.app/conflicts/
+- InSnaps on Google Play: https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree
+- InSnaps on the App Store: https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
 ## Structured Data (JSON-LD)
 
@@ -83,9 +77,9 @@ Yes. Google News, BBC News, CBC News, Way2News and Dailyhunt are free to install
     {
       "@type": "Article",
       "headline": "What is a good NewsBreak alternative outside the US?",
-      "description": "NewsBreak is a US app: Apple does not list it in Canada, the UK, India or Australia. What to use for local news in each country, and what each app lacks.",
+      "description": "NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available.",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-29",
       "author": {"@type": "Organization", "name": "InSnaps", "url": "https://insnaps.app"},
       "publisher": {"@type": "Organization", "name": "InSnaps", "url": "https://insnaps.app"},
       "mainEntityOfPage": {"@type": "WebPage", "@id": "https://insnaps.app/answers/newsbreak-alternative-outside-us/"},

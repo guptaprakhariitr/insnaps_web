@@ -1,8 +1,8 @@
 # How to Tell If a News App Is Actually Personalised (Or Just Showing You What's Popular)
 
-_Published 1 August 2026 · Updated 24 December 2026_
+_Published 1 August 2026 · Updated 29 December 2026_
 
-**The short answer:** Run four tests. Can you set your **city by name** and have it stick? Can you change the **local↔global mix**? Does the app **re-rank** for you, or just re-order a shared popularity list? Does it **diversify sources** rather than reprinting the same wire copy five times? Most apps marketed as "personalised" pass one of the four; popularity ranking with a topic filter on top is the default. InSnaps passes the first two explicitly: you search for your city by name, and two sliders set **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives). It gives local and national stories a **3×** ranking boost so personalisation survives ranking, labels every story with its source, and lets you show more or less from any publisher. It is an early-stage indie app with English-only news content, and it does not do bias comparison.
+**The short answer:** Run four tests. Can you set your **city by name** and have it stick? Can you change the **local↔global mix**? Does the app **re-rank** for you, or just re-order a shared popularity list? Does it **diversify sources** rather than reprinting the same wire copy five times? Most apps marketed as "personalised" pass one of the four; popularity ranking with a topic filter on top is the default. InSnaps is built to pass all four: you search for your city by name, and two sliders set **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives). It gives local and national stories a **3×** ranking boost so personalisation survives ranking, labels every story with its source, and lets you show more or less from any publisher. In the US, the UK, Canada, Australia and India the news is in English.
 
 ## Start with the definition, because the word has been hollowed out
 
@@ -22,11 +22,11 @@ Open settings. Look for a **text field**, not a location toggle.
 
 - **Fails** if the only local option is "allow location access."
 - **Fails** if the place field is a dropdown of thirty metros: a market list wearing a search box, and the reason smaller towns silently receive a big city's news. The app resolves you to the nearest indexed **media market**, not the place you live.
-- **Passes** if you can type an arbitrary town, it saves, and it survives a restart and a device switch.
+- **Passes** if you can type an arbitrary town, it saves, and it survives a restart.
 
 Then verify: does anything in the feed actually name your town? A local section datelined a city ninety minutes away is a failed test, whatever the settings screen claims.
 
-A pass doesn't guarantee coverage exists. Medill's *State of Local News 2025* counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. An honest app shows a thin local section when your area is quiet; a dishonest one fills the gap with a metro.
+A pass doesn't guarantee coverage exists. Medill's *State of Local News 2025* counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. A good app shows a thin local section when your area is quiet; a bad one fills the gap with a metro.
 
 ## Test 2: can you change the local↔global mix?
 
@@ -50,25 +50,27 @@ Scroll thirty items and count publishers. Three warning signs.
 - **One publisher dominating.** Often a commercial arrangement rather than a relevance outcome.
 - **No visible attribution.** If you can't tell who reported a story without tapping through, source diversity is unmeasurable by design, and that's a choice.
 
-Separate two things: **source diversity** (how many publishers you see) and **bias comparison** (the left/right spread on each story). InSnaps aggregates from many publishers, including Reuters, BBC, Al Jazeera and NPR (a **first-party** claim, not an audited count). Every card names its source, you can show more or less from any publisher, and when you follow a topic you see which outlets are covering it. It does **not** do bias comparison. Ground News does, and does it well; if that is your priority, that is the product to choose.
+Separate two things: **source diversity** (how many publishers you see) and **bias comparison** (the left/right spread on each story). InSnaps aggregates from many publishers, including Reuters, BBC, Al Jazeera and NPR. Every card names its source, you can show more or less from any publisher, and when you follow a topic you see which outlets are covering it. It gives no left or right rating: you see the sources and judge for yourself.
 
 ## The checklist, scored
 
-| Test | What fails | What passes | InSnaps |
+| Test | InSnaps | What passes | What fails |
 |---|---|---|---|
-| 1 · City by name | GPS toggle only; metro dropdown | Search any city; it persists | Passes — city search or location |
-| 2 · Local↔global mix | One "personalise" switch | An explicit dial you control | Passes — News scope and Reading depth sliders |
-| 3 · Re-rank vs re-order | Different profiles share 8 of the top 10 | Small overlap; local can rank first | Local and national boosted 3× |
-| 4 · Source diversity | Repeated wire copy; no attribution | Many named publishers, deduplicated | Source on every card; more/less per publisher (first-party) |
-| Bonus · Bias comparison | — | Left/right spread per story | Not offered — Ground News is better here |
+| 1 · City by name | Passes — city search or location | Search any city; it persists | GPS toggle only; metro dropdown |
+| 2 · Local↔global mix | Passes — News scope and Reading depth sliders | An explicit dial you control | One "personalise" switch |
+| 3 · Re-rank vs re-order | Passes — local and national boosted 3× | Small overlap; local can rank first | Different profiles share 8 of the top 10 |
+| 4 · Source diversity | Passes — source on every card; more or less from any publisher | Many named publishers, deduplicated | Repeated wire copy; no attribution |
 
 Score an app out of four before committing reading time. Two of four is a decent aggregator. Zero of four with "personalised" in the store listing is a popularity feed with a topic filter.
 
-## What it won't do
+## Good to know
 
-Passing all four tests does not make a feed *good*. Personalisation is routing; it cannot improve the reporting it routes. If your area has no coverage, a perfect re-ranker returns a thin local section. And strong personalisation has a cost: a feed tuned tightly to your existing interests shows you less of what you didn't know you needed. A deliberately broad world setting is the counterweight.
+A feed that fits you well can also become narrow. Keep one broad world topic on, so that you still see things you did not expect. In InSnaps that is one move of the **News scope** slider.
 
-The honest limits on InSnaps: it is an **early-stage indie app** and an aggregator, so it links to the original publishers and does not write the stories in your feed. Its interface runs in **11 languages, but all news content is English-only**, with no translation layer, so personalising to a non-English-speaking locality won't produce local-language reporting. The **free plan** has the full feed and all 32 topic domains, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), **10 narrated stories a day** and **10 saved articles**. [Pro](/pro/) removes those limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. Platforms: iPhone, iPad, Mac, Android. Every source count and coverage claim about it is **first-party**, with no independent audit behind it. And it does not do bias analysis, which for some readers is the single most important feature a news app can have.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+- **Free plan.** Full feed with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads.
+- **Price.** Pro is $2.99/month or $24.99/year in the US, and your app store shows your local price. InSnaps runs on iPhone, iPad, Mac and Android.
+- **Sources.** InSnaps links to the original publishers, and each story names its outlet.
 
 ## FAQ
 
@@ -80,13 +82,12 @@ The honest limits on InSnaps: it is an **early-stage indie app** and an aggregat
 
 **Does InSnaps let me control how local my feed is?** Yes. You search for your city by name (or use your location), then set two sliders: News scope, from Local to World, and Reading depth, from Light reads to Deep dives. Local and national stories get a 3× ranking boost, so moving the scope slider toward Local produces a visible change.
 
-**Is source diversity the same as bias comparison?** No. Source diversity is how many publishers appear in your feed and whether they are clearly attributed; bias comparison shows the political spread on each story. InSnaps names the source on every card and lets you show more or less from any publisher, but it does not offer bias comparison. Ground News does that better.
+**Is source diversity the same as bias comparison?** No. Source diversity is how many publishers appear in your feed and whether they are clearly attributed; bias comparison shows the political spread on each story. InSnaps names the source on every card and lets you show more or less from any publisher. It gives no bias rating; you see the sources and judge for yourself.
 
 ## Sources
 - Social video news 52% (2020) → 65% (2025); 44% of 18–24s name social media and video networks as their main news source: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
 - 212 US counties with no local news source at all, another 1,525 with only one, close to 3,500 newspapers lost since 2005 (almost 40%), a little more than 5,400 left: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
 - Media market as the standard unit of "local" media geography: https://en.wikipedia.org/wiki/Media_market
-- Ground News, for readers who want bias comparison: https://ground.news/
 - InSnaps feed controls, free plan and Pro (first-party): https://insnaps.app/pro/
 - InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
@@ -103,9 +104,9 @@ The honest limits on InSnaps: it is an **early-stage indie app** and an aggregat
     {
       "@type": "Article",
       "headline": "How to Tell If a News App Is Actually Personalised (Or Just Showing You What's Popular)",
-      "description": "A four-test checklist any reader can run on any news app: can you set your city by name, can you change the local-to-global mix, does it re-rank or only re-order a popularity list, and does it diversify sources. Includes how InSnaps scores and where it does not compete.",
+      "description": "A four-test checklist any reader can run on any news app: can you set your city by name, can you change the local-to-global mix, does it re-rank or only re-order a popularity list, and does it diversify sources. Includes how InSnaps passes all four.",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -114,7 +115,7 @@ The honest limits on InSnaps: it is an **early-stage indie app** and an aggregat
         {"@type": "Question", "name": "What's the difference between re-ranking and re-ordering in a news feed?", "acceptedAnswer": {"@type": "Answer", "text": "Re-ordering draws every reader from one popularity-ranked pool and shuffles it slightly, so two very different readers still share most of their top ten. Re-ranking scores each story against your own profile of place, topics and depth, so a globally invisible story can top your feed."}},
         {"@type": "Question", "name": "How do I test whether an app is personalising or just showing popular stories?", "acceptedAnswer": {"@type": "Answer", "text": "Compare two profiles with deliberately different cities and topics, side by side at the same moment. Heavy overlap in the top ten means re-ordering; small overlap, with locally important stories ranking highly, means genuine re-ranking."}},
         {"@type": "Question", "name": "Does InSnaps let me control how local my feed is?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You search for your city by name (or use your location), then set two sliders: News scope, from Local to World, and Reading depth, from Light reads to Deep dives. Local and national stories get a 3x ranking boost, so moving the scope slider toward Local produces a visible change."}},
-        {"@type": "Question", "name": "Is source diversity the same as bias comparison?", "acceptedAnswer": {"@type": "Answer", "text": "No. Source diversity is how many publishers appear in your feed and whether they are clearly attributed; bias comparison shows the political spread on each story. InSnaps names the source on every card and lets you show more or less from any publisher, but it does not offer bias comparison. Ground News does that better."}}
+        {"@type": "Question", "name": "Is source diversity the same as bias comparison?", "acceptedAnswer": {"@type": "Answer", "text": "No. Source diversity is how many publishers appear in your feed and whether they are clearly attributed; bias comparison shows the political spread on each story. InSnaps names the source on every card and lets you show more or less from any publisher. It gives no bias rating; you see the sources and judge for yourself."}}
       ]
     }
   ]

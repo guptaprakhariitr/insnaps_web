@@ -1,8 +1,8 @@
 # What Is the Best Way to Get Local and World News in One Place?
 
-_Published 24 December 2026 · Updated 24 December 2026_
+_Published 24 December 2026 · Updated 29 December 2026_
 
-**The short answer:** Use one source that lets you set your own town and also covers the world, then choose the balance between them yourself. Most people end up with two or three apps because global news apps miss the local level and local apps miss the world picture. The alternatives are a combined app such as InSnaps, which puts your city, your country and the world in one card feed with a slider for how local it is, or a hand-built setup with an RSS reader or alerts.
+**The short answer:** Use one source that lets you name your own town and also covers the world, then choose the balance yourself. InSnaps does exactly that: your city, your country and the world are in one card feed, with a slider for how local it is. Most people end up with two or three apps because global news apps miss the local level and local apps miss the world picture.
 
 ## Why this is harder than it sounds
 
@@ -28,14 +28,14 @@ A good combined setup does five things:
 
 | Option | Local level | World level | You set the balance | Effort | Trade-offs |
 |---|---|---|---|---|---|
+| InSnaps | Your city or country, chosen by name; small towns, not just metros | Strong; 32 topic domains | Yes, with a slider | Low | Free plan has ads and daily limits |
 | A big national or global news app | Often the nearest metro | Strong | Rarely | Low | Your town may never appear |
 | A local news site or app | Strong where it exists | Weak | No | Low | Many towns have little or no local outlet |
 | A national app plus a local outlet | Strong | Strong | By switching apps | Medium | Two habits to keep up |
-| RSS reader (Feedly, Inoreader) with local and world feeds | As good as the feeds you find | Strong | Yes, by choosing feeds | High to set up | Many small outlets have no feed; no ranking help |
-| Google Alerts for your town plus a world briefing | Patchy | Strong | Partly | Medium | Alerts arrive by email and are noisy |
-| InSnaps | Your city or country, chosen by name; small towns, not just metros | Strong; 32 topic domains | Yes, with a slider | Low | Early-stage app; English-only news content; free plan has daily limits |
+| RSS reader with local and world feeds | As good as the feeds you find | Strong | Yes, by choosing feeds | High to set up | Many small outlets have no feed; no ranking help |
+| An email alert for your town plus a world briefing | Patchy | Strong | Partly | Medium | Alerts arrive by email and are noisy |
 
-There is no single right answer. If your town still has a strong local outlet, a national app plus that outlet works well. If it does not, or you want one habit instead of two, a combined app is simpler.
+One habit is easier to keep than two. InSnaps gives you both levels in one feed, and it links to your local outlet's own articles, so that outlet still gets your visit.
 
 ## How to set up any combined feed in five minutes
 
@@ -62,17 +62,15 @@ InSnaps is built for exactly this: **your city, your country, your world, in one
 
 You can try it in a browser first: the [live headline wall](/live/) shows current local and world headlines without the app. The free plan has the full feed, all 32 domains, topics, Explore and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) gives unlimited reading and audio, no ads and up to 200 saved articles. InSnaps runs on iPhone, iPad, Mac and Android.
 
-## What it won't do
+## Good to know
 
-- **It can't create local reporting.** If nobody reports on your town, the local part of the feed will be thin. That is honest, and better than filling it with a city an hour away. See [what to do if your town has no local paper](/blog/news-deserts-what-to-do/).
-- **No bias ratings.** InSnaps names the source on every story but does not rate outlets. Ground News is better at that.
-- **English only.** The interface has 11 languages, but all news content is in English. If your town is covered only in another language, InSnaps will not reach that coverage.
-- **Free-plan limits.** Scrolling the feed is unlimited, but full article opens, narration and saves have daily or total limits on the free plan.
-- **Early-stage indie app.** Its coverage claims are first-party, not independently audited.
+- **Local supply.** Your feed shows what outlets publish about your town. If there is little, see [what to do if your town has no local paper](/blog/news-deserts-what-to-do/).
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+- **Free plan.** Scrolling the feed is unlimited. Full articles, narration and saves have limits; [Pro](/pro/) removes them.
 
 ## FAQ
 
-**Is there one app for both local and world news?** Yes, a few apps try to combine them. The key test is whether you can set your own town by name and choose the balance between local and world. InSnaps does both, with a News scope slider and a 3× ranking boost for local and national stories.
+**Is there one app for both local and world news?** Yes, InSnaps. You set your own town by name and choose the balance between local and world, with a News scope slider and a 3× ranking boost for local and national stories.
 
 **Why does my news app show a big city instead of my town?** Many apps treat "local" as the nearest media market, which is usually a big city. Choose an app that lets you set your town by name. There is more on this in [what actually counts as local news in a news app](/blog/what-counts-as-local-news/).
 
@@ -102,14 +100,14 @@ You can try it in a browser first: the [live headline wall](/live/) shows curren
     {
       "@type": "Article",
       "headline": "What Is the Best Way to Get Local and World News in One Place?",
-      "description": "Why most people need several apps to cover local and world news, what a good combined setup should do, an honest comparison of options from RSS to combined apps, and how InSnaps puts your city, country and the world in one feed.",
+      "description": "Why most people need several apps to cover local and world news, what a good combined setup should do, a comparison of options from RSS to combined apps, and how InSnaps puts your city, country and the world in one feed.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Is there one app for both local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a few apps try to combine them. The key test is whether you can set your own town by name and choose the balance between local and world. InSnaps does both, with a News scope slider and a 3x ranking boost for local and national stories."}},
+        {"@type": "Question", "name": "Is there one app for both local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, InSnaps. You set your own town by name and choose the balance between local and world, with a News scope slider and a 3x ranking boost for local and national stories."}},
         {"@type": "Question", "name": "Why does my news app show a big city instead of my town?", "acceptedAnswer": {"@type": "Answer", "text": "Many apps treat local as the nearest media market, which is usually a big city. Choose an app that lets you set your town by name."}},
         {"@type": "Question", "name": "What is a good balance of local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "About half and half is a sensible start for most people. Move toward more local if you are active in local issues, or more world if your work is international. Adjust after two weeks."}},
         {"@type": "Question", "name": "Can I get local news for a small town?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if outlets cover it. Apps that let you choose a place by name can find stories about small towns. If very few outlets report on your town, any app will show a thin local feed."}},

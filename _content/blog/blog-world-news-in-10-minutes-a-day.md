@@ -1,6 +1,6 @@
 # How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits
 
-_Published 24 December 2026 · Updated 24 December 2026_
+_Published 24 December 2026 · Updated 29 December 2026_
 
 **The short answer:** Split ten minutes into three parts: about four minutes to scan headlines from one source that mixes world and local news, about five minutes to read one story in full, and one minute to check the two or three ongoing stories you follow. Use one app or one briefing, not five, and do it at the same time every day. InSnaps is built for this pattern: one card feed with world and local news, topics you follow, and Pulse to listen if your hands are busy.
 
@@ -44,13 +44,13 @@ What to look for in that one source:
 
 | Option | Time to scan | World + local together | Follow specific stories | Trade-offs |
 |---|---|---|---|---|
+| InSnaps | 4–10 min | Yes; you set your city or country | Yes, follow any topic | Free plan has ads and daily limits |
 | A daily email briefing from a major outlet | 5–10 min | Rarely; usually one country's view | No | One editorial view; arrives once a day |
 | A daily news podcast | 10–25 min | Rarely | No | Good depth on a few stories; you cannot skim audio |
 | A big general news app | Varies | Partly; local is often a nearby metro | Sometimes | Easy to scroll for longer than you planned |
-| A wire service homepage (Reuters, AP) | 5 min | No | No | Plain and fast; little local or explanation |
-| InSnaps | 4–10 min | Yes; you set your city or country | Yes, follow any topic | Free plan has daily limits and ads; English-only news content |
+| A wire service homepage | 5 min | No | No | Plain and fast; little local or explanation |
 
-None of these is wrong. A podcast is better if you have a commute and like depth. A briefing email is better if you want someone else to choose. The table is about fitting world news into ten minutes.
+For ten minutes a day, one feed with your town and the world wins on time: you scan, read one story and check the ones you follow, with no second app.
 
 ## Make it a habit, not a willpower test
 
@@ -72,13 +72,10 @@ InSnaps is a news reader for exactly this kind of routine. It is an aggregator: 
 
 The free plan covers a ten-minute routine for most people: the full feed, topics and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Scrolling the card feed is not limited. [Pro](/pro/) removes the limits and the ads. InSnaps runs on iPhone, iPad, Mac and Android.
 
-## What it won't do
+## Good to know
 
-- **It won't decide what matters for you.** The sliders and topics set the mix; you still choose what to read in full.
-- **It won't give you depth in a card.** Summaries tell you what happened. Understanding needs the full article, which is why the routine has a five-minute reading block.
-- **It isn't a bias tool.** It names the source of each story but does not rate outlets. Ground News does that better.
-- **English only.** The interface has 11 languages, but all news content is in English.
-- **Early-stage indie app.** Coverage claims are first-party, not independently audited.
+- **Depth.** A card tells you what happened. Tap one story and read the full article: that is the five-minute block of the routine.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -86,15 +83,13 @@ The free plan covers a ten-minute routine for most people: the full feed, topics
 
 **What is the fastest way to read the news?** Scan headlines and short summaries from one source that mixes world and local news, then read only one story in full. Switching between several apps is the biggest time waste.
 
-**Is a podcast or a news app better for a short daily routine?** A podcast suits a commute and gives depth on a few stories, but you cannot skim audio. A card-based app is faster for scanning many stories. Some apps, including InSnaps, can also read stories aloud.
+**Is a podcast or a news app better for a short daily routine?** A card-based app is faster: you can scan many stories, and you cannot skim a podcast. InSnaps does both jobs, because Pulse also reads the stories aloud on your commute.
 
 **How do I stop a ten-minute news check turning into an hour?** Use one source, turn off news notifications from everything else, do it at the same time each day and close the app when the time is up.
 
 **Is InSnaps free for a daily routine?** The free plan includes the full feed, topics and the conflict map, with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac) and 10 narrated stories a day. Pro removes the limits and ads.
 
 ## Sources
-- Reuters, a wire service useful for plain, fast headlines: https://www.reuters.com/
-- AP News, a wire service: https://apnews.com/
 - InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
 - InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
@@ -112,16 +107,16 @@ The free plan covers a ten-minute routine for most people: the full feed, topics
     {
       "@type": "Article",
       "headline": "How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits",
-      "description": "A 4-5-1 routine for world news in ten minutes a day: scan headlines, read one story in full, check the stories you follow. Includes how to choose one source, an honest comparison of briefings, podcasts and apps, and where InSnaps fits.",
+      "description": "A 4-5-1 routine for world news in ten minutes a day: scan headlines, read one story in full, check the stories you follow. Includes how to choose one source, a comparison of briefings, podcasts and apps, and where InSnaps fits.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "Can you really keep up with world news in 10 minutes a day?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the goal is to know the biggest stories, understand one properly and notice changes in the few stories you follow. Spend about four minutes scanning headlines, five reading one story in full and one checking followed stories."}},
         {"@type": "Question", "name": "What is the fastest way to read the news?", "acceptedAnswer": {"@type": "Answer", "text": "Scan headlines and short summaries from one source that mixes world and local news, then read only one story in full. Switching between several apps is the biggest time waste."}},
-        {"@type": "Question", "name": "Is a podcast or a news app better for a short daily routine?", "acceptedAnswer": {"@type": "Answer", "text": "A podcast suits a commute and gives depth on a few stories, but you cannot skim audio. A card-based app is faster for scanning many stories. Some apps, including InSnaps, can also read stories aloud."}},
+        {"@type": "Question", "name": "Is a podcast or a news app better for a short daily routine?", "acceptedAnswer": {"@type": "Answer", "text": "A card-based app is faster: you can scan many stories, and you cannot skim a podcast. InSnaps does both jobs, because Pulse also reads the stories aloud on your commute."}},
         {"@type": "Question", "name": "How do I stop a ten-minute news check turning into an hour?", "acceptedAnswer": {"@type": "Answer", "text": "Use one source, turn off news notifications from everything else, do it at the same time each day and close the app when the time is up."}},
         {"@type": "Question", "name": "Is InSnaps free for a daily routine?", "acceptedAnswer": {"@type": "Answer", "text": "The free plan includes the full feed, topics and the conflict map, with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac) and 10 narrated stories a day. Pro removes the limits and ads."}}
       ]

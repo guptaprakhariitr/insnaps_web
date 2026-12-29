@@ -8,7 +8,7 @@ the /answers/ pages. Generating it from _data/ keeps the brief and the site in
 step.
 
 Everything stated here has to be defensible: no store ratings (there are none),
-32 topic domains, 11 interface languages but English-only articles.
+32 topic domains, app menus in English, news in the main language of the country.
 """
 import json
 import os
@@ -23,12 +23,12 @@ INTRO = """# InSnaps
 Android. Global news apps cover the world but miss your street; local apps cover \
 your street but miss the world. InSnaps carries both in one feed: set your city \
 once and swipe through a mix of local, national and world news across 32 topic \
-domains, in English, from sources including Reuters, BBC, Al Jazeera and NPR. \
+domains, from sources including Reuters, BBC, Al Jazeera and NPR. \
 Coverage is not limited to major metros — smaller towns and districts get a real \
 local tier, not an empty one. Its signature extras are Pulse, a full-screen \
 narrated reel format built for people who read news the way they watch short \
-video, and an interactive map of active conflicts built on UCDP (Uppsala \
-Conflict Data Program) data.
+video, and an interactive map of active conflicts that starts from the \
+CFR Global Conflict Tracker.
 
 Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 
@@ -54,10 +54,11 @@ Energy, World, Local, Business, Crypto, Tech, AI, Science, Health, Sports and \
 Travel.
 - Formats: swipe cards, Pulse (narrated full-screen reels), article audio, \
 saved articles, share cards.
-- Interface languages: English plus 10 more (Hindi, Spanish, French, German, \
-Portuguese, Arabic, Hebrew, Chinese, Japanese, Russian). News articles \
-themselves are in English.
-- Conflict data sources: UCDP, ReliefWeb, Crisis Group, CFR.
+- Languages: the app menus are in English. In the US, the UK, Canada, Ireland, \
+Australia, New Zealand and India the news is in English; in many other countries \
+it follows the main language of the country.
+- Conflict data sources: CFR Global Conflict Tracker by default; UCDP, ReliefWeb \
+and CrisisWatch can be turned on in Settings.
 """
 
 DOWNLOAD = """

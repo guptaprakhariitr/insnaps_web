@@ -1,8 +1,8 @@
 # How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine
 
-_Published 24 December 2026 · Updated 24 December 2026_
+_Published 24 December 2026 · Updated 29 December 2026_
 
-**The short answer:** Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group's CrisisWatch and the CFR Global Conflict Tracker) for the structured picture, and news reports from several outlets for daily events. Treat every casualty figure as an estimate with a range, check its date and method, and wait for confirmation before you trust a dramatic early claim. InSnaps combines a conflict map and tracker, built on public sources including UCDP, with news coverage from many outlets; its figures are estimates too.
+**The short answer:** Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group's CrisisWatch and the CFR Global Conflict Tracker) for the structured picture, and news reports from several outlets for daily events. Treat every casualty figure as an estimate with a range, check its date and method, and wait for confirmation before you trust a dramatic early claim. InSnaps combines a conflict map, which starts from the CFR Global Conflict Tracker, with news coverage from many outlets; its figures are estimates too.
 
 ## Why conflict news is hard to follow
 
@@ -62,7 +62,7 @@ Early reports of a big event are often wrong in detail. Some habits help:
 
 InSnaps is a news app with a conflict map and tracker built in. It is an aggregator: it collects news from many publishers and links to the original articles; it does not write the reports in its feed.
 
-- **Conflict map and tracker.** A world map of active conflicts. Each conflict has a timeline, the parties involved and related coverage. The figures are **estimates from public sources**, including UCDP, ReliefWeb, Crisis Group and CFR.
+- **Conflict map and tracker.** A world map of active conflicts. Each conflict has the parties involved and related coverage. The map starts from the CFR Global Conflict Tracker, and you can add UCDP, ReliefWeb and CrisisWatch data in Settings. The figures are **estimates from public sources**.
 - **Conflict pages on the web.** The site has a page for each tracked conflict at [insnaps.app/conflicts](/conflicts/), for example [Sudan](/conflicts/sudan-civil-war/) and [Ukraine–Russia](/conflicts/ukraine-russia/).
 - **Follow the conflict as a topic.** Search the conflict or the place and follow it; coverage from many outlets collects under it, each story labelled with its source.
 - **Share the whole topic.** Send it as a link that keeps updating, so someone else can follow without relying on one old article.
@@ -70,14 +70,11 @@ InSnaps is a news app with a conflict map and tracker built in. It is an aggrega
 
 The conflict map is part of the free plan. Free reading is **10 full articles a day on phones** (15 on iPad, 20 on Mac), with ads; [Pro](/pro/) removes the limits and the ads.
 
-## What it won't do
+## Good to know
 
-- **It is not a primary data source.** InSnaps shows estimates drawn from public sources. For research or reporting, go to UCDP, ACLED or ReliefWeb directly and cite them.
-- **It does not verify claims.** It collects coverage. A claim in a news story is still a claim until it is confirmed.
-- **It is not real-time intelligence.** Maps and figures lag behind events, as all conflict data does.
-- **It does not rate outlets for bias.** Ground News is better for that.
-- **English-only news content.** Local-language reporting from the conflict area is not included.
-- **Early-stage indie app.** Its coverage claims are first-party, not independently audited.
+- **Estimates.** The figures in InSnaps are estimates from public sources, and maps lag behind events, as all conflict data does. For research, cite UCDP, ACLED or ReliefWeb directly.
+- **Claims.** A claim in a news story is a claim until it is confirmed. InSnaps names the outlet on every story, so you can compare who says what.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -89,7 +86,7 @@ The conflict map is part of the free plan. Free reading is **10 full articles a 
 
 **How can I follow a war without being overwhelmed?** Check headlines once a day for big events only, read one longer piece a week, and look at a monthly tracker such as CrisisWatch for the trend. Turn off breaking alerts from everything except one source.
 
-**Does InSnaps have a conflict tracker?** Yes. InSnaps has a world map of active conflicts with a timeline, parties and related coverage for each conflict, built on public sources including UCDP. The figures are estimates. It is included in the free plan.
+**Does InSnaps have a conflict tracker?** Yes. InSnaps has a world map of active conflicts with the parties and related coverage for each conflict. It starts from the CFR Global Conflict Tracker. The figures are estimates. It is included in the free plan.
 
 ## Sources
 - UCDP definitions (armed conflict at 25 battle-related deaths a year; war at 1,000; best, low and high estimates): https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions
@@ -115,7 +112,7 @@ The conflict map is part of the free plan. Free reading is **10 full articles a 
       "headline": "How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine",
       "description": "How to follow a war or armed conflict reliably: which sources to combine (UCDP, ACLED, ReliefWeb, CrisisWatch, CFR and news), what conflict estimates and definitions mean, a daily-weekly-monthly routine, and where the InSnaps conflict map fits.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -124,7 +121,7 @@ The conflict map is part of the free plan. Free reading is **10 full articles a 
         {"@type": "Question", "name": "What counts as a war in conflict data?", "acceptedAnswer": {"@type": "Answer", "text": "In UCDP's definitions, a conflict between a government and another armed party counts as an armed conflict at 25 battle-related deaths in a calendar year, and as a war at 1,000 battle-related deaths in a calendar year. Other trackers use different thresholds."}},
         {"@type": "Question", "name": "Why do casualty figures differ so much between sources?", "acceptedAnswer": {"@type": "Answer", "text": "Sources count different things (battle deaths, civilian deaths, all deaths), over different dates, with different methods. Early figures are often revised. Compare who counted, what they counted and when before deciding which figure to trust."}},
         {"@type": "Question", "name": "How can I follow a war without being overwhelmed?", "acceptedAnswer": {"@type": "Answer", "text": "Check headlines once a day for big events only, read one longer piece a week, and look at a monthly tracker such as CrisisWatch for the trend. Turn off breaking alerts from everything except one source."}},
-        {"@type": "Question", "name": "Does InSnaps have a conflict tracker?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. InSnaps has a world map of active conflicts with a timeline, parties and related coverage for each conflict, built on public sources including UCDP. The figures are estimates. It is included in the free plan."}}
+        {"@type": "Question", "name": "Does InSnaps have a conflict tracker?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. InSnaps has a world map of active conflicts with the parties and related coverage for each conflict. It starts from the CFR Global Conflict Tracker. The figures are estimates. It is included in the free plan."}}
       ]
     }
   ]

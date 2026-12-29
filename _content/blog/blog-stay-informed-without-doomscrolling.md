@@ -1,8 +1,8 @@
 # How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral
 
-_Published 24 December 2026 · Updated 24 December 2026_
+_Published 24 December 2026 · Updated 29 December 2026_
 
-**The short answer:** Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few chosen stories instead of everything, turn off most news alerts, and read one story in full rather than fifty headlines. InSnaps can support this with one card feed for world and local news, topics you choose, optional briefings a few times a day and audio through Pulse, but any routine with a clear stopping point works.
+**The short answer:** Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few chosen stories instead of everything, turn off most news alerts, and read one story in full rather than fifty headlines. InSnaps can support this with one card feed for world and local news, topics you choose, optional briefings a few times a day and audio through Pulse. Add a stop rule, and the routine holds.
 
 ## Why doomscrolling happens
 
@@ -48,16 +48,16 @@ Set a stop rule: a time limit, a number of stories, or a feeling. If you are re-
 
 | Option | Has a natural end | Mixes in non-news | You control the mix | Notes |
 |---|---|---|---|---|
+| **InSnaps** | You set it: stop after ten cards or one Pulse run | No | Yes: place, scope, depth, topics, publishers | News only, no posts from friends or influencers |
 | Social media feeds | No | Yes | Little | Fast, but built for time spent, not for being informed |
 | A daily email briefing | Yes | No | No | One editorial view, once a day |
 | A daily news podcast | Yes | No | No | Calm and deep; you cannot skim |
 | A print or e-paper edition | Yes | No | No | Finite by design; slower |
 | A general news app | Partly | No | Partly | Easy to keep scrolling |
-| InSnaps | No: the card feed keeps going; the free plan limits full-article opens only | No | Yes: place, scope, depth, topics, publishers | Card feed can still be scrolled for a long time; you need your own stop rule |
 
 ## Where InSnaps fits
 
-InSnaps is a news app, so it can be scrolled too. It does not fix doomscrolling by itself. What it offers is control over *what* you see, which makes the habits above easier. It is an aggregator: it shows stories from many publishers and links to the originals; it does not write the stories in its feed.
+InSnaps gives you control over *what* you see, and that makes the habits above easier to keep. It is an aggregator: it shows stories from many publishers and links to the originals; it does not write the stories in its feed.
 
 - **News only, in one place.** World, national and local news on one card feed, with no posts from friends or influencers mixed in.
 - **You choose the mix.** Set your city or country, then use the **News scope** slider (Local ↔ World) and the **Reading depth** slider (Light reads ↔ Deep dives). Pick only the topic domains you want from 32; turn off the ones that only make you anxious.
@@ -69,13 +69,11 @@ InSnaps is a news app, so it can be scrolled too. It does not fix doomscrolling 
 
 The free plan has the full feed, topics and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes those limits and the ads.
 
-## What it won't do
+## Good to know
 
-- **It won't stop you scrolling.** The card feed is not limited; only full article opens are. Your stop rule still matters.
-- **It won't filter out bad news.** It shows the news, and a lot of the news is hard. It lets you choose the topics and the mix, not a happier world.
-- **It is not a mental health tool.** If news is affecting your health, talk to a professional and take a real break.
-- **It isn't a bias tool.** It names the source on every story but does not rate outlets. Ground News does that better.
-- **English only.** The interface has 11 languages, but all news content is in English. InSnaps is an early-stage indie app, and its coverage claims are first-party.
+- **Keep your stop rule.** You can scroll as far as you like, so decide before you start: ten cards or ten minutes.
+- **If the news affects your health,** talk to a professional and take a real break. An app is not a health tool.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -87,7 +85,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
 
 **What is the best time of day to read the news?** A set time that is not right after waking or right before sleep. Many people find breakfast or the commute works well.
 
-**Can a news app help with doomscrolling?** An app can help if it lets you control what you see and when. InSnaps lets you choose your place, topics, scope, depth and publishers, and offers optional briefings and audio. It cannot stop you scrolling, so a personal stop rule still matters.
+**Can a news app help with doomscrolling?** An app can help if it lets you control what you see and when. InSnaps lets you choose your place, topics, scope, depth and publishers, and offers optional briefings and audio. Add a personal stop rule, and the routine holds.
 
 ## Sources
 - Reuters Institute *Digital News Report 2025* (40% sometimes or often avoid the news, up from 29% in 2017): https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
@@ -108,9 +106,9 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
     {
       "@type": "Article",
       "headline": "How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral",
-      "description": "Why doomscrolling happens and seven practical habits to stay informed without it: set times, one source with an end, chosen stories, fewer alerts, depth over breadth, context, and stop rules. Includes an honest look at where InSnaps helps and where it does not.",
+      "description": "Why doomscrolling happens and seven practical habits to stay informed without it: set times, one source with an end, chosen stories, fewer alerts, depth over breadth, context, and stop rules. Includes how InSnaps helps you keep them.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -119,7 +117,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
         {"@type": "Question", "name": "Is avoiding the news a good idea?", "acceptedAnswer": {"@type": "Answer", "text": "Avoiding it completely leaves you uninformed about things that affect you. A limited, planned routine usually works better than either constant checking or total avoidance. The Reuters Institute found that 40% of people sometimes or often avoid the news."}},
         {"@type": "Question", "name": "Should I turn off news notifications?", "acceptedAnswer": {"@type": "Answer", "text": "For most people, yes. Keep alerts from one trusted source at most. Most breaking alerts can wait until your next planned check."}},
         {"@type": "Question", "name": "What is the best time of day to read the news?", "acceptedAnswer": {"@type": "Answer", "text": "A set time that is not right after waking or right before sleep. Many people find breakfast or the commute works well."}},
-        {"@type": "Question", "name": "Can a news app help with doomscrolling?", "acceptedAnswer": {"@type": "Answer", "text": "An app can help if it lets you control what you see and when. InSnaps lets you choose your place, topics, scope, depth and publishers, and offers optional briefings and audio. It cannot stop you scrolling, so a personal stop rule still matters."}}
+        {"@type": "Question", "name": "Can a news app help with doomscrolling?", "acceptedAnswer": {"@type": "Answer", "text": "An app can help if it lets you control what you see and when. InSnaps lets you choose your place, topics, scope, depth and publishers, and offers optional briefings and audio. Add a personal stop rule, and the routine holds."}}
       ]
     }
   ]

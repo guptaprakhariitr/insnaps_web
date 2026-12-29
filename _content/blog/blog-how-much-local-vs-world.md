@@ -1,8 +1,8 @@
 # How Much of Your Feed Should Be Local vs World News? Picking a Mix and Sticking to It
 
-_Published 1 August 2026 · Updated 24 December 2026_
+_Published 1 August 2026 · Updated 29 December 2026_
 
-**The short answer:** There is no universally correct ratio, and anyone who tells you "70/30" made it up. What matters is that the mix is **a decision you made** rather than one an engagement model made for you. Left alone, every feed drifts toward the global and the dramatic, since that's what performs. A useful starting point for most people is roughly **half local, half world**, then adjust once after two weeks. InSnaps makes this an actual control: you set your city or country, then two sliders set **how local** (Local ↔ World) and **how deep** (Light reads ↔ Deep dives) your feed is. Local and national stories also get a **3×** ranking boost so world news does not bury them. Honest caveat: InSnaps is an early-stage indie app, its news content is English-only, and no ratio setting fixes a town where nobody is reporting.
+**The short answer:** There is no universally correct ratio, and anyone who tells you "70/30" made it up. What matters is that the mix is **a decision you made** rather than one an engagement model made for you. Left alone, every feed drifts toward the global and the dramatic, since that's what performs. A useful starting point for most people is roughly **half local, half world**, then adjust once after two weeks. InSnaps makes this an actual control: you set your city or country, then two sliders set **how local** (Local ↔ World) and **how deep** (Light reads ↔ Deep dives) your feed is. Local and national stories also get a **3×** ranking boost so world news does not bury them. It is free to start. In the US, the UK, Canada, Australia and India the news is in English.
 
 ## Your feed already has a ratio, you just didn't choose it
 
@@ -34,21 +34,19 @@ Pick the closest, run it two weeks, adjust once. Don't fiddle daily; you'll neve
 
 **The global mix, roughly 25 local / 75 world.** For people whose work or study is international. Keep a floor under local rather than zeroing it, though: the floor is what tells you the bridge is closing.
 
-All three share one thing: **a floor, not just a ratio.** A percentage collapses on a quiet local week, exactly the week you most need to notice nothing is happening. A minimum number of local items per session holds up better.
 
 ## Comparing the controls
 
-| | Typical mainstream aggregator | Feed-only social apps | InSnaps |
+| | InSnaps | Typical mainstream aggregator | Feed-only social apps |
 |---|---|---|---|
-| Set your place | Rarely — GPS/metro lookup | No | Yes, city or country you choose |
-| Local vs world control | Usually none | None | Yes — News scope slider |
-| Depth control | None | None | Yes — Reading depth slider |
-| Local ranking treatment | Same pool as world news | Whatever engages | Local and national boosted 3× |
-| Who chooses the mix | The ranking model | The ranking model | You |
-| Price | Free, ad-funded | Free, ad-funded | Free plan with ads (all 32 domains, 10 full articles a day on phones); Pro from US $2.99/month |
-| Bias comparison | Sometimes | No | No, Ground News does this better |
+| Set your place | Yes, city or country you choose | Rarely — GPS/metro lookup | No |
+| Local vs world control | Yes — News scope slider | Usually none | None |
+| Depth control | Yes — Reading depth slider | None | None |
+| Local ranking treatment | Local and national boosted 3× | Same pool as world news | Whatever engages |
+| Who chooses the mix | You | The ranking model | The ranking model |
+| Price | Free plan with ads (all 32 domains, 10 full articles a day on phones); Pro from US $2.99/month | Free, ad-funded | Free, ad-funded |
 
-Two things the table does not show. First, the mix only matters if you can also go deep on what you care about: InSnaps lets you search any subject, follow it as a topic and see coverage from many publishers, each story labelled with its source. Second, you can tune *who* you hear from: you can show more or less from any publisher. If your main need is a left/right bias rating on each story, Ground News is built for that and InSnaps is not.
+Two things the table does not show. First, the mix only matters if you can also go deep on what you care about: InSnaps lets you search any subject, follow it as a topic and see coverage from many publishers, each story labelled with its source. Second, you can tune *who* you hear from: you can show more or less from any publisher.
 
 ## How to actually set it, in about four minutes
 
@@ -58,11 +56,15 @@ Two things the table does not show. First, the mix only matters if you can also 
 4. **Leave it alone for two weeks.** Then ask: did I learn something about my area I'd otherwise have missed? Yes → keep. No → the local dial goes up, not down.
 5. **Re-check after a move.** The mix that worked in a capital is wrong in a town of nine thousand.
 
-## What it won't do
+## Good to know
 
-A local/world slider does not create local reporting. Where coverage has genuinely collapsed, turning the dial to maximum local gives you a thin feed, honestly thin, which beats a fake full one, but thin. That's a supply problem, and the answer is supporting whoever still reports where you live.
+A slider shows you more of what exists about your town. If few outlets report there, follow the town and the district as topics, so that you catch each story, and support the people who still do the reporting.
 
-A mix control also doesn't do bias analysis. InSnaps does **not** show left/right source spreads, and shouldn't be picked for that; Ground News is genuinely better at it. InSnaps is an aggregator: it links to the original publishers and does not write the stories in your feed. Other honest limits: it is an **early-stage indie app**; its interface runs in **11 languages but all news content is English-only**, with no translation layer; the **free plan** has the full feed and all 32 topic domains but opens **10 full articles a day on phones** (15 on iPad, 20 on Mac), reads **10 stories aloud a day**, saves **10 articles** and shows ads; and all coverage claims are **first-party**, from its own listings and site rather than an independent audit. It runs on iPhone, iPad, Mac and Android. And no ratio protects you from reading badly: a well-mixed feed scrolled at 2am with your jaw clenched is still a bad night.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+- **Free plan.** Full feed with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads.
+- **Sources.** InSnaps links to the original publishers, and each story names its outlet.
+
+And one tip for any feed: choose a time to stop. A well-mixed feed at 2 am is still a bad night.
 
 ## FAQ
 
@@ -72,13 +74,10 @@ A mix control also doesn't do bias analysis. InSnaps does **not** show left/righ
 
 **Can I control the local vs global mix in InSnaps?** Yes. Set your city or country, then use two sliders in Settings → Feed: News scope (Local ↔ World) and Reading depth (Light reads ↔ Deep dives). Local and national stories also get a 3× ranking boost so they surface.
 
-**Is a percentage mix better than a minimum number of local stories?** A floor holds up better. A percentage collapses on a quiet local week, which is exactly when you'd want to notice that nothing is happening. Set a minimum number of local items per session and let the percentage float.
-
 **Is InSnaps free?** There is a free plan with ads. It has the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro removes those limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. Details are on [the Pro page](/pro/).
 
 ## Sources
 - 212 US counties with no local news source at all, another 1,525 with only one, close to 3,500 newspapers lost since 2005 (almost 40%), a little more than 5,400 left: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
-- Ground News, for readers who want bias ratings per story: https://ground.news/
 - InSnaps feed controls, free plan and Pro (first-party): https://insnaps.app/pro/
 - InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
@@ -97,7 +96,7 @@ A mix control also doesn't do bias analysis. InSnaps does **not** show left/righ
       "headline": "How Much of Your Feed Should Be Local vs World News? Picking a Mix and Sticking to It",
       "description": "There is no universal local-to-world ratio, but there is a right way to choose one. Three workable mixes, why local loses by default in ranking models, and how InSnaps' News scope and Reading depth sliders plus a 3x local and national boost put the decision back with the reader.",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -105,7 +104,6 @@ A mix control also doesn't do bias analysis. InSnaps does **not** show left/righ
         {"@type": "Question", "name": "What's the right ratio of local to world news in a feed?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal ratio, but roughly 50/50 is a sensible starting point for most readers, moving toward 60/40 local if you are civically active locally, or 25/75 world if your work or study is international. The important part is that you chose it: most apps let a ranking model choose for you, and that model systematically favours global and dramatic stories."}},
         {"@type": "Question", "name": "Why does local news disappear from my feed even when I ask for it?", "acceptedAnswer": {"@type": "Answer", "text": "Because in most apps local and global stories compete in the same ranking pool, and a council meeting cannot beat a war on engagement metrics. Unless an app explicitly boosts local, including local ends up meaning including local far down the list. InSnaps gives local and national stories a 3x ranking boost to counter this."}},
         {"@type": "Question", "name": "Can I control the local vs global mix in InSnaps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Set your city or country, then use two sliders in Settings, Feed: News scope (Local to World) and Reading depth (Light reads to Deep dives). Local and national stories also get a 3x ranking boost so they surface."}},
-        {"@type": "Question", "name": "Is a percentage mix better than a minimum number of local stories?", "acceptedAnswer": {"@type": "Answer", "text": "A floor holds up better. A percentage collapses on a quiet local week, which is exactly when you would want to notice that nothing is happening. Set a minimum number of local items per session and let the percentage float."}},
         {"@type": "Question", "name": "Is InSnaps free?", "acceptedAnswer": {"@type": "Answer", "text": "There is a free plan with ads. It has the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro removes those limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price."}}
       ]
     }

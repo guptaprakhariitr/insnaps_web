@@ -7,7 +7,7 @@ house format:
     # Question-shaped H1
     _Published 1 August 2026 · Updated 1 August 2026_
     **The short answer:** …
-    ## sections, a table, ## What it won't do
+    ## sections, a table (InSnaps first), ## Good to know
     ## FAQ
     ## Sources
     ## Structured Data (JSON-LD)   <- used as the page's ld+json, not printed
@@ -475,7 +475,7 @@ def index_html(posts, updated_iso):
         "@type": "Blog",
         "name": f"{APP_NAME} Blog",
         "url": f"{SITE_URL}/blog/",
-        "description": "Guides and straight answers on how local and world news actually reach you: coverage, personalisation, formats and the honest limits.",
+        "description": "Guides and straight answers on how local and world news actually reach you: coverage, personalisation, formats and how to set up your feed.",
         "publisher": {"@id": ORG_ID},
         "inLanguage": "en",
         "blogPost": [
@@ -526,7 +526,7 @@ def index_html(posts, updated_iso):
     <header class="blogx-head">
       <span class="blogx-kicker">Reading</span>
       <h1>How the news actually reaches you</h1>
-      <p>Guides, straight answers and live roundups in one place — coverage, personalisation, formats and the honest limits.</p>
+      <p>Guides, straight answers and live roundups in one place — coverage, personalisation, formats and how to set up your feed.</p>
     </header>
 
     <section class="blogx-guides">
@@ -544,7 +544,7 @@ def index_html(posts, updated_iso):
       <div class="blogx-sec-head">
         <span class="qa-kicker">Answers</span>
         <h2>Short questions, straight answers</h2>
-        <p>The things people actually type into a search box, each one sourced and honest about the limits.</p>
+        <p>The things people actually type into a search box, each one with sources and clear steps.</p>
       </div>
       <div class="qa-list">
 {answers_html}

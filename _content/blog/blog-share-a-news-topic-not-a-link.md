@@ -1,6 +1,6 @@
 # How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date
 
-_Published 24 December 2026 · Updated 24 December 2026_
+_Published 24 December 2026 · Updated 29 December 2026_
 
 **The short answer:** Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single article link goes out of date as soon as the story moves; a topic link keeps showing the newest coverage. In InSnaps you follow a topic and share it as a link (`insnaps.app/t/<topic>`) that opens a page with the latest headlines in any browser, or the topic itself in the app.
 
@@ -29,11 +29,11 @@ A single article is still the right choice when the article itself is the point:
 
 | Method | What the other person gets | Stays up to date | Effort for them | Trade-offs |
 |---|---|---|---|---|
-| A topic link from a news app (for example InSnaps) | A page of the latest headlines on the subject, from many outlets | Yes | Opens in a browser; app optional | Depends on the app's sources |
+| **A topic link from InSnaps** | A page of the latest headlines on the subject, from many outlets | Yes | Opens in a browser; app optional | Use specific words for the topic |
 | A live page from one outlet | The outlet's live blog of the event | Yes, while the live page runs | Low | One outlet's view; ends when the event ends |
-| A news search link (for example a Google News search URL) | Search results for the keywords | Yes | Low | Results change by person and place; mixed quality |
+| A news search link | Search results for the keywords | Yes | Low | Results change by person and place; mixed quality |
 | An RSS feed of a search | A feed they add to their own reader | Yes | They need an RSS reader | Setup; few people use RSS |
-| Google Alerts or similar | They create their own alert from your keywords | Yes | Medium | Each person sets it up; arrives by email |
+| An email keyword alert | They create their own alert from your keywords | Yes | Medium | Each person sets it up; arrives by email |
 | A shared reading list or notes doc | Links you collect by hand | Only if you update it | Low | Takes your time; good for curated depth |
 
 ## How to make a topic link useful
@@ -56,14 +56,12 @@ You can also share single stories as **share cards** in 12 layouts when one arti
 
 The free plan includes topics and topic sharing, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads. InSnaps runs on iPhone, iPad, Mac and Android, and the [live headline wall](/live/) works in any browser.
 
-## What it won't do
+## Good to know
 
-- **It won't curate for you.** A topic link shows recent coverage that matches the subject. It does not pick the single best article; add your own note or explainer for that.
-- **It can match off-topic stories.** Short or common keywords can pull in unrelated headlines. Use specific words.
-- **It won't bypass paywalls.** Headlines link to the original publishers. If a publisher has a paywall, the reader meets it there.
-- **It isn't a bias tool.** It shows many outlets, but it does not rate them. Ground News does that better.
-- **English only.** The interface has 11 languages, but all news content is in English.
-- **Early-stage indie app.** Coverage claims are first-party, not independently audited.
+- **Add your own note.** A topic link shows the latest coverage of the subject. One line of context, or one good explainer, makes it more useful.
+- **Use specific words.** Short or common keywords can pull in unrelated headlines.
+- **Paywalls.** Headlines link to the original publishers, so their own paywall rules apply.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -78,8 +76,6 @@ The free plan includes topics and topic sharing, with ads, **10 full articles a 
 **Can I share a topic about my town?** Yes, if outlets are covering it. Search the town's name, follow it and share the topic. Small places get fewer stories, because fewer outlets report on them.
 
 ## Sources
-- Google Alerts: https://www.google.com/alerts
-- Google News, which supports search by keyword: https://news.google.com/
 - Reuters Institute *Digital News Report 2025*, on how people share and find news: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
 - InSnaps live headline wall (first-party): https://insnaps.app/live/
 - InSnaps topics, free plan and Pro (first-party): https://insnaps.app/pro/
@@ -99,7 +95,7 @@ The free plan includes topics and topic sharing, with ads, **10 full articles a 
       "headline": "How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date",
       "description": "Why a single article link goes stale, when to share a whole topic instead, a comparison of topic links, live pages, search links, RSS and alerts, and how InSnaps topic links work in any browser.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",

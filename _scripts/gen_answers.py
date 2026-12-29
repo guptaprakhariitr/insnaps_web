@@ -505,7 +505,7 @@ def index_html(pages, updated):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Answers | {app}</title>
-  <meta name="description" content="Straight, sourced answers about local and world news apps — what covers your town, what to use instead of Inshorts or Ground News, and the honest trade-offs.">
+  <meta name="description" content="Straight, sourced answers about local and world news: how to get your own town and the world in one feed, listen to the news, and follow any story with InSnaps.">
   <meta name="robots" content="index, follow, max-snippet:-1">
   <link rel="canonical" href="{site}/answers/">
   {banner}
@@ -537,7 +537,7 @@ def index_html(pages, updated):
       </nav>
       <span class="qa-kicker">Answers</span>
       <h1>Questions, answered straight.</h1>
-      <p class="ans-index-lede">The questions people actually type, each with sources, comparisons and the honest limitations. {n} answers, updated {updated_h}.</p>
+      <p class="ans-index-lede">The questions people actually type, each with sources, clear steps and examples. {n} answers, updated {updated_h}.</p>
       <div class="qa-list">
 {cards}
       </div>

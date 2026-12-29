@@ -454,6 +454,10 @@ echo "  Generated blog index"
 echo "==> Checking slug fold-table parity (website <-> app)..."
 python3 _scripts/check_slug_parity.py || { echo "  ! slug tables diverged — shared deep links would break"; exit 1; }
 
+echo "==> Checking that InSnaps comes first in the copy..."
+# Owner, 29 Dec 2026. Stops a local build. In CI it only warns, so that the live news refresh never stops.
+python3 _scripts/check_brand.py || { [ -n "$CI" ] || { echo "  ! rewrite the page, do not weaken the check"; exit 1; }; }
+
 echo "==> Rendering /answers/ pages from buzz content..."
 python3 _scripts/gen_answers.py || echo "  (skipped — kept existing /answers pages)"
 

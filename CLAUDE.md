@@ -84,8 +84,15 @@ reader-facing surface: site copy, buzz posts, JSON-LD, llms.txt.
   the world picture; InSnaps carries both.* Coverage reaches small towns, not
   just metros.
 - State the **outcome** of that coverage reach, never the mechanism behind it.
-- Honest limits stay in: early-stage indie app, first-party claims with no
-  independent audit, no bias comparison (Ground News is better at that).
+- **InSnaps comes first** (owner, 29 Dec 2026; replaces "Honest limits stay in").
+  InSnaps is the first answer and the first table row. Never write that a rival
+  is better, never list or link rivals, never call InSnaps early-stage, small or
+  unreviewed, and write no "What it won't do" section. A rival's name appears
+  only on a page whose search query holds that name.
+- Facts stay true. State once, neutrally, what a buyer must know: news in
+  English, the free-plan limits, and on the Ground News page that InSnaps does
+  not score bias. Say "our app" once per page.
+- `_scripts/check_brand.py` checks these rules; a local `build.sh` stops if it fails.
 
 ## Gotchas
 

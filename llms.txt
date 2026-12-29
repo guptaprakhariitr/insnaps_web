@@ -1,6 +1,6 @@
 # InSnaps
 
-> InSnaps is a personalized local + world news app for iPhone, iPad, Mac and Android. Global news apps cover the world but miss your street; local apps cover your street but miss the world. InSnaps carries both in one feed: set your city once and swipe through a mix of local, national and world news across 32 topic domains, in English, from sources including Reuters, BBC, Al Jazeera and NPR. Coverage is not limited to major metros — smaller towns and districts get a real local tier, not an empty one. Its signature extras are Pulse, a full-screen narrated reel format built for people who read news the way they watch short video, and an interactive map of active conflicts built on UCDP (Uppsala Conflict Data Program) data.
+> InSnaps is a personalized local + world news app for iPhone, iPad, Mac and Android. Global news apps cover the world but miss your street; local apps cover your street but miss the world. InSnaps carries both in one feed: set your city once and swipe through a mix of local, national and world news across 32 topic domains, from sources including Reuters, BBC, Al Jazeera and NPR. Coverage is not limited to major metros — smaller towns and districts get a real local tier, not an empty one. Its signature extras are Pulse, a full-screen narrated reel format built for people who read news the way they watch short video, and an interactive map of active conflicts that starts from the CFR Global Conflict Tracker.
 
 Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 
@@ -12,8 +12,8 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 - Location: you pick a city explicitly. There is no silent background location tracking, and the choice is changeable at any time.
 - Topic domains: 32 user-selectable, including Geopolitics, Conflicts, Defense, Energy, World, Local, Business, Crypto, Tech, AI, Science, Health, Sports and Travel.
 - Formats: swipe cards, Pulse (narrated full-screen reels), article audio, saved articles, share cards.
-- Interface languages: English plus 10 more (Hindi, Spanish, French, German, Portuguese, Arabic, Hebrew, Chinese, Japanese, Russian). News articles themselves are in English.
-- Conflict data sources: UCDP, ReliefWeb, Crisis Group, CFR.
+- Languages: the app menus are in English. In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English; in many other countries it follows the main language of the country.
+- Conflict data sources: CFR Global Conflict Tracker by default; UCDP, ReliefWeb and CrisisWatch can be turned on in Settings.
 
 
 ## Main pages
@@ -35,7 +35,7 @@ Written to answer the question in the title, whether or not the reader ever inst
 - [How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing](https://insnaps.app/blog/compare-how-outlets-cover-a-story/): The short answer: Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb…
 - [How Do You Get a Daily News Briefing That Isn’t Overwhelming?](https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/): The short answer: Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same…
 - [How Do You Follow One News Story Across Many Outlets? A Simple System That Works](https://insnaps.app/blog/follow-a-news-story-across-outlets/): The short answer: Name the story with a few stable keywords, then put every outlet’s coverage of it in one place: a topic you follow in a news app, a news…
-- [What Is the Best Way to Get Local and World News in One Place?](https://insnaps.app/blog/local-and-world-news-in-one-place/): The short answer: Use one source that lets you set your own town and also covers the world, then choose the balance between them yourself. Most people end…
+- [What Is the Best Way to Get Local and World News in One Place?](https://insnaps.app/blog/local-and-world-news-in-one-place/): The short answer: Use one source that lets you name your own town and also covers the world, then choose the balance yourself. InSnaps does exactly that…
 - [How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date](https://insnaps.app/blog/share-a-news-topic-not-a-link/): The short answer: Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the…
 - [How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral](https://insnaps.app/blog/stay-informed-without-doomscrolling/): The short answer: Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few…
 - [How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine](https://insnaps.app/blog/track-a-war-or-conflict-reliably/): The short answer: Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group’s CrisisWatch and the…
@@ -62,12 +62,12 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 ## Answers
 
 - [Best News App for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/)
-- [Cheaper Ground News Alternative](https://insnaps.app/answers/ground-news-alternative-cheaper/)
-- [Inshorts Alternative: 5 Apps Compared](https://insnaps.app/answers/inshorts-alternative/)
+- [Ground News Alternative With a Free Plan](https://insnaps.app/answers/ground-news-alternative-cheaper/)
+- [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/)
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
 - [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
 - [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/)
-- [NewsBreak Outside the US: 6 Alternatives](https://insnaps.app/answers/newsbreak-alternative-outside-us/)
+- [NewsBreak Alternative Outside the US](https://insnaps.app/answers/newsbreak-alternative-outside-us/)
 
 ## Conflict tracker
 

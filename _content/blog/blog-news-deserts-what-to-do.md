@@ -1,8 +1,8 @@
 # Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert
 
-_Published 1 August 2026 · Updated 24 December 2026_
+_Published 1 August 2026 · Updated 29 December 2026_
 
-**The short answer:** You are not imagining it. Northwestern's Medill *State of Local News 2025* counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. Those are US figures, the best-measured case rather than a global one. If your paper folded, the practical move is a three-layer setup: subscribe directly to whatever independent outlet still covers your area, subscribe to the primary sources themselves (council agendas, court dockets, utility and school-board notices), and run a news app that treats your town as a *named place* instead of rounding you up to the nearest big city. InSnaps does that third layer: you search for your town by name, local and national stories get a **3×** ranking boost so they surface, and you can follow your town as a topic. It is an early-stage indie app and it cannot conjure reporting nobody is doing.
+**The short answer:** You are not imagining it. Northwestern's Medill *State of Local News 2025* counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. Those are US figures, the best-measured case rather than a global one. If your paper folded, the practical move is a three-layer setup: subscribe directly to whatever independent outlet still covers your area, subscribe to the primary sources themselves (council agendas, court dockets, utility and school-board notices), and run a news app that treats your town as a *named place* instead of rounding you up to the nearest big city. InSnaps does that third layer: you search for your town by name, local and national stories get a **3×** ranking boost so they surface, and you can follow your town as a topic. It is free to start.
 
 ## What actually disappears when the paper closes
 
@@ -27,7 +27,7 @@ This is the part people skip and then regret. In a news desert, you become your 
 
 Sign up for email alerts from the council, the school district, the planning authority and the utility regulator. Get on the agenda-distribution list. If your court system publishes a docket, learn where. These are dull and unfiltered; nobody will tell you which item on page nine matters. But they are *primary*, which is to say they cannot be substituted with a city forty-five minutes away.
 
-The realistic honest framing: this layer gives you **completeness without interpretation**. Layer one gives you interpretation without completeness. You want both.
+This layer gives you **completeness without interpretation**. Layer one gives you interpretation without completeness. You want both.
 
 ## Layer three: stop letting an app round your town up to a city
 
@@ -35,22 +35,23 @@ Now the phone. The single most useful change is switching to something that trea
 
 This is where InSnaps fits. You search for your town by name when you set up (or later in Settings → Feed). Local and national stories get a **3×** ranking boost so they clear the noise floor instead of ranking behind a summit on another continent. Two sliders set the mix: **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives), so the balance is your decision rather than an engagement model's. You can also search your town's name, or your county's, and **follow it as a topic**: the topic gathers coverage from every publisher the app finds, and each story shows its source, so you can see who is still reporting on you. And it's a local+world app, so you're not running two apps to have both.
 
-InSnaps is an aggregator. It links to the original publishers, so the outlet that did the reporting gets the visit. The **free plan** has the full feed and all 32 topic domains, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [InSnaps Pro](/pro/) removes the limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. It runs on iPhone, iPad, Mac and Android. The interface is available in **11 languages, but all news content is English-only**. There's no translation layer, so if your area's coverage is published only in another language, this doesn't reach it.
+InSnaps is an aggregator. It links to the original publishers, so the outlet that did the reporting gets the visit. The **free plan** has the full feed and all 32 topic domains, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [InSnaps Pro](/pro/) removes the limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. It runs on iPhone, iPad, Mac and Android.
 
 ## The three layers, side by side
 
-| Layer | What you set up | What it gives you | What it can't do |
+| Layer | What you set up | What it gives you | Keep in mind |
 |---|---|---|---|
 | 1 · Independent outlets | Find and pay the nonprofit, newsletter or public-radio bureau still covering your area | Actual reporting, with judgement about what matters | Won't be comprehensive; may cover you only when the story is big |
 | 2 · Primary sources | Council/school-board/utility alerts, agendas, legal notices, court dockets | Complete, unfiltered, cannot be substituted away | No interpretation; you do the filtering |
-| 3 · A locality-first news app | Set your town by name; tune the local↔world mix; follow your town as a topic | Your town surfaces alongside world news, in one scroll (InSnaps boosts local and national 3×) | Cannot create reporting that doesn't exist |
+| 3 · A locality-first news app | Set your town by name; tune the local↔world mix; follow your town as a topic | Your town surfaces alongside world news, in one scroll (InSnaps boosts local and national 3×) | Shows the stories that outlets publish about your town |
 | The thing to stop doing | Relying on a market-based "news near me" feed | — | It substitutes a distant metro and hides the gap |
 
-## What it won't do
+## Good to know
 
-No app fixes a news desert. This needs saying plainly, because it's the exact point where news products tend to oversell. If the reporting isn't being done, no aggregator, no AI summary and no personalisation setting will produce it. What a good app can do is stop *lying by substitution*, stop presenting a city's news as your town's, and make sure that whatever does exist actually reaches you instead of ranking below international wire copy.
+A news app shows you what exists; people make it. So keep layer one alive: pay the people who still do the reporting. What InSnaps adds is that their stories reach you. It builds your local feed from the town that you name, and each card links to the outlet that did the work.
 
-InSnaps is an **early-stage indie app**, and the honest limitations are these. There are no independent audits of its coverage; source counts and platform claims are **first-party**, taken from its own store listings and site. News content is **English-only** even though the interface runs in 11 languages. It does not do bias-comparison across sources the way Ground News does; that's a genuinely different product and a better fit if left/right source spread is your main concern. It won't hyper-index a village of four hundred people the way a village newsletter would. And it will never be a substitute for layer one: pay the people still doing the reporting.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+- **Very small places.** For a village, follow the village and its district as topics, so that you catch each story.
 
 ## FAQ
 
@@ -60,9 +61,9 @@ InSnaps is an **early-stage indie app**, and the honest limitations are these. T
 
 **What can I actually do if my town's paper closed?** Three layers. Find and pay whatever independent outlet, nonprofit newsroom or newsletter still covers your area; subscribe directly to primary sources like council agendas, school-board notices, legal notices and court dockets; and use a news app that treats your town as a named locality rather than resolving "near me" to the nearest big city.
 
-**Will a news app replace my local newspaper?** No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem (apps quietly showing you a distant metro's news as your "local" feed) and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3× for that reason, but it cannot create coverage.
+**Will a news app replace my local newspaper?** No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem (apps quietly showing you a distant metro's news as your "local" feed) and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3× for that reason.
 
-**Is InSnaps free, and what does Pro add?** There is a free plan with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro gives unlimited reading and audio, no ads and up to 200 saved articles; the US price is $2.99/month or $24.99/year. The interface is available in 11 languages, but all news content is English-only.
+**Is InSnaps free, and what does Pro add?** There is a free plan with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro gives unlimited reading and audio, no ads and up to 200 saved articles; the US price is $2.99/month or $24.99/year.
 
 ## Sources
 - 212 US counties with no local news source at all, another 1,525 with only one, close to 3,500 newspapers lost since 2005 (almost 40%), a little more than 5,400 left: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
@@ -84,9 +85,9 @@ InSnaps is an **early-stage indie app**, and the honest limitations are these. T
     {
       "@type": "Article",
       "headline": "Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert",
-      "description": "What disappears when a local paper closes, and a three-layer setup to stay informed anyway: independent outlets, primary sources, and a news app that treats your town as a named place. Includes what InSnaps does and cannot do.",
+      "description": "What disappears when a local paper closes, and a three-layer setup to stay informed anyway: independent outlets, primary sources, and a news app that treats your town as a named place. Includes how InSnaps puts your town back in your feed.",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-24"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -94,7 +95,7 @@ InSnaps is an **early-stage indie app**, and the honest limitations are these. T
         {"@type": "Question", "name": "How many US counties have no local news source?", "acceptedAnswer": {"@type": "Answer", "text": "Northwestern's Medill State of Local News 2025 report counted 212 US counties with no local news source at all, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left."}},
         {"@type": "Question", "name": "What is a news desert?", "acceptedAnswer": {"@type": "Answer", "text": "A news desert is a community with no dedicated local news source covering it: no paper, no local broadcaster, no digital outlet doing original reporting on its government, courts and institutions. Counties down to one surviving source are often described as at risk of becoming deserts."}},
         {"@type": "Question", "name": "What can I actually do if my town's paper closed?", "acceptedAnswer": {"@type": "Answer", "text": "Three layers. Find and pay whatever independent outlet, nonprofit newsroom or newsletter still covers your area; subscribe directly to primary sources like council agendas, school-board notices, legal notices and court dockets; and use a news app that treats your town as a named locality rather than resolving near me to the nearest big city."}},
-        {"@type": "Question", "name": "Will a news app replace my local newspaper?", "acceptedAnswer": {"@type": "Answer", "text": "No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem, where apps quietly show a distant metro's news as your local feed, and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3x for that reason, but it cannot create coverage."}},
+        {"@type": "Question", "name": "Will a news app replace my local newspaper?", "acceptedAnswer": {"@type": "Answer", "text": "No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem, where apps quietly show a distant metro's news as your local feed, and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3x for that reason."}},
         {"@type": "Question", "name": "Is InSnaps free, and what does Pro add?", "acceptedAnswer": {"@type": "Answer", "text": "There is a free plan with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro gives unlimited reading and audio, no ads and up to 200 saved articles; the US price is $2.99/month or $24.99/year."}}
       ]
     }
