@@ -34,7 +34,7 @@ Everything else in the app runs on the same "you set it" principle:
 - **Local and national stories get a 3× ranking boost**, so news about where you actually live isn't buried under world headlines.
 - **Coverage reaches real localities.** In our own tests it built working feeds for Bhilwara, Jhunjhunu, Nanded, Tromsø, Wagga Wagga, Kearney NE.
 - **32 topic domains**, including Crypto, Startups, AI, Cyber, Gaming, Space, Environment, Lifestyle and Geopolitics; all 32 are open on the free plan.
-- **It says where each story came from.** It collects stories from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker (you can add UCDP, ReliefWeb and CrisisWatch data in Settings), with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
+- **It says where each story came from.** It collects stories from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
 
 ## InSnaps next to the usual ways to get news
 

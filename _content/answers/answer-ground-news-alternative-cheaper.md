@@ -24,7 +24,7 @@ If you want a cheaper Ground News, first ask what you open every day.
 - **A mix that you control.** The **News scope** slider goes from Local to World. The **Reading depth** slider goes from light reads to deep dives.
 - **Pulse mode.** The app plays news cards with an image, a typed caption and a spoken summary, one after another. The free plan has 10 narrated stories a day; Pro has no limit.
 - **Topics that you can share.** Send a whole topic as a link that keeps updating.
-- **World news in depth.** Many publishers, including Reuters, BBC, Al Jazeera and NPR, **32 topic domains**, and a conflict map that starts from the CFR Global Conflict Tracker (you can add UCDP, ReliefWeb and CrisisWatch data in Settings).
+- **World news in depth.** Many publishers, including Reuters, BBC, Al Jazeera and NPR, **32 topic domains**, and a conflict map that starts from the CFR Global Conflict Tracker.
 
 ## InSnaps and Ground News side by side
 
@@ -61,7 +61,7 @@ Its US App Store page lists plans from $0.99 to $9.99 a month: Pro at $0.99, Pre
 Start on the free plan and name your town. If you read more than 10 full articles a day on your phone, or listen to more than 10 stories, Pro pays off: unlimited reading and audio, no ads and up to 200 saved articles. Monthly and yearly start with a 1-week free trial for eligible new subscribers.
 
 ### Which app should I use to follow wars and geopolitics?
-InSnaps has an interactive conflict map that starts from the CFR Global Conflict Tracker (you can add UCDP, ReliefWeb and CrisisWatch data in Settings), and 30 public conflict pages at insnaps.app/conflicts/. The map is on the free plan, next to your local feed. Its figures are estimates.
+InSnaps has an interactive conflict map that starts from the CFR Global Conflict Tracker, and 30 public conflict pages at insnaps.app/conflicts/. The map is on the free plan, next to your local feed. Its figures are estimates.
 
 ### How much does InSnaps cost?
 The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers.

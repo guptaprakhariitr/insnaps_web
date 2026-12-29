@@ -57,8 +57,7 @@ saved articles, share cards.
 - Languages: the app menus are in English. In the US, the UK, Canada, Ireland, \
 Australia, New Zealand and India the news is in English; in many other countries \
 it follows the main language of the country.
-- Conflict data sources: CFR Global Conflict Tracker by default; UCDP, ReliefWeb \
-and CrisisWatch can be turned on in Settings.
+- Conflict map: the conflicts come from the CFR Global Conflict Tracker; the news on each one comes from many publishers.
 """
 
 DOWNLOAD = """

@@ -30,7 +30,7 @@ The parts that matter for a blended feed:
 
 **3. Coverage that reaches actual localities.** In our own tests, InSnaps built working feeds for Bhilwara and Jhunjhunu in Rajasthan, Nanded in Maharashtra, Tromsø in Norway, Wagga Wagga in Australia, Kearney in Nebraska.
 
-**4. Real global depth on the other side.** Aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, across **32 selectable topic domains** spanning World, National, Politics, Business, Tech, Science, Health, Defense, Geopolitics, Energy, Conflicts and more, plus an interactive conflict map that starts from the CFR Global Conflict Tracker (you can add UCDP, ReliefWeb and CrisisWatch data in Settings), with 30 public conflict pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/). All 32 are open on the free plan.
+**4. Real global depth on the other side.** Aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, across **32 selectable topic domains** spanning World, National, Politics, Business, Tech, Science, Health, Defense, Geopolitics, Energy, Conflicts and more, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public conflict pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/). All 32 are open on the free plan.
 
 ## One combined feed or two separate apps?
 

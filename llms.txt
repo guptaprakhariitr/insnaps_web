@@ -13,7 +13,7 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 - Topic domains: 32 user-selectable, including Geopolitics, Conflicts, Defense, Energy, World, Local, Business, Crypto, Tech, AI, Science, Health, Sports and Travel.
 - Formats: swipe cards, Pulse (narrated full-screen reels), article audio, saved articles, share cards.
 - Languages: the app menus are in English. In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English; in many other countries it follows the main language of the country.
-- Conflict data sources: CFR Global Conflict Tracker by default; UCDP, ReliefWeb and CrisisWatch can be turned on in Settings.
+- Conflict map: the conflicts come from the CFR Global Conflict Tracker; the news on each one comes from many publishers.
 
 
 ## Main pages
@@ -66,6 +66,7 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/)
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
 - [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
+- [News App With a Conflict Map: Wars and News](https://insnaps.app/answers/news-app-with-conflict-map/)
 - [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/)
 - [NewsBreak Alternative Outside the US](https://insnaps.app/answers/newsbreak-alternative-outside-us/)
 

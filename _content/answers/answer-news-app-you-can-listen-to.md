@@ -35,7 +35,7 @@ The listening experience inherits the rest of the app's controls, which is what 
 - **You set the mix.** The **News scope** slider (Local ↔ World) and the **Reading depth** slider (Light reads ↔ Deep dives) shape what Pulse plays. A five-minute listen and a thirty-minute listen are the same feature; you stop when you want.
 - **Local and national stories get a 3× ranking boost**, so the spoken briefing actually includes where you live instead of only national and world news.
 - **Coverage reaches actual towns.** In our own tests it built working feeds for Bhilwara, Jhunjhunu, Nanded, Tromsø, Wagga Wagga, Kearney NE.
-- **32 topic domains** to choose from (all 32 open on the free plan), and aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker (you can add UCDP, ReliefWeb and CrisisWatch data in Settings) with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
+- **32 topic domains** to choose from (all 32 open on the free plan), and aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
 
 ## Ways to listen to the news, side by side
 

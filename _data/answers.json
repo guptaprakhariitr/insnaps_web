@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:18:30.439276+00:00",
+  "generatedAt": "2026-12-29T04:30:00.461055+00:00",
   "pages": [
     {
       "slug": "best-news-app-for-gen-z",
@@ -30,6 +30,12 @@
       "title": "How to Find a News App That Covers Your City",
       "target": "news app that actually covers my town",
       "description": "InSnaps builds a feed for the town you name, small towns included, next to national and world news. Four quick checks show if an app really covers your city."
+    },
+    {
+      "slug": "news-app-with-conflict-map",
+      "title": "News App With a Conflict Map: Wars and News",
+      "target": "news app with a map of current wars and conflicts",
+      "description": "InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android."
     },
     {
       "slug": "news-app-you-can-listen-to",

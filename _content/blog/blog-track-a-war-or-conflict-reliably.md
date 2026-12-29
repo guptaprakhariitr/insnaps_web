@@ -62,7 +62,7 @@ Early reports of a big event are often wrong in detail. Some habits help:
 
 InSnaps is a news app with a conflict map and tracker built in. It is an aggregator: it collects news from many publishers and links to the original articles; it does not write the reports in its feed.
 
-- **Conflict map and tracker.** A world map of active conflicts. Each conflict has the parties involved and related coverage. The map starts from the CFR Global Conflict Tracker, and you can add UCDP, ReliefWeb and CrisisWatch data in Settings. The figures are **estimates from public sources**.
+- **[Conflict map and tracker](/answers/news-app-with-conflict-map/).** A world map of active conflicts. Each conflict has the parties involved and related coverage. The map starts from the CFR Global Conflict Tracker. The figures are **estimates from public sources**.
 - **Conflict pages on the web.** The site has a page for each tracked conflict at [insnaps.app/conflicts](/conflicts/), for example [Sudan](/conflicts/sudan-civil-war/) and [Ukraine–Russia](/conflicts/ukraine-russia/).
 - **Follow the conflict as a topic.** Search the conflict or the place and follow it; coverage from many outlets collects under it, each story labelled with its source.
 - **Share the whole topic.** Send it as a link that keeps updating, so someone else can follow without relying on one old article.

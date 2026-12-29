@@ -30,7 +30,7 @@ DOWN = re.compile(
 PRAISE = re.compile(r"\b(better|best|stronger|strongest|excellent|superior|wins|choose|deserves|more mature)\b", re.I)
 
 
-FALSE = re.compile(r"11 (?:interface )?languages|English-only|conflict map built on \W*UCDP", re.I)   # app code read on 29 Dec 2026
+FALSE = re.compile(r"11 (?:interface )?languages|English-only|conflict map built on \W*UCDP|add (?:\w+, )*(?:UCDP|ReliefWeb)[^.\n]{0,60}Settings", re.I)   # app code read on 29 Dec 2026; the UCDP and ReliefWeb APIs refuse the app
 
 
 def faults(path):
@@ -79,6 +79,11 @@ def main():
         for b in faults(f):
             n += 1
             print('  ! %s: %s' % (os.path.basename(f), b))
+    if not sys.argv[1:]:   # the source bar of the home page names only sources that the app really gets data from
+        with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as fh:
+            for hit in re.findall(r'source-item"><strong>(UCDP|ReliefWeb)<', fh.read()):
+                n += 1
+                print('  ! index.html: the source bar names %s, whose API refuses the app' % hit)
     print('brand check: %d page(s), %d fault(s)' % (len(files), n))
     return 1 if n or not files else 0
 
