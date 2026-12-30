@@ -44,7 +44,7 @@ A brand that reached scale on the internet is now, in growth terms, a retail cha
 
 ## The company
 
-Snitch was founded by **Siddharth Ramesh Dungarwal** and is headquartered in Bengaluru. The founding year is reported as both **2018 and 2019** — company databases list 2018, while Inc42 and YourStory date the launch to 2019. The likely explanation is that Dungarwal was already running an apparel manufacturing and retail operation before the D2C brand itself launched, so the two dates describe different things. We could not establish which the company treats as its founding. It sells men's fast fashion — shirts, T-shirts, denim, co-ords, chinos, outerwear — at price points aimed at India's urban under-30s, with the trend-cycle speed that implies. Most people first encountered it on **Shark Tank India**, which remains the single best-known thing about it.
+Snitch was founded by **Siddharth Ramesh Dungarwal** and is headquartered in Bengaluru. The founding year is reported as both **2018 and 2019** — company databases list 2018, while Inc42 and YourStory date the launch to 2019. The likely explanation is that Dungarwal was already running an apparel manufacturing and retail operation before the D2C brand itself launched, so the two dates describe different things. We could not establish which the company treats as its founding. It sells men's fast fashion — shirts, T-shirts, denim, co-ords, chinos, outerwear — at price points aimed at India's urban under-30s, with the trend-cycle speed that implies. Most people first encountered it on **Shark Tank India**, which remains the single best-known thing about it. Go Zero came from the same show and is [now valued at Rs 600 crore](/news/go-zero-valuation/).
 
 The financial arc:
 
@@ -64,7 +64,7 @@ Dungarwal has said the company will prepare an **IPO** once net profit reaches a
 
 The interesting mechanic here is not that a D2C brand opened shops. Everyone does eventually, once online customer-acquisition costs stop being cheap. It is that Snitch appears to have made the stores do more than one job.
 
-Its channel split runs roughly **60% online, 40% offline** — but offline is the faster-growing half. And when the company launched **60-minute fashion delivery** in Bengaluru, it fulfilled those orders from its **existing retail stores**, using them as hyperlocal warehouses.
+Its channel split runs roughly **60% online, 40% offline** — but offline is the faster-growing half. And when the company launched **60-minute fashion delivery** in Bengaluru, it fulfilled those orders from its **existing retail stores**, using them as hyperlocal warehouses. Delivery riders in the same city can [rent an electric bike by the week](/news/yulu-gig-fleet/) from Yulu.
 
 That is the part worth noticing. A store that is also a fulfilment node changes the unit economics of both sides: the shop carries footfall revenue *and* absorbs same-day delivery without a separate dark-store network, while the online business gets an hour-long delivery promise it did not have to build a warehouse estate to make. It is the same logic that made quick commerce work in groceries, applied to a category where nobody had assumed it was needed.
 
@@ -94,7 +94,7 @@ There is also a category question nobody in Indian fast fashion has answered yet
 
 Because the received wisdom about direct-to-consumer retail in India is being quietly reversed by the companies that succeeded at it, and the reversal is legible in Snitch's numbers.
 
-It is also a coverage-reach point we keep making. Snitch's expansion is not into Mumbai and Delhi, which it already has; the current push is into **eastern markets** and smaller cities. That is where the growth is and where almost nobody is reporting from — the same gap that shows up when a national outlet covers a state capital and skips the district around it.
+It is also a coverage-reach point we keep making. Snitch's expansion is not into Mumbai and Delhi, which it already has; the current push is into **eastern markets** and smaller cities. That is where the growth is and where [almost nobody is reporting from](/blog/news-deserts-what-to-do/) — the same gap that shows up when a national outlet covers a state capital and skips the district around it.
 
 ## FAQ
 

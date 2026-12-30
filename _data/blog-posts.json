@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:42:53.397870+00:00",
+  "generatedAt": "2026-12-30T13:51:26.165910+00:00",
   "posts": [
     {
       "slug": "how-to-keep-up-with-current-events",
@@ -11,7 +11,7 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/how-to-keep-up-with-current-events-cover.svg",
-      "words": 1018
+      "words": 1139
     },
     {
       "slug": "interesting-news-every-day",
@@ -23,19 +23,19 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/interesting-news-every-day-cover.svg",
-      "words": 1089
+      "words": 1185
     },
     {
       "slug": "is-world-war-3-happening",
       "h1": "Is World War 3 happening?",
       "title": "Is World War 3 happening?",
       "description": "No. On 30 December 2026 there is no world war: the large military powers are not all fighting each other in one war. But in 2025 there were more armed\u2026",
-      "read_min": 3,
+      "read_min": 4,
       "published": "30 December 2026",
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/is-world-war-3-happening-cover.svg",
-      "words": 660
+      "words": 770
     },
     {
       "slug": "local-national-world-news-difference",
@@ -47,7 +47,7 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/local-national-world-news-difference-cover.svg",
-      "words": 622
+      "words": 670
     },
     {
       "slug": "news-anxiety",
@@ -59,7 +59,7 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/news-anxiety-cover.svg",
-      "words": 1256
+      "words": 1215
     },
     {
       "slug": "stay-informed-without-social-media",
@@ -71,103 +71,103 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/stay-informed-without-social-media-cover.svg",
-      "words": 589
+      "words": 716
     },
     {
       "slug": "compare-how-outlets-cover-a-story",
       "h1": "How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing",
       "title": "How Do You Compare How Different Outlets Cover the Same Story?",
       "description": "Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted\u2026",
-      "read_min": 6,
+      "read_min": 5,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/compare-how-outlets-cover-a-story-cover.svg",
-      "words": 1367
+      "words": 1164
     },
     {
       "slug": "daily-news-briefing-that-is-not-overwhelming",
       "h1": "How Do You Get a Daily News Briefing That Isn\u2019t Overwhelming?",
       "title": "How Do You Get a Daily News Briefing That Isn\u2019t Overwhelming?",
-      "description": "Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same time each day.\u2026",
-      "read_min": 6,
+      "description": "Choose one briefing with a fixed length, limit it to about five subjects, and read or listen to it at the same time each day. Five to ten stories, or five\u2026",
+      "read_min": 4,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/daily-news-briefing-that-is-not-overwhelming-cover.svg",
-      "words": 1222
+      "words": 884
     },
     {
       "slug": "follow-a-news-story-across-outlets",
       "h1": "How Do You Follow One News Story Across Many Outlets? A Simple System That Works",
       "title": "How Do You Follow One News Story Across Many Outlets?",
       "description": "Name the story with a few stable keywords, then put every outlet\u2019s coverage of it in one place: a topic you follow in a news app, a news alert, or an RSS\u2026",
-      "read_min": 6,
+      "read_min": 5,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/follow-a-news-story-across-outlets-cover.svg",
-      "words": 1423
+      "words": 1145
     },
     {
       "slug": "local-and-world-news-in-one-place",
       "h1": "What Is the Best Way to Get Local and World News in One Place?",
       "title": "What Is the Best Way to Get Local and World News in One Place?",
-      "description": "Use one source that lets you name your own town and also covers the world, then choose the balance yourself. InSnaps does exactly that: your city, your\u2026",
-      "read_min": 7,
+      "description": "Use one source in which you can name your own town and that also carries world news, such as InSnaps, our app. If you prefer two, pair one local outlet\u2026",
+      "read_min": 4,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/local-and-world-news-in-one-place-cover.svg",
-      "words": 1463
+      "words": 885
     },
     {
       "slug": "share-a-news-topic-not-a-link",
       "h1": "How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date",
       "title": "How Do You Share a Whole News Topic Instead of One Link?",
       "description": "Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single\u2026",
-      "read_min": 6,
+      "read_min": 4,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/share-a-news-topic-not-a-link-cover.svg",
-      "words": 1213
+      "words": 947
     },
     {
       "slug": "stay-informed-without-doomscrolling",
       "h1": "How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral",
       "title": "How Do You Stay Informed Without Doomscrolling?",
-      "description": "Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few chosen stories\u2026",
-      "read_min": 6,
+      "description": "Read the news once or twice a day at a set time, from one main source, and stop at a limit that you chose before you began. Follow three to five subjects\u2026",
+      "read_min": 5,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/stay-informed-without-doomscrolling-cover.svg",
-      "words": 1348
+      "words": 995
     },
     {
       "slug": "track-a-war-or-conflict-reliably",
       "h1": "How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine",
       "title": "How Do You Track an Ongoing War or Conflict Reliably?",
-      "description": "Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group\u2019s CrisisWatch and the CFR Global Conflict\u2026",
-      "read_min": 7,
+      "description": "Use two kinds of sources together: conflict trackers (such as UCDP, ACLED, ReliefWeb and CrisisWatch) for the overall picture, and news reports from\u2026",
+      "read_min": 6,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/track-a-war-or-conflict-reliably-cover.svg",
-      "words": 1435
+      "words": 1276
     },
     {
       "slug": "world-news-in-10-minutes-a-day",
       "h1": "How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits",
       "title": "How Can You Keep Up With World News in 10 Minutes a Day?",
-      "description": "Split ten minutes into three parts: about four minutes to scan headlines from one source that mixes world and local news, about five minutes to read one\u2026",
-      "read_min": 6,
+      "description": "Split the ten minutes into 4-5-1: four minutes to scan headlines, five minutes to read one story in full, and one minute to check the stories that you\u2026",
+      "read_min": 4,
       "published": "24 December 2026",
       "published_iso": "2026-12-24",
-      "updated_iso": "2026-12-29",
+      "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/world-news-in-10-minutes-a-day-cover.svg",
-      "words": 1366
+      "words": 916
     },
     {
       "slug": "is-your-news-app-personalised",
@@ -179,7 +179,7 @@
       "published_iso": "2026-08-01",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/is-your-news-app-personalised-cover.svg",
-      "words": 994
+      "words": 1008
     },
     {
       "slug": "listening-to-the-news",
@@ -191,7 +191,7 @@
       "published_iso": "2026-08-01",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/listening-to-the-news-cover.svg",
-      "words": 1132
+      "words": 1126
     },
     {
       "slug": "news-deserts-what-to-do",
@@ -203,7 +203,7 @@
       "published_iso": "2026-08-01",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/news-deserts-what-to-do-cover.svg",
-      "words": 1089
+      "words": 1192
     },
     {
       "slug": "what-counts-as-local-news",
@@ -215,7 +215,7 @@
       "published_iso": "2026-08-01",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/what-counts-as-local-news-cover.svg",
-      "words": 1042
+      "words": 1069
     }
   ]
 }

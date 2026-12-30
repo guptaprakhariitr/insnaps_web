@@ -130,7 +130,9 @@ def main():
             if name in post_slugs or name.startswith((".", "_")):
                 continue
             page = os.path.join(blog_dir, name, "index.html")
-            if os.path.isfile(page) and 'http-equiv="refresh"' not in open(page, encoding="utf-8").read():   # a merged post forwards
+            text = open(page, encoding="utf-8").read() if os.path.isfile(page) else 'content="noindex'
+            # Left out: merged posts that forward, and the headline lists (noindex: they competed with /conflicts/).
+            if 'http-equiv="refresh"' not in text and 'content="noindex' not in text:
                 add(f"/blog/{name}/", "0.6", "daily")
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',

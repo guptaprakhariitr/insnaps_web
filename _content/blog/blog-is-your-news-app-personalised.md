@@ -4,7 +4,7 @@ _Published 1 August 2026 · Updated 30 December 2026_
 
 **The short answer:** A personalized news app changes which stories you see, or their order, to suit you. It can use choices you make, such as your town and topics, or guess from your behaviour. To check yours, change one setting and see whether the feed changes in the way you expected.
 
-## Personalized, custom and popular: the difference
+## What is the difference between personalized, custom and popular?
 
 These words are used loosely, so separate them by who makes the choice.
 
@@ -26,9 +26,9 @@ In most apps you can change something. Open the settings and look for these cont
 - **Depth:** can you choose quick items or longer reads?
 - **Follows:** can you track one story or subject?
 
-InSnaps, our app, lets you name your town, switch 32 topic domains on or off and follow any topic. In Settings → Feed, the News scope slider goes from Local to World, and the Reading depth slider goes from light reads to deep dives. Local and national stories also get a 3× ranking boost.
+InSnaps, our app, lets you [name your town, switch 32 topic domains on or off](/answers/what-is-insnaps/) and follow any topic. In Settings → Feed, the News scope slider goes from Local to World, and the Reading depth slider goes from light reads to deep dives. Local and national stories also get a 3× ranking boost.
 
-## How to check your news app in five steps
+## How do you check your news app in five steps?
 
 1. **Write down the first ten headlines.** Note each publisher and place.
 2. **Change the town.** Enter a distant town, refresh and look for local stories about it. Then change it back.
@@ -48,22 +48,22 @@ Breaking news can change a feed during your test, so do the steps close together
 
 ## Does personalization create a filter bubble?
 
-"Filter bubble" is the idea that ranking software quietly hides views and subjects unlike your own. Eli Pariser coined the term in a 2011 book.
+"Filter bubble" is the idea that ranking software quietly hides views and subjects unlike your own. Eli Pariser made the term widely known with a book in 2011.
 
 The evidence is less alarming than the name. A [Reuters Institute literature review](https://reutersinstitute.politics.ox.ac.uk/echo-chambers-filter-bubbles-and-polarisation-literature-review) appeared in 2022. Algorithmic selection by search engines, social media and other platforms generally led to slightly more diverse news use. The review found no support for the filter bubble hypothesis. It also found that a small minority of highly partisan people choose their way into echo chambers.
 
 That is research about averages, not a promise about your phone. It also leaves a practical risk: a narrow set of choices can give you a narrow feed. Protect yourself with simple habits:
 
-- Keep one broad world topic switched on.
+- [Keep one broad world topic switched on](/answers/world-news-app/).
 - Open a story from an outlet you do not usually read.
-- Compare two publishers on any claim that surprises you.
+- [Compare two publishers on any claim](/blog/compare-how-outlets-cover-a-story/) that surprises you.
 - Review your settings once a month.
 
-## When InSnaps fits
+## How InSnaps helps with this
 
-Choose settings you can explain. In InSnaps, a reader in Galway could name the town, keep science and sport on, and move News scope toward Local during an election week. Afterwards, one slider move brings more world news back.
+InSnaps, our app, starts from choices that you can see and change yourself. A reader in Galway could name the town, keep science and sport on, and move News scope toward Local during an election week. Afterwards, one slider move brings more world news back. Another page has [InSnaps next to other kinds of news apps](/answers/insnaps-compared/).
 
-The news is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India. The free plan has ads and daily limits, including 10 full articles a day on phones. It runs on iPhone, iPad, Mac and Android. You can see how the mix works in [local and world news in one app](/answers/local-and-world-news-in-one-app/).
+InSnaps also learns from what you read, and you stay in control: Reset feed in Settings clears it. All these controls are in the free plan, which has ads. You can see how the mix works in [local and world news in one app](/answers/local-and-world-news-in-one-app/).
 
 ## FAQ
 

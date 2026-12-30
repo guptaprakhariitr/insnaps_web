@@ -1,12 +1,14 @@
 # How Do You Follow One News Story Across Many Outlets? A Simple System That Works
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
-**The short answer:** Name the story with a few stable keywords, then put every outlet's coverage of it in one place: a topic you follow in a news app, a news alert, or an RSS search feed. Check it once or twice a day, read one fresh piece in full, and note which outlets are covering it and which are not. In InSnaps you search the subject, tap follow, and the topic collects coverage from many publishers, each story labelled with its source.
+**The short answer:** Name the story with a few stable keywords, then put every outlet's coverage of it in one place: a topic you follow in a news app, a news alert, or an RSS search feed. Check it once or twice a day, read one fresh piece in full, and note which outlets are covering it and which are not. InSnaps, our app, does this with topics that you follow.
 
-## Why one story is hard to follow
+## Why is one news story hard to follow?
 
-A big story does not arrive in one place. It arrives as forty headlines from twenty outlets over three weeks. Some pieces repeat the same wire report. Some add a new fact. A few correct an earlier one. If you only see what your general feed happens to rank that day, you see fragments. You miss the update that changed the picture, and you read the same paragraph five times under five mastheads.
+A big story does not arrive in one place. It can arrive as forty headlines from twenty outlets over three weeks. Some pieces repeat the same wire report. Some add a new fact. A few correct an earlier one. 
+
+A general feed shows you only parts of it. You miss the update that changed the picture, and you read the same paragraph five times.
 
 Following a story well means three things:
 
@@ -16,7 +18,7 @@ Following a story well means three things:
 
 
 
-## Step 1: name the story with stable keywords
+## Step 1: which keywords should you use?
 
 Most people search for a story with the words in today's headline. Headlines change daily, so the search breaks. Use the words that stay the same for the whole life of the story:
 
@@ -26,7 +28,7 @@ Most people search for a story with the words in today's headline. Headlines cha
 
 "Port strike" plus the port's name will keep finding coverage for weeks. "Talks collapse" will find one day of it. Two or three words is usually right. One word is too wide; six words is too narrow.
 
-## Step 2: pick one place where all the coverage lands
+## Step 2: where can you collect the coverage?
 
 You have four realistic options. Each has a different trade-off.
 
@@ -39,7 +41,7 @@ You have four realistic options. Each has a different trade-off.
 
 A good rule: use one primary method, not three. If the same story reaches you by email, by app notification and in a reader, you will feel busy and learn nothing extra.
 
-## Step 3: read in layers, not in a pile
+## Step 3: what should you read each day?
 
 When you open the collected coverage, do not read every item. Read in three layers.
 
@@ -49,41 +51,38 @@ When you open the collected coverage, do not read every item. Read in three laye
 
 That is under ten minutes, and it is enough for most stories.
 
-## Step 4: keep a three-line note
+## Step 4: how do you remember what changed?
 
-For a story that runs for weeks, keep a short note: the date, what changed, and the source. Three lines a day is enough. After two weeks, the note is more useful than any single article, because it shows you how the story moved. It also protects you from a common trap: remembering a claim that was later corrected.
+For a story that runs for weeks, keep a short note: the date, what changed, and the source. Three lines a day is enough. After two weeks, the note is more useful than any single article, because it shows you how the story moved. 
 
-## Step 5: know when to stop
+It also protects you from a common trap: remembering a claim that was later corrected. In war reports this matters most: see [how to track a conflict reliably](/blog/track-a-war-or-conflict-reliably/).
+
+## Step 5: when should you stop?
 
 Stories end, or they go quiet for months. When three check-ins in a row show nothing new, unfollow the topic or turn off the alert. You can always add it back. A follow list that grows forever turns into another noisy feed.
 
-## Signs you are following a story well
+## How do you know that you follow a story well?
 
 - You can say in two sentences what changed this week.
 - You can name at least three outlets that covered it, and one that did not.
 - You noticed at least one correction or one disputed claim.
 - It takes you less than ten minutes a day.
 
-## Where InSnaps fits
+## How InSnaps helps with this
 
-InSnaps is a news reader built around this way of reading. It is an aggregator: it collects stories from many publishers and links to the original articles. It does not write the stories in its feed.
+InSnaps is [a news reader built around this way of reading](/answers/what-is-insnaps/). It [collects stories from many publishers](/answers/news-aggregator-app/) and keeps your story next to your normal feed, without an account.
 
-To follow a story in InSnaps:
 
-1. **Search the subject.** Use your stable keywords: an election, a company, a conflict, a market, a town.
-2. **Tap follow.** The topic is saved with your other topics.
-3. **Open the topic to see the coverage.** Stories come from many publishers, and every story shows its source. That makes the "which outlets are covering this?" question quick to answer.
-4. **Share it if someone else follows it too.** You can send the whole topic as a link (`insnaps.app/t/<topic>`). The link opens a topic page that keeps updating, so the other person does not depend on one article you sent last week. More on that in [how to share a whole news topic instead of one link](/blog/share-a-news-topic-not-a-link/).
+1. **Search the subject.**
+2. **Tap follow.**
+3. **Open the topic to see the coverage.** You see at once who covers the story.
+4. **Share it if someone else follows it too.** The link opens a page that keeps updating: [how to share a whole news topic instead of one link](/blog/share-a-news-topic-not-a-link/).
 
-Your followed topics sit next to a normal feed of world and local news across 32 topic domains, so you do not need a second app for everything else. You can also show more or less from any publisher if one outlet dominates.
 
-The free plan has the full feed, topics and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Scrolling headlines is not limited; opening full articles is. [InSnaps Pro](/pro/) removes the limits and the ads. It runs on iPhone, iPad, Mac and Android.
+Topics are free, with ads. [InSnaps Pro](/pro/) removes the ads and makes reading unlimited.
 
-## Good to know
 
-- **You are the judge.** InSnaps shows which outlets cover a story and names each one. It does not rate them; five reports side by side show you the differences.
-- **Read the original.** Tap through to the publisher's article for a story that matters to you. InSnaps links to it from every card.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+InSnaps names each outlet, and you are the judge. [It does not rate them](/answers/unbiased-news-app/); five reports side by side show you the differences.
 
 ## FAQ
 
@@ -96,7 +95,6 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
 **How often should I check a developing story?** Once or twice a day is enough for most stories. Checking every hour rarely adds facts, because most updates are repeats or commentary on the same development.
 
 ## Sources
-- Reuters Institute *Digital News Report 2025*, on how people find news today: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
 - InSnaps topics, free plan and Pro (first-party): https://insnaps.app/pro/
 
 ## Related reading
@@ -114,7 +112,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
       "headline": "How Do You Follow One News Story Across Many Outlets? A Simple System That Works",
       "description": "A five-step method to follow one news story across many outlets in under ten minutes a day: stable keywords, one place for coverage, reading in layers, a three-line note, and knowing when to stop. Includes how following a topic works in InSnaps.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",

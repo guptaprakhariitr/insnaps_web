@@ -14,6 +14,9 @@ import json
 import os
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import groups  # noqa: E402
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SITE_URL = "https://insnaps.app"
 
@@ -59,7 +62,8 @@ Travel.
 saved articles, share cards.
 - Languages: the app menus are in English. In the US, the UK, Canada, Ireland, \
 Australia, New Zealand and India the news is in English; in many other countries \
-it follows the main language of the country (for example German in Germany). The Pulse \
+it follows the main language of the country (for example German in Germany). A country \
+without a news edition, such as Switzerland, gets the US edition in English. The Pulse \
 voice is English, so it fits English stories best.
 - Conflict map: the conflicts come from the CFR Global Conflict Tracker; the news on each one comes from many publishers.
 """
@@ -101,15 +105,21 @@ def main():
             out.append(f"- [{SITE_URL}{path}]({SITE_URL}{path}): {label}")
 
     posts = (load("_data/blog-posts.json") or {}).get("posts") or []
-    if posts:
-        out.append("\n## Articles\n")
-        out.append("Written to answer the question in the title, whether or not "
-                   "the reader ever installs anything.\n")
-        for p in posts:
-            desc = (p.get("description") or "").strip().replace("\n", " ")
+    answers = (load("_data/answers.json") or {}).get("pages") or []
+    about = {f"/blog/{p['slug']}/": (p.get("h1") or p["title"], p.get("description")) for p in posts}
+    about.update({f"/answers/{a['slug']}/": (a.get("question") or a.get("title") or a["slug"], a.get("description")) for a in answers})
+    # The same groups as /blog/ and /answers/ (_data/groups.json): first what InSnaps is, then the topics.
+    for g in groups.groups():
+        rows = [x for x in g["pages"] if x in about]
+        if not rows:
+            continue
+        out.append(f"\n## {g['title']}\n")
+        out.append(g["intro"] + "\n")
+        for x in rows:
+            desc = (about[x][1] or "").strip().replace("\n", " ")
             if len(desc) > 190:
                 desc = desc[:187].rsplit(" ", 1)[0] + "…"
-            out.append(f"- [{p.get('h1') or p['title']}]({SITE_URL}/blog/{p['slug']}/): {desc}")
+            out.append(f"- [{about[x][0]}]({SITE_URL}{x})" + (f": {desc}" if desc else ""))
 
     stories = (load("_data/news.json") or {}).get("stories") or []
     if stories:
@@ -122,13 +132,6 @@ def main():
                 desc = desc[:187].rsplit(" ", 1)[0] + "…"
             subj = f" [about: {st['about_name']}]" if st.get("about_name") else ""
             out.append(f"- [{st['h1']}]({SITE_URL}/news/{st['slug']}/){subj}: {desc}")
-
-    answers = (load("_data/answers.json") or {}).get("pages") or []
-    if answers:
-        out.append("\n## Answers\n")
-        for a in answers:
-            q = a.get("question") or a.get("title") or a["slug"]
-            out.append(f"- [{q}]({SITE_URL}/answers/{a['slug']}/)")
 
     conflicts = [c for c in load("_data/conflicts.json") or [] if not c.get("movedTo")]
     if conflicts:

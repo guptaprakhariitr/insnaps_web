@@ -32,7 +32,8 @@ import sys
 from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_answers import render_markdown, NAV, THEME_SCRIPT, qa_list_html  # noqa: E402
+from gen_answers import render_markdown, NAV, THEME_SCRIPT, qa_list_html, related_html  # noqa: E402
+import groups  # noqa: E402  page groups: _data/groups.json
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 VENDOR_DIR = os.path.join(ROOT, "_content", "blog")
@@ -186,7 +187,6 @@ ORGANIZATION_NODE = {
              "width": 480, "height": 480},
     "sameAs": [
         "https://x.com/BuildWtPrakhar",
-        "https://www.instagram.com/insnapsofficial",
         "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
         "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree",
     ],
@@ -397,14 +397,15 @@ def page_html(meta, body_html, ld_json, updated_iso):
     <article class="ans-article post-body">
       {body_html}
       <aside class="ans-cta">
-        <h2>See it on your own city</h2>
-        <p>Type any place on the homepage and the feed fills in — then get the app for the parts the web cannot do.</p>
+        <h2>What InSnaps is</h2>
+        <p>{html.escape(groups.EXPLAIN, quote=False)} <a href="/answers/what-is-insnaps/">More about InSnaps</a></p>
         <div class="ans-cta-row">
-          <a class="btn-primary" href="/">Try it</a>
+          <a class="btn-primary" href="/">Try the town demo</a>
           <a class="btn-secondary" href="{app_store_url('blog', 'cta')}" target="_blank" rel="noopener" data-slot="cta">App Store</a>
           <a class="btn-secondary" href="{play_url('blog', 'cta')}" target="_blank" rel="noopener" data-slot="cta">Google Play</a>
         </div>
       </aside>
+      {related_html(groups.related("/blog/" + meta["slug"] + "/"))}
     </article>
   </main>
   <footer class="ans-footer">
@@ -480,18 +481,41 @@ def load_answers():
 
 def index_html(posts, updated_iso):
     e = lambda s: html.escape(str(s), quote=True)
-    answers = load_answers()
+    by_post = {f"/blog/{p['slug']}/": p for p in posts}
+    by_answer = {f"/answers/{a['slug']}/": a for a in load_answers()}
 
-    cards = "\n".join(
-        f'''        <a class="blogx-card" href="/blog/{e(p["slug"])}/">
+    def card(p):
+        return f'''        <a class="blogx-card" href="/blog/{e(p["slug"])}/">
           <div class="blogx-card-media"><img src="{e(site_relative(p.get("image") or SITE_URL + "/insnaps_og.png"))}" alt="" loading="lazy" decoding="async"></div>
           <div class="blogx-card-body">
             <span class="blogx-card-meta">{e(p.get("published", ""))} &middot; {p["read_min"]} min read</span>
-            <h2>{html.escape(p["h1"], quote=False)}</h2>
+            <h3>{html.escape(p["h1"], quote=False)}</h3>
             <p>{html.escape(p["description"][:150], quote=False)}…</p>
             <span class="blogx-card-more">Read more &rarr;</span>
           </div>
-        </a>''' for p in posts)
+        </a>'''
+
+    # One section per group: first what InSnaps is, then the news topics.
+    sections, jump = [], []
+    for g in groups.groups():
+        cards = [card(by_post[x]) for x in g["pages"] if x in by_post]
+        rows = [by_answer[x] for x in g["pages"] if x in by_answer]
+        if not cards and not rows:
+            continue
+        jump.append(f'<a href="#{e(g["id"])}">{e(g["title"])}</a>')
+        body = ""
+        if cards:
+            body += '      <div class="blogx-grid">\n' + "\n".join(cards) + "\n      </div>\n"
+        if rows:
+            body += '      <div class="qa-list">\n' + qa_list_html(rows, heading_level=3) + "\n      </div>\n"
+        sections.append(f'''    <section class="blogx-guides" id="{e(g["id"])}">
+      <div class="blogx-sec-head">
+        <h2>{e(g["title"])}</h2>
+        <p>{e(g["intro"])}</p>
+      </div>
+{body}    </section>''')
+    sections_html = "\n\n".join(sections)
+    jump_html = " ".join(jump)
 
     roundups = "\n".join(
         f'''          <a class="blogx-round" href="/blog/{e(slug)}/">{e(title)}</a>'''
@@ -515,8 +539,6 @@ def index_html(posts, updated_iso):
     # Carry the publisher entity on this page too, so the @id above resolves for
     # a crawler that only ever reads /blog/.
     ld = {"@context": "https://schema.org", "@graph": [blog_node, ORGANIZATION_NODE]}
-
-    answers_html = qa_list_html(answers, heading_level=3)
 
     return f'''<!DOCTYPE html>
 <html lang="en" data-theme="light">
@@ -551,38 +573,17 @@ def index_html(posts, updated_iso):
 {NAV}
   <main class="blogx-page">
     <header class="blogx-head">
-      <span class="blogx-kicker">Reading</span>
-      <h1>How the news actually reaches you</h1>
-      <p>Guides, straight answers and live roundups in one place — coverage, personalisation, formats and how to set up your feed.</p>
+      <h1>InSnaps, and how the news reaches you</h1>
+      <p>First, what InSnaps is and what it brings you. Then guides on local news, calmer reading, news apps and world events.</p>
+      <nav class="blogx-jump" aria-label="Sections">{jump_html} <a href="#roundups">Live roundups</a></nav>
     </header>
 
-    <section class="blogx-guides">
-      <div class="blogx-sec-head">
-        <span class="qa-kicker">Guides</span>
-        <h2>The longer write-ups</h2>
-        <p>Written to be useful whether or not you ever install anything.</p>
-      </div>
-      <div class="blogx-grid">
-{cards}
-      </div>
-    </section>
+{sections_html}
 
-    <section class="blogx-answers" id="answers">
+    <section class="blogx-rounds" id="roundups">
       <div class="blogx-sec-head">
-        <span class="qa-kicker">Answers</span>
-        <h2>Short questions, straight answers</h2>
-        <p>The things people actually type into a search box, each one with sources and clear steps.</p>
-      </div>
-      <div class="qa-list">
-{answers_html}
-      </div>
-    </section>
-
-    <section class="blogx-rounds">
-      <div class="blogx-sec-head">
-        <span class="qa-kicker">Live</span>
-        <h2>Roundups, refreshed through the day</h2>
-        <p>Continuously updated headline collections, built from the feed rather than written.</p>
+        <h2>Live roundups</h2>
+        <p>Headline collections, refreshed through the day. See also the <a href="/conflicts/">conflict tracker</a> and the <a href="/news/">stories that InSnaps wrote</a>.</p>
       </div>
       <div class="blogx-round-row">
 {roundups}

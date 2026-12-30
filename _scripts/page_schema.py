@@ -11,11 +11,19 @@ Nothing goes into the data that a reader cannot see on the page. Safe to run twi
 import csv, glob, html, io, json, os, re, sys
 from datetime import datetime
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from groups import EXPLAIN  # noqa: E402  the same words are visible on the page
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://insnaps.app"
 ORG, APP = SITE + "/#organization", SITE + "/#app"
 # Typed as a plain Thing: a SoftwareApplication node without a rating is reported as an error by Google.
 APP_REF = {"@type": "Thing", "@id": APP, "name": "InSnaps", "url": SITE + "/"}
+# On a page that shows the explanation of InSnaps, the data explains it too.
+APP_FULL = dict(APP_REF, additionalType="https://schema.org/MobileApplication", description=EXPLAIN,
+                subjectOf={"@type": "WebPage", "@id": SITE + "/answers/what-is-insnaps/", "name": "What is InSnaps?"},
+                sameAs=["https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
+                        "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"])
 ARTICLE = ("Article", "BlogPosting", "NewsArticle")
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 SKIP_HOSTS = ("insnaps.app", "play.google.com", "apps.apple.com", "x.com", "instagram.com", "fonts.g")
@@ -23,6 +31,7 @@ TESTS = {"news-app-uk": ("town-test-gb.json", "United Kingdom"),
          "news-app-canada": ("town-test-ca.json", "Canada"),
          "us-news-app": ("town-test-us.json", "United States"),
          "european-news-app": ("town-test-eu.json", "Europe"),
+         "local-news-by-town": ("town-test-all.json", None),
          "news-app-that-covers-my-town": ("town-test.json", None)}
 
 
@@ -157,8 +166,8 @@ def enrich(path, conflicts, entities):
     if ent:
         art["about"] = [{"@type": "Thing", "name": e["name"], "sameAs": e["sameAs"]} for e in ent]
     if section == "answers":
-        art["about"] = art.get("about") if ent else APP_REF
-    art["mentions"] = [APP_REF]
+        art["about"] = art.get("about") if ent else {"@id": APP}
+    art["mentions"] = [APP_FULL if EXPLAIN in html.unescape(page) else APP_REF]
 
     qs = questions(main)
     faq = next((n for n in graph if n.get("@type") == "FAQPage"), None)

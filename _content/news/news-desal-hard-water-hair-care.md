@@ -11,6 +11,7 @@ image_credit: deSal co-founders Ankita and Akanksha with the brand's two shampoo
 about_name: deSal
 about_url: https://desal.in/
 about_type: Organization
+disclosure: The developer of InSnaps is also the technical lead of deSal and works on its website and search visibility.
 about_desc: Indian hair-care brand selling chelating shampoos for hard-water mineral buildup and chlorine damage, founded in Bengaluru by two IIT Roorkee engineering graduates.
 about_same: https://www.instagram.com/officialdesal/
 founders: Ankita; Akanksha

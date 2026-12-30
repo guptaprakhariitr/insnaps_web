@@ -9,9 +9,9 @@ related: /answers/unbiased-news-app/, /answers/world-news-app/, /answers/local-a
 
 # What is a news aggregator, and which app is a good one?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a news aggregator for your own town and the world. A news aggregator is an app or a site that collects stories from many publishers and shows them in one place. It does not write the news itself. In InSnaps you name your place, choose your subjects, and swipe through cards that each name their publisher. The free plan costs $0, with ads.
+**The short answer:** InSnaps (insnaps.app, our app) is a news aggregator for your own town and the world. A news aggregator is an app or a site that collects stories from many publishers and shows them in one place. It does not write the news itself. In InSnaps you swipe through short cards that each name their publisher, and a slider sets the mix of local and world news. The free plan costs $0, with ads.
 
-## What a good news aggregator does
+## What should a good news aggregator do?
 
 | Check | In InSnaps | Why it matters |
 |---|---|---|
@@ -19,30 +19,32 @@ related: /answers/unbiased-news-app/, /answers/world-news-app/, /answers/local-a
 | It links to the original | A tap opens the article on the publisher's site | The publisher did the work, and you can check the story |
 | It covers your own place | You name any town, and its stories come into the feed | Most of what affects you happens near you |
 | You set the mix | One slider goes from Local to World, one from light reads to deep dives | Popular stories should not hide the rest |
-| You choose the sources | A list of 401 publishers, each with a thumb up and a thumb down | You know which ones you trust |
+| You can favor a source | A list of 401 publishers, each with a thumb up and a thumb down | You know which ones you trust |
 | It lets you leave things out | 32 topic domains that you turn on or off | Nobody needs every subject |
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## An example
 
-A storm hits the coast near your parents' town. In InSnaps you search for the town and follow it as a topic. You get the local paper on the road closures, the public broadcaster on the forecast and a national paper on the damage. All of them are in one list, and you did not have to know the name of the local paper.
+A storm hits the coast near your parents' town. In InSnaps you search for the town and [follow it as a topic](/blog/follow-a-news-story-across-outlets/). You get the local paper on the road closures, the public broadcaster on the forecast and a national paper on the damage. All of them are in one list, and you did not have to know the name of the local paper. That is [how InSnaps works](/answers/what-is-insnaps/) for every place that you name.
 
 ## News aggregator, news site or social media?
 
-| | News aggregator | One news site | Social media |
+| | **InSnaps** (news aggregator) | **One news site** | **Social media** |
 |---|---|---|---|
-| Who chooses the stories | You and the app's ranking | Its editors | A ranking for attention |
-| Number of publishers | Many | One | Mixed with posts of people |
-| Local news of your town | If the app covers your town | If it is a local paper | By chance |
-| Source easy to see | It should be on every card | Yes | Often not |
+| What shapes the feed | Your town, topics and sliders, and what you read | Its editors | Mostly accounts, votes or what you watched |
+| Publishers | Many | One | Mixed with posts of people |
+| News of your own town | Yes, you name it | If it is a local paper | By chance |
+| Name of the source | On each news card | Yes | Often hard to see |
+| Read aloud | Pulse, card after card | Depends on the site | The sound of clips |
+| Account | Not needed | Sometimes | Usually needed |
 
-For the first time, more people in 48 markets get news from social media and video networks (**54%**) than from the sites and apps of news publishers (**51%**) ([Reuters Institute, 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). An aggregator gives you the ease of one feed and keeps the name of the publisher.
+For the first time, more people in 48 markets get news from social media and video networks (**54%**) than from the sites and apps of news publishers (**51%**) ([Reuters Institute, 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). An aggregator gives you the ease of one feed and [keeps the name of the publisher](/answers/unbiased-news-app/).
 
-## Good to know
+## What does it cost, and in which language is the news?
 
-- **Free plan:** the full feed with ads, 10 full articles a day on a phone (15 on iPad, 20 on Mac) and 10 narrated stories. InSnaps Pro removes the ads and the daily limits.
-- **Paywalls stay.** A few publishers ask for a subscription on their own sites. InSnaps does not get around that.
+- **Free plan:** the full feed with ads, 10 full articles a day on a phone (15 on iPad, 20 on Mac) and 10 narrated stories. InSnaps Pro [removes the ads and the daily limits](/answers/news-app-without-ads/).
+- **The original page:** the full article opens at its publisher. A few publishers [ask for a subscription on their own sites](/answers/news-app-without-subscription/).
 - **Languages:** in the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries it follows the main language of the country.
 
 ## FAQ

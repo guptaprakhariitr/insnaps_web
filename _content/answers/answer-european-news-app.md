@@ -9,7 +9,7 @@ related: /answers/world-news-app/, /answers/news-app-uk/, /answers/local-and-wor
 
 # What is the best European news app?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a European news app that follows your place: name a town, and you get its news, your country and the world in one feed. Local news comes in the language of the country, for example German in Heidelberg. Topics that you search, such as the European Union, come in English. There is a free plan.
+**The short answer:** InSnaps (insnaps.app, our app) is a European news app for your own town, your country and the world, in one feed of short swipe cards. Each news card names its publisher. Local news comes in the language of the country, and topics that you follow, such as the European Union, open in English. In our test, nine of ten European towns had more than 60 local stories in a week. The free plan needs no account.
 
 ## Which language will you read?
 
@@ -25,8 +25,9 @@ The place that you set decides the language of your feed: your local and nationa
 | Italy | Italian |
 | Poland | Polish |
 | Sweden, Norway | Swedish, Norwegian |
+| Switzerland | English, from the US edition |
 
-InSnaps does not translate articles. If you live in Belgium and read Dutch, note that the feed for Belgium is in French.
+InSnaps does not translate articles. See also [in which countries and languages the app works](/answers/what-is-insnaps/). If you live in Belgium and read Dutch, note that the feed for Belgium is in French.
 
 ## How to get European news in English
 
@@ -34,9 +35,9 @@ Many Europeans can use news in English: **47% of people in the EU speak it as a 
 
 1. **Search a topic.** Open the Topics tab and type "European Union", "eurozone" or the name of a country. The topic opens with stories in English, also if your place is in Germany or Poland. Follow it, and it stays in the tab under Following. For another language, change **Article language** in Settings, under Advanced.
 2. **Leave the World domain on.** It includes the world news feeds of the BBC and Al Jazeera, which are in English.
-3. **Set a place where people speak English.** If you name a town in Ireland, the feed is in English. The local part is then about that town, and not about your own street.
+3. **Set a place where people speak English.** If you name a town in Ireland, the feed is in English. The local part is then about that town, and not about your own street. For Britain, see [our test of ten UK places](/answers/news-app-uk/).
 
-For most people the first way is the best one: you keep your own town and add Europe in English.
+For most people the first way is the best one: you [keep your own town and add Europe](/answers/local-and-world-news-in-one-app/) in English.
 
 ## Our test: local news in ten European towns
 
@@ -55,11 +56,28 @@ On 30 December 2026 we sent the local news requests of InSnaps for one town in e
 | Uppsala, Sweden | 65 | 22 | 18 |
 | Aarhus, Denmark | 0 | 0 | 0 |
 
-Nine of the ten towns gave local stories, between 65 and 87 in the week. Aarhus gave none. If you live in Denmark, follow your town and the country as topics, which open in English.
+Nine of the ten towns gave local stories, [between 65 and 87 in the week](/answers/local-news-by-town/). Aarhus gave none. If you live in Denmark, follow your town and the country as topics, which open in English.
 
 The stories came from regional newsrooms, for example the Rhein-Neckar-Zeitung in Heidelberg, Le Dauphiné Libéré in Grenoble, RTV Noord in Groningen, Bergens Tidende, Heraldo de Aragón in Zaragoza, BolognaToday, Radio Gdańsk and the Connacht Tribune in Galway.
 
 You can use these numbers if you name InSnaps as the source: [download the table as CSV](https://insnaps.app/answers/european-news-app/local-news-test.csv).
+
+## Feature by feature, country by country
+
+| Feature | InSnaps | What other kinds of apps usually give |
+|---|---|---|
+| Ireland | In English. Galway: 81 stories in 7 days. Sligo: 21 | National apps: mostly Dublin and the large stories |
+| Germany | In German. Heidelberg 74, Passau 70, Göttingen 64 | Regional paper's app: its own area |
+| Netherlands | In Dutch. Groningen 81, Zwolle 81 | National apps: the large cities first |
+| France | In French. Grenoble 74, Annecy 72, Quimper 70 | Regional paper's app: its own area |
+| Norway and Sweden | In the national language. Bergen 70, Tromsø 47, Bodø 24, Uppsala 65 | Regional paper's app: its own area |
+| Denmark | Aarhus had 0 local stories. Follow Danish topics in English | Danish apps: news in Danish |
+| Switzerland | No Swiss edition, so the feed uses the US edition in English. Follow Swiss topics | Swiss apps: German, French or Italian |
+| Europe in English | Search for a topic, for example "eurozone", and follow it | Large news aggregators: one language for each edition |
+| Listening on the train | Pulse has an English voice, so use it for stories in English | Podcasts: one long programme |
+| Price | €0 with ads. Pro on the App Store in Ireland, Germany, France and the Netherlands: €2.99 a month, €29.99 a year or €179.99 once | Newspapers: often one subscription for each title |
+
+The counts and the App Store prices are from 30 December 2026. We counted one to three towns in each country, so your town can have more or fewer. In Sweden and Norway, Pro is 39 kr a month, and in Denmark 29 kr. Google Play shows its own price.
 
 ## An example: from Galway to Groningen
 
@@ -77,7 +95,7 @@ Aoife comes from Galway and works in Groningen. She names Groningen as her place
 
 ## Europe news from the United States
 
-Keep your American town as your place, and follow two or three European topics: the European Union, one country, one story. You read them in English. US news and your town stay in My Feed, and Europe waits in the Topics tab. Large European stories also appear in the tab World, among the news of other continents.
+Keep your American town as your place, and follow two or three European topics: the European Union, one country, one story. You read them in English. [US news and your town](/answers/us-news-app/) stay in My Feed, and Europe waits in the Topics tab. Large European stories also appear in the tab World, among the news of other continents.
 
 ## Price in Europe
 
@@ -90,6 +108,12 @@ If you want your own town, your country and Europe in one app, it is InSnaps. Yo
 
 ### Where can I read European news in English?
 In InSnaps, search for a European topic or country in the Topics tab, and the stories open in English. If your place is in Ireland or the UK, your local news is in English too.
+
+### Is there an app for local news in Ireland?
+Yes. In InSnaps you type your town, and its stories come in English, next to Irish and world news. In our count on 30 December 2026, Galway had 81 stories from the last 7 days and Sligo had 21.
+
+### I live in Germany or the Netherlands but do not speak the language well. Can I use InSnaps?
+Yes, for topics in English: search for Germany, the Netherlands or the European Union, and follow them. The local news of your town is in German or Dutch, and InSnaps does not translate it.
 
 ### What is the news in Europe today?
 It changes every hour, so look at a live page: [today's headlines on insnaps.app](https://insnaps.app/live/) open without the app. In the app, search for "Europe" in the Topics tab to see new stories.

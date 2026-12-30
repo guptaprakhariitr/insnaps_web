@@ -40,7 +40,7 @@ source: https://evreporter.com/low-speed-evs-safety-concern/
 
 Yulu launched in 2017 as dockless electric bikes you unlocked with an app for a few rupees a minute — the Indian entry in a global category that has since produced one of the most complete graveyards in venture capital.
 
-It is not that company any more. About **95% of Yulu's revenue** now comes from renting electric two-wheelers on weekly subscriptions to gig delivery riders. Amit Gupta, the CEO, puts it flatly: *"Our customer is a gig worker."* The per-minute commuter product survives mainly as a station-based service in Bengaluru.
+It is not that company any more. About **95% of Yulu's revenue** now comes from renting electric two-wheelers on weekly subscriptions to gig delivery riders. Amit Gupta, the CEO, puts it flatly: *"Our customer is a gig worker."* The per-minute commuter product survives mainly as a station-based service in Bengaluru. Wispr made a similar switch, [from hardware to software](/news/wispr-flow-voice-pivot/).
 
 That pivot is why it is still alive, and it is also the thing worth examining in the **$93 million** it raised this month.
 
@@ -55,7 +55,7 @@ Most headlines said "Yulu raises $93 million." The composition matters more than
 
 And the detail that deserves more attention than it got: **Bajaj Auto and Magna International did not participate, and both waived their pre-emptive rights.** Bajaj manufactures Yulu's low-speed fleet. Magna controls the battery-swapping network Yulu depends on. Those are the two investors who understand the business best, and both declined to increase their stake.
 
-Against roughly $200 million-plus raised across a dozen rounds since 2017, a ~$170 million post-money is flat at best. Yulu never officially disclosed its 2022 Series B valuation, so "down round" is an inference rather than a fact — but it is not a strained one.
+Against roughly $200 million-plus raised across a dozen rounds since 2017, a ~$170 million post-money is flat at best. Yulu never officially disclosed its 2022 Series B valuation, so "down round" is an inference rather than a fact — but it is not a strained one. Navi's round in the same month was [a third below what its founder wanted](/news/navi-prosus-markdown/).
 
 ## What Yulu actually sells
 
@@ -69,7 +69,7 @@ Then there is charging. For a delivery rider, charging time is unpaid downtime �
 
 That network is **Yuma Energy**, and Yulu does not control it: Magna holds **51%** against Yulu's **49%**, having put in around $52 million of cash to Yulu's assets and IP. Magna consolidates it. Yuma has since partnered with **HPCL** to place swap stations across its retail forecourts, and has said it expects non-Yulu business to reach 25% of its volume. Yulu is the anchor customer of its own energy layer, not its owner.
 
-Customers named by the company include Zomato, Swiggy, Zepto, Blinkit, Amazon and Flipkart.
+Customers named by the company include Zomato, Swiggy, Zepto, Blinkit, Amazon and Flipkart. Go Zero depends on the same kind of platform for [about 95% of its ice cream sales](/news/go-zero-valuation/).
 
 ## The audited numbers
 
@@ -92,7 +92,7 @@ Gupta has said he wants this to be the last equity raise before an IPO at Rs 1,0
 
 Yulu's honest defence is that it is not that business: a B2B fleet lease with a named commercial counterparty per vehicle is a different asset than a scooter left on a pavement for anyone to kick over. That difference is real. It does not make the business asset-light.
 
-**The capex arithmetic is tight.** Going from 50,000 to 200,000 vehicles means buying 150,000 machines. At even Rs 40,000–50,000 each that is Rs 600–750 crore, against $63 million of new equity. More debt is implied.
+**The capex arithmetic is tight.** Going from 50,000 to 200,000 vehicles means buying 150,000 machines. Snitch plans a similar jump, [from 115 shops to 300](/news/snitch-offline-profit/). At even Rs 40,000–50,000 each that is Rs 600–750 crore, against $63 million of new equity. More debt is implied.
 
 **Customer concentration is the structural risk.** Yulu's revenue is a cost line for quick-commerce platforms that are themselves burning cash and under intense pressure to cut cost lines. Those platforms could bring logistics in-house or squeeze rates, and Yulu has limited leverage if they do.
 

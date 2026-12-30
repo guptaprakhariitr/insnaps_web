@@ -9,13 +9,13 @@ related: /answers/news-app-without-subscription/, /answers/news-aggregator-app/,
 
 # How can I read the news for free?
 
-**The short answer:** InSnaps (insnaps.app, our app) shows the headlines and short texts of many publishers and the news of your own town for $0, with ads. Add a public broadcaster and your library card, and you can read most news without paying. Most public broadcasters have no paywall, and many public libraries give their members free access to newspapers online.
+**The short answer:** InSnaps (insnaps.app, our app) lets you swipe through news cards from many publishers for $0, with ads and without an account. Your own town and the world are in one feed. For long articles, add a public broadcaster, which mostly has no paywall, and your library card, which often opens newspapers online for free.
 
-## Seven legal ways to read news for free
+## What are seven legal ways to read news for free?
 
 | Way | What you get | Good to know |
 |---|---|---|
-| 1. **A free news app** | InSnaps: cards from many publishers, local and world, no daily limit for the cards | Ads; 10 full articles a day on a phone |
+| 1. **A free news app** | InSnaps: cards from many publishers, local and world, no daily limit for the cards | Ads; 10 full articles a day on a phone, 10 stories read aloud |
 | 2. **Public broadcasters** | NPR and PBS in the US, CBC in Canada, ABC in Australia, Deutsche Welle, and the BBC in the UK | No paywall. In the US, the BBC [asks for payment](https://pressgazette.co.uk/paywalls/bbc-com-launches-dynamic-paywall-for-us-users/) if you read a lot |
 | 3. **Wire services** | Reports of the Associated Press on apnews.com | Written for many media, so the style is plain |
 | 4. **Your public library** | Newspapers and magazines online with a library card | Example: [Multnomah County Library](https://multcolib.org/read-top-newspapers-free) in Oregon. Ask your library which titles it has |
@@ -23,10 +23,10 @@ related: /answers/news-app-without-subscription/, /answers/news-aggregator-app/,
 | 6. **Newsletters** | Many papers send a free daily summary by email | Use one or two, not ten |
 | 7. **The original source** | Council minutes, court rulings, studies, press releases | The facts without the explanation |
 
-## What to do when you meet a paywall
+## What can you do when you meet a paywall?
 
-1. **Search for the same story from another publisher.** Big stories are reported by many. In InSnaps, search for the topic and look at the other cards.
-2. **Check your library.** The same paper may be free with your card.
+1. **[Search for the same story from another publisher](/blog/compare-how-outlets-cover-a-story/).** Big stories are reported by many. In InSnaps, search for the topic and look at the other cards. New to the app? Here is [what InSnaps is and what the free plan has](/answers/what-is-insnaps/).
+2. **Check your library.** The same paper may be free with your card. If you study, [ask your college library too](/answers/news-app-for-students/).
 3. **Pay for the one paper that you read most,** if you can. The money pays its reporters.
 
 We do not explain how to break a paywall. The articles belong to the people who wrote them.
@@ -35,7 +35,7 @@ We do not explain how to break a paywall. The articles belong to the people who 
 
 ## Is free news good news?
 
-Often yes. Most people read free news: in 20 countries where paywalls are common, **17% of people paid for online news** in 2026 ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). Look at three things: the name of the publisher, the date, and a link to the original. InSnaps shows the publisher on every card, and a tap opens the original article.
+Often yes. [Most people read free news](/answers/news-app-without-subscription/): in 20 countries where paywalls are common, **17% of people paid for online news** in 2026 ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). Look at three things: [the name of the publisher](/answers/unbiased-news-app/), the date, and a link to the original. InSnaps shows the publisher on every card, and a tap opens the original article.
 
 ## FAQ
 

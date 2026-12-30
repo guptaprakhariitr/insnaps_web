@@ -4,7 +4,7 @@ _Published 1 August 2026 · Updated 30 December 2026_
 
 **The short answer:** A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University's Medill School counted 234 news desert counties in 2026. In the United Kingdom, the Public Interest News Foundation counted 37 local authority districts without a dedicated local outlet in 2025.
 
-## What "news desert" means
+## What does "news desert" mean?
 
 The term describes a gap in reporting, not a gap in internet access. People in a news desert can still read national news and social media posts. What they lack is a newsroom that covers their own council, schools, courts and police.
 
@@ -23,7 +23,7 @@ The [Medill State of Local News 2026 report](https://localnewsinitiative.northwe
 - **More than 170 newspapers** closed or merged in one year, nearly three a week.
 - Residents of news desert counties are, on average, poorer, older and less educated than other Americans.
 
-## News desert map: how to check your area
+## Where is the news desert map for your area?
 
 For the US, the Medill report linked above has a county map titled "How Many News Outlets Are Near You?". Find your county and note the number of outlets.
 
@@ -31,11 +31,11 @@ For the UK, open the [Public Interest News Foundation's Local News Map](https://
 
 ## News deserts in the UK
 
-The foundation's report of December 2025 found **4.4 million people** living in news deserts. Of its 37 desert districts, 27 are absolute and 10 are relative. That is about one district in ten.
+The foundation's report of December 2025 found **4.4 million people** living in news deserts. Of its 37 desert districts, 27 are absolute and 10 are relative. That is about one district in ten. We also counted [a week of local news in ten UK places](/answers/news-app-uk/).
 
-The UK pattern differs from the American one. News deserts there are mainly urban, while in the US news desert counties tend to be rural.
+The UK pattern differs from the American one. News deserts there are mainly urban, while in the US news desert counties tend to be rural. Larger cities have more news: see [our count for six US cities](/answers/us-news-app/).
 
-## Ghost papers
+## What is a ghost paper?
 
 A ghost paper, or ghost newspaper, still publishes but no longer covers its community properly. A 2018 University of North Carolina study described papers whose editorial content had shrunk sharply in quality, quantity and scope. One sign is that routine government meetings go unreported.
 
@@ -47,10 +47,10 @@ Several pressures act at once:
 
 - **Advertising moved.** Cheap internet advertising broke the business model that paid for many newsrooms.
 - **Online readers are falling too.** Traffic to the largest US local news sites has fallen by 50% since 2022, according to Comscore data in the Medill report.
-- **Owners merge and close titles.** Consolidation by large chains has shut outlets, although smaller owners account for most recent closures.
+- **Owners merge and close titles.** Consolidation by large chains has shut outlets, although smaller owners account for most recent closures. Outlets close in Canada too: see [local news in Canadian cities](/answers/news-app-canada/).
 - **New sites start in other places.** Digital startups cluster in urban and richer areas, so they rarely fill a rural gap.
 
-## What to do if you live in a news desert
+## What can you do if you live in a news desert?
 
 1. **Find who still reports near you.** Look for a neighbouring town's paper, a public radio station, a nonprofit newsroom or a local newsletter.
 2. **Pay or donate if you can.** Money keeps a reporter at the meeting.
@@ -66,7 +66,13 @@ Start this week with one source from each row below. Then note which of them tol
 | Council, school and utility alerts | Direct notices about decisions and disruptions | No one explains what matters |
 | Community social media groups | Fast reports from neighbours | Check a claim before you repeat it |
 
-In InSnaps, type the name of your town, then follow the town and your district as topics. Local and national stories get a 3× ranking boost. In our [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026, 29 had five stories or more from the previous week.
+## How InSnaps helps with this
+
+InSnaps brings together what publishers near you write, so that you do not have to visit each site.
+
+Type the name of your town, then follow your county or district as a topic, to catch stories from a paper in the next town. Local and national stories get a 3× boost in the order, so the reports about your town stay visible. Each card names its publisher, so you learn which newsroom still covers you.
+
+Another page explains [where InSnaps gets its stories](/answers/what-is-insnaps/). In our [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026, 29 had five stories or more from the previous week.
 
 ## FAQ
 

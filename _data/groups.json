@@ -1,0 +1,16 @@
+[
+ {"id":"about-insnaps","title":"About InSnaps","intro":"What InSnaps is, what kind of news it brings, what you can do in it and what it costs.",
+  "pages":["/answers/what-is-insnaps/","/answers/insnaps-compared/","/answers/local-and-world-news-in-one-app/","/answers/short-news-app/","/answers/news-app-you-can-listen-to/","/answers/news-app-with-conflict-map/","/answers/news-app-for-iphone/"]},
+ {"id":"your-country","title":"InSnaps in your country and town","intro":"What local, national and world news you get where you live.",
+  "pages":["/answers/us-news-app/","/answers/news-app-uk/","/answers/european-news-app/","/answers/news-app-canada/","/answers/news-app-australia/","/answers/world-news-app/","/answers/news-app-that-covers-my-town/","/answers/local-news-near-me/"]},
+ {"id":"less-scrolling","title":"Stay informed with less scrolling","intro":"News without a social media feed, in a few minutes a day.",
+  "pages":["/blog/stay-informed-without-social-media/","/blog/stay-informed-without-doomscrolling/","/blog/world-news-in-10-minutes-a-day/","/blog/daily-news-briefing-that-is-not-overwhelming/","/blog/news-anxiety/","/blog/interesting-news-every-day/","/blog/how-to-keep-up-with-current-events/","/answers/doomscrolling-alternative-app/","/answers/news-app-like-tiktok/","/answers/daily-news-summary-app/"]},
+ {"id":"choose-an-app","title":"Choose a news app","intro":"What to look for, what is free and what it costs to remove the ads.",
+  "pages":["/answers/best-news-app-for-gen-z/","/answers/news-app-for-students/","/answers/news-aggregator-app/","/answers/unbiased-news-app/","/answers/news-app-without-ads/","/answers/news-app-without-subscription/","/answers/read-news-for-free/","/blog/is-your-news-app-personalised/"]},
+ {"id":"alternatives","title":"Switch from another news app","intro":"For readers who want to leave an app they use now.",
+  "pages":["/answers/apple-news-alternative/","/answers/ground-news-alternative-cheaper/","/answers/newsbreak-alternative-outside-us/","/answers/inshorts-alternative/"]},
+ {"id":"how-news-works","title":"How the news works","intro":"Local news, outlets and formats, explained. Useful with or without an app.",
+  "pages":["/answers/local-news-by-town/","/blog/local-national-world-news-difference/","/blog/what-counts-as-local-news/","/blog/news-deserts-what-to-do/","/blog/local-and-world-news-in-one-place/","/blog/compare-how-outlets-cover-a-story/","/blog/follow-a-news-story-across-outlets/","/blog/share-a-news-topic-not-a-link/","/blog/listening-to-the-news/"]},
+ {"id":"world-events","title":"World events","intro":"Wars and conflicts today, with sources.",
+  "pages":["/blog/is-world-war-3-happening/","/blog/track-a-war-or-conflict-reliably/"]}
+]

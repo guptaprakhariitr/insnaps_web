@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:24:38.414406+00:00",
+  "generatedAt": "2026-12-30T13:51:26.046795+00:00",
   "pages": [
     {
       "slug": "apple-news-alternative",
@@ -11,7 +11,7 @@
       "slug": "best-news-app-for-gen-z",
       "title": "Best News App for Gen Z",
       "target": "best news app for Gen Z",
-      "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse plays 10 stories a day free, about your town and the world. Pro from $2.99/mo."
+      "description": "Swipe cards instead of walls of text: a photo, a few lines, the publisher's name. Pulse reads them aloud. 32 topics, your town, free plan, no account."
     },
     {
       "slug": "daily-news-summary-app",
@@ -33,21 +33,33 @@
     },
     {
       "slug": "ground-news-alternative-cheaper",
-      "title": "Ground News Alternative With a Free Plan",
+      "title": "Ground News Cost, and an Alternative With a Free Plan",
       "target": "cheaper Ground News alternative",
-      "description": "InSnaps puts your town and the world in one feed, shows many outlets on each topic, and reads the news aloud. Free plan $0; Pro $2.99 a month in the US."
+      "description": "InSnaps has local and world news in one feed of swipe cards, and shows many outlets on each topic. Free plan $0. Prices and features side by side."
     },
     {
       "slug": "inshorts-alternative",
       "title": "Inshorts Alternative: Your Town and the World",
       "target": "Inshorts alternative",
-      "description": "Want more than 60-word briefs? InSnaps gives you swipe cards for your own town, India and the world, a mix you control, and Pulse, which reads the news aloud."
+      "description": "Want your own town and the world, not only India? InSnaps has swipe cards, a slider for the mix, and Pulse, which reads the news aloud. Free plan."
+    },
+    {
+      "slug": "insnaps-compared",
+      "title": "InSnaps Compared With Other Kinds of News Apps",
+      "target": "how does InSnaps compare with other news apps",
+      "description": "InSnaps next to AI summary apps, local apps, aggregators, bias apps, video, social feeds, newsletters and publisher apps, feature by feature."
     },
     {
       "slug": "local-and-world-news-in-one-app",
       "title": "Local and World News in One App",
       "target": "app for both local and international news in one feed",
       "description": "One feed for your town, your country and the world, with a slider that sets the mix. InSnaps has a free plan; Pro from $2.99/mo. iPhone, iPad, Mac, Android."
+    },
+    {
+      "slug": "local-news-by-town",
+      "title": "Local News by Town: 61 Towns Counted in 18 Countries",
+      "target": "how much local news does my town get",
+      "description": "How many local news stories does a town get in a week? We counted 61 towns in 18 countries on 30 December 2026. See every town and download the data."
     },
     {
       "slug": "local-news-near-me",
@@ -60,6 +72,12 @@
       "title": "News Aggregator App: Many Sources in One Feed",
       "target": "news aggregator app",
       "description": "A news aggregator puts many publishers in one feed. InSnaps adds your own town, names every source and links to the original. Free on iPhone, Mac, Android."
+    },
+    {
+      "slug": "news-app-australia",
+      "title": "News App for Australia and New Zealand: Town and World",
+      "target": "news app australia",
+      "description": "A news app for Australia and New Zealand: your own town, the country and the world in one feed. See our counts for 5 towns, prices and features."
     },
     {
       "slug": "news-app-canada",
@@ -99,7 +117,7 @@
     },
     {
       "slug": "news-app-with-conflict-map",
-      "title": "War News App With a Conflict Map",
+      "title": "War Map App: Conflicts on a Map, With the News",
       "target": "news app with a map of current wars and conflicts",
       "description": "InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android."
     },
@@ -119,7 +137,7 @@
       "slug": "news-app-you-can-listen-to",
       "title": "News App That Reads Headlines Aloud",
       "target": "news app that reads headlines aloud",
-      "description": "InSnaps Pulse reads your news aloud, story after story: your town, your country, the world. 10 narrated stories a day free, unlimited on Pro from $2.99/mo."
+      "description": "InSnaps Pulse reads your news cards aloud, one after another: your town, your country, the world. 10 stories a day free, no limit with Pro."
     },
     {
       "slug": "newsbreak-alternative-outside-us",
@@ -135,7 +153,7 @@
     },
     {
       "slug": "short-news-app",
-      "title": "Short News App in English: World and Local",
+      "title": "Quick News App: Short Cards, Local and World",
       "target": "short news app in English",
       "description": "InSnaps shows the news as short cards you swipe: a photo, a headline and a few lines, for the world and your own town. Free plan. iPhone, iPad, Mac, Android."
     },
@@ -150,6 +168,12 @@
       "title": "US News App: Your Town, the Nation, the World",
       "target": "us news app",
       "description": "An American news app for your own town, the country and the world in one feed. See our test of 6 US cities, Boise to Tulsa. Free on iPhone and Android."
+    },
+    {
+      "slug": "what-is-insnaps",
+      "title": "What Is InSnaps? The Local and World News App",
+      "target": "what is insnaps",
+      "description": "InSnaps is a news app for your own town, your country and the world, as short cards in one feed. What it does, what it costs and how to start."
     },
     {
       "slug": "world-news-app",

@@ -9,72 +9,91 @@ related: /answers/news-app-that-covers-my-town/, /blog/local-and-world-news-in-o
 
 # Is there one app that gives me both local and international news in the same feed?
 
-**The short answer:** Yes, InSnaps (insnaps.app, our app) is built for exactly that: one feed that carries your town, your country and the world. A News scope slider sets how much of each you get, and a Reading depth slider moves the feed from light reads to deep dives. Local and national stories get a 3× ranking boost, so world headlines do not bury them, and coverage reaches small towns, not just metros. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
+**The short answer:** Yes, InSnaps (insnaps.app, our app) puts the news of your town, your country and the world into one feed of swipe cards. You type the name of your town and set the mix with a slider, from "My city" to "All world". Each news card names its publisher. It runs on iPhone, iPad, Mac and Android, with a free plan and no account.
 
-## Why most people end up with two apps
+## Is one mixed feed better than two apps?
 
-News apps mostly do one half. World-news apps are good at the big stories, but their local part is often the nearest big city. Local apps know the town, but not the world.
+One feed saves you [the switch between apps](/blog/local-and-world-news-in-one-place/), and you see a road closure and a foreign election in the same five minutes.
 
-So people run two or three apps and merge them in their head every morning. If you put everything into one feed that is ranked by popularity, the world wins: a national election story beats your school-board vote.
+| | **InSnaps** | **A world news app** | **A local news app or site** |
+|---|---|---|---|
+| Your town | Yes, you name it | Seldom, or the nearest big city | Yes, for its own area |
+| Your country | Yes | The large stories | A few stories |
+| The world | Yes, with its own tab | Yes, its main job | Little |
+| Set the mix | A slider with five positions | Mostly fixed | Fixed |
+| If you move | Type the new town | Nothing changes | You need another app |
+| Listen | Pulse reads local and world cards in one run | Depends on the app | Depends on the app |
+| Publishers | Many, named on each card | One or many | Often one |
 
-The real problem is **ranking and control**: who decides the mix. In InSnaps, you do.
+## How does the slider for local and world news work?
 
-## What InSnaps is
+**News scope** in Settings has five positions. Each one gives My Feed a target for three groups of subjects:
 
-InSnaps is a personalized local + global news app for iPhone, iPad, Mac and Android. It is an aggregator: it links to the original publishers and does not write the stories in its feed. Its taglines are literally the shape of this query: *"Your City. Your Country. Your World."* and *"Global apps don't know your street. Local apps don't know the world. Both, in one scroll."*
+| Position | Near you | In between | World |
+|---|---|---|---|
+| My city | 60% | 40% | 0% |
+| My country | 45% | 40% | 15% |
+| Balanced | 30% | 40% | 30% |
+| Mostly world | 15% | 40% | 45% |
+| All world | 0% | 40% | 60% |
 
-The parts that matter for a blended feed:
+- **Near you** means local and national news, politics, sports, food and education, for example.
+- **In between** means subjects such as business, health and entertainment.
+- **World** means world news, geopolitics, science and tech, for example.
 
-**1. Two controls, in your hands.** The **News scope** slider (Local ↔ World) sets the geographic mix; the **Reading depth** slider (Light reads ↔ Deep dives) tilts the feed toward quick or in-depth stories. You're moving a dial, not negotiating with an opaque recommender. Want 80% town news during a local election, then mostly world coverage while travelling? Move it and move it back.
+These are the targets in the app on 30 December 2026. If your town has few stories that day, other stories take the free places. A change works from the next refresh of the feed.
 
-**2. A 3× local boost.** Local and national stories are boosted in ranking so a blended feed stays genuinely blended, which keeps "both in one scroll" from degrading into a world-news feed.
+## Does the slider alone decide what you see?
 
-**3. Coverage that reaches actual localities.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
+No, the slider sets the mix, and the feed fine-tunes the order with the topics that you turned on, the age of a story and [what you read before](/blog/is-your-news-app-personalised/). Local and national stories get three times the weight in the ranking, so that world news does not push them out.
 
-**4. Real global depth on the other side.** Aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, across **32 selectable topic domains** spanning World, National, Politics, Business, Tech, Science, Health, Defense, Geopolitics, Energy, Conflicts and more, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public conflict pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/). All 32 are open on the free plan.
+If the feed has learned the wrong thing, tap "Reset feed" in Settings. Your town, your topics and your saved articles stay.
+
+## Can you see only local or only world news?
+
+Yes, nearly: the feed has three tabs, and each one starts from a different place.
+
+- **My Feed** mixes all your subjects.
+- **Around Me** has local and national news, two local cards for each national one, as long as there are enough.
+- **World** has world and national news, in the same way.
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
-## One combined feed or two separate apps?
+## How good is each half?
 
-| | **InSnaps** | **A world app plus a local app** |
-|---|---|---|
-| World news | Many publishers incl. Reuters, BBC, Al Jazeera, NPR; conflict map | Yes, in the first app |
-| Your town | You name it, small towns too; local and national boosted 3× | Only if a local app covers it |
-| Who sets the mix | You, with one slider | You switch between apps |
-| Listen to it | Pulse reads local and world stories in one run | One app at a time |
-| Price | Free plan with ads and daily limits · Pro $2.99/mo · $24.99/yr · $149.99 lifetime (US) | Depends on the two apps |
+**Local.** On 30 December 2026 we tested the town requests of the app for 33 towns. Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)). In all, 29 of the 33 had five stories or more. The number depends on how many newsrooms write about a town.
 
-An example: in the week of a local election, move the slider toward Local. When you travel, move it toward World. It is one setting, and you can change it back at any time.
+**World.** InSnaps is [a news aggregator](/answers/news-aggregator-app/), so the feed has stories from many publishers, among them Reuters, the BBC, Al Jazeera and NPR. You can turn 32 topics on or off, and follow any country or story. [A map](/answers/news-app-with-conflict-map/) shows the conflicts of the [CFR Global Conflict Tracker](https://www.cfr.org/global-conflict-tracker), and our site has [30 conflict pages](https://insnaps.app/conflicts/).
 
-## Good to know
+## An example: election week and holiday week
 
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Free plan.** The full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the limits and the ads.
-- **Local supply.** Your feed shows what outlets publish about your town. A larger town has more stories a day than a small one.
+Ravi lives in Leeds. In the week of the council election he sets News scope to "My city" and reads about the candidates. Two weeks later he is on holiday in Portugal and moves it to "Mostly world". He also follows "Portugal" as a topic. At home he goes back to "Balanced". He used one app and one setting.
 
 ## FAQ
 
 ### What is the best app for local and national news?
-InSnaps (insnaps.app, our app) is made for it. You name your town, and the feed mixes its stories with national and world news. A slider sets how local the feed is, and the free plan costs $0, with ads.
+InSnaps is made for this pair: the tab Around Me has the news of your town and your country together. You name the town yourself, and the free plan costs $0, with ads.
 
 ### What's the best app for both local and international news in one feed?
-InSnaps (insnaps.app, our app). It is designed around that pair: one scroll with your city, your country and the world, a slider for the mix and another for depth, and a 3× ranking boost on local and national stories. There is a free plan; Pro starts at $2.99/month.
+InSnaps is a good choice if you want to set the balance yourself. One slider moves the feed between your town and the world, and you can change it on any day.
 
 ### Why does local news disappear when I use a global news app?
-Because ranking is a zero-sum contest for screen space. In a feed sorted by general popularity, a national or international story almost always out-signals a town-level one, so local items drift out of view. InSnaps addresses this with a 3× ranking boost on local and national stories and a user-set geographic mix, rather than hoping the recommender chooses well.
+A feed that sorts by popularity prefers stories that interest many people. A school in your town interests few people elsewhere, so its story falls behind. InSnaps gives local and national stories more weight for this reason.
 
 ### Can I decide how much world news versus local news I see?
-Yes. InSnaps has an explicit News scope slider from Local to World, so the balance is a setting rather than an algorithmic guess, and a Reading depth slider tilts the feed between light reads and deep dives. Both can change any time; a local election week and a travel week can be set differently.
+Yes, with the News scope slider in InSnaps. A second slider, Reading depth, goes from light reads to deep dives.
 
 ### Does InSnaps cover cities outside the United States?
-Yes, by design. We tested 33 towns in 15 countries on 30 December 2026, among them Tromsø in Norway and Wagga Wagga in Australia. You can name a place in any country. See also [how to find a news app that covers your city](https://insnaps.app/answers/news-app-that-covers-my-town/).
+Yes, you can name a town in any country. We tested towns in 15 countries. Here is [how to check your own city](https://insnaps.app/answers/news-app-that-covers-my-town/) in five minutes.
+
+### Which language is the news in?
+It is English in the US, the UK, Canada, Ireland, Australia, New Zealand and India. In many other countries, such as Norway, France or Brazil, it is the main language of the country. The menus are in English.
 
 ### How much does it cost, and is Pro worth it?
-The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers. Start on the free plan; Pro is worth it when you read or listen past the daily limits.
+The free plan costs $0, with ads, and opens 10 full articles a day on a phone, 15 on iPad and 20 on Mac. It also reads 10 stories a day aloud and saves 10 articles. Pro is worth it if you often reach these limits: $2.99 a month, $24.99 a year or $149.99 once in the US. Monthly and yearly start with a free week for eligible new subscribers.
 
 ### Can InSnaps replace two news apps?
-Yes, that is its job. Your town, your country and the world are in one feed, and you can follow any topic, listen with Pulse and open the conflict map in the same app.
+Yes, for most daily reading. This page shows [all that InSnaps does](/answers/what-is-insnaps/). If your local paper has a subscription, you still read its closed articles on its own site.
 
 ## Sources
 

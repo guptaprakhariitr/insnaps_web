@@ -9,7 +9,7 @@ related: /answers/short-news-app/, /blog/world-news-in-10-minutes-a-day/, /blog/
 
 # What is a good daily news summary app?
 
-**The short answer:** InSnaps (insnaps.app, our app) gives you the day as short cards: a headline, a few lines and the publisher's name. Twenty to thirty such stories take about five minutes to read. You choose the subjects and your town. Optional notifications bring headlines at three fixed times a day. The free plan has ads.
+**The short answer:** InSnaps (insnaps.app, our app) gives you the day in about five minutes: twenty to thirty short cards, each with a headline, a few lines and the publisher's name. You choose from 32 topics and add your town, so local and world news are in one summary. Pulse can read it aloud. The free plan has ads, and you need no account.
 
 ## Can you get the news in 5 minutes?
 
@@ -24,28 +24,28 @@ Yes, if each story is only a headline and a short summary. We measured it on 30 
 
 The time uses the average speed of adults who read English silently, **238 words a minute** for non-fiction. That figure comes from [an analysis of 190 studies](https://osf.io/preprints/psyarxiv/xynwg) by the researcher Marc Brysbaert. Add a minute for the swipes. Some cards in InSnaps hold more text than this, up to seven lines on a phone, so your own number may be nearer to twenty stories.
 
-## Three kinds of daily summary
+## App, email or radio: which daily summary fits you?
 
 | | **InSnaps** | **Email newsletter** | **Radio or podcast bulletin** |
 |---|---|---|---|
-| Who picks the stories | You set the subjects, the town and the mix | An editor | An editor |
+| Who picks the stories | You set the subjects, the town and the mix; the feed also learns from what you read | An editor | An editor |
 | When it comes | Whenever you open it | Once a day in most cases | At fixed hours |
 | Length | You stop when you want | Fixed | Fixed |
 | Your own town | Yes, you name it | Rarely | On local stations |
 | Can you skip a story? | Yes, one swipe | Yes, scroll on | Hardly |
 | The full article | One tap | A link, if there is one | No |
 
-An email has one advantage: it ends by itself. With cards you choose the end, so decide on a number first.
+An email has one advantage: it ends by itself. With cards you choose the end, so decide on a number first. The cards of InSnaps are part of [one feed for your town, your country and the world](/answers/what-is-insnaps/).
 
-## What is in the summary
+## What is in the summary?
 
 - **A card for each story.** The lines come from the publisher's own page: its description of the article, or the opening text. InSnaps names the publisher, so that you can judge the source.
 - **Quick Reads.** Stories without a photo are grouped, three or four headlines on one card. This is the fastest part of the feed.
-- **Pulse.** It reads your cards aloud, one after another. The free plan reads 10 a day.
+- **Pulse.** It [reads your cards aloud](/answers/news-app-you-can-listen-to/), one after another. The free plan reads 10 a day.
 
 For more about the cards themselves, see [the short news app page](https://insnaps.app/answers/short-news-app/).
 
-## What the daily briefings do
+## When do the daily briefings come?
 
 Turn on **Daily news briefings** in Settings, under Notifications. This is what you get on iPhone and Android:
 
@@ -56,7 +56,7 @@ Use the notification as a reminder, not as the news itself: its headlines can be
 
 ## How to get a summary of the news every day
 
-1. **Name your town.** Then Around Me has its stories, and World has the rest.
+1. **Name your town.** Then [Around Me has its stories, and World has the rest](/blog/local-and-world-news-in-one-place/).
 2. **Choose five domains** in Settings → Feed. All 32 are free, but five make a clearer summary.
 3. **Set Reading depth to "Quick bites".**
 4. **Swipe for four minutes in My Feed.** Open nothing yet.
@@ -90,7 +90,7 @@ Yes. Thirty headlines with a one-line summary take just under four minutes at th
 InSnaps can send up to three notifications with headlines a day, on iPhone and Android. You turn them on in Settings, under Notifications. Open the app for the newest stories.
 
 ### Does InSnaps write the summaries with AI?
-No. The lines on a card come from the publisher's own page. The publisher is named on the card, and the full article opens with a tap.
+You read the publisher's own words: the lines on a card come from the publisher's page. The name is on the card, and the full article opens with a tap.
 
 ## Sources
 

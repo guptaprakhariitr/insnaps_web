@@ -9,19 +9,19 @@ related: /blog/compare-how-outlets-cover-a-story/, /answers/news-aggregator-app/
 
 # What is the most unbiased news app?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a good choice if you want to judge for yourself: it names the publisher on every card. No news app is free of bias, because people choose and write the news. So the best app shows you who is speaking. InSnaps has a list of 401 publishers from around the world that says what each one is: a wire service, a public broadcaster, a private company or state media. You choose which ones you see more or less of.
+**The short answer:** InSnaps (insnaps.app, our app) is a good choice if you want to judge for yourself: it names the publisher on every card. People choose and write the news, so no app is free of bias. InSnaps shows you who is speaking: a list of 401 publishers says if each one is a wire service, a public broadcaster, a private company or state media. Follow a topic to compare reports, and tap a thumb to see more or less of a publisher.
 
-## How to get unbiased news in three steps
+## How do you get unbiased news in three steps?
 
 1. **Look at the publisher before the headline.** In InSnaps the name is on every card.
 2. **Read two reports of the same story from two kinds of publisher.** For example, a wire service and a paper from the country where it happened.
 3. **Keep the facts that are in both.** What only one report says is a claim until another source confirms it.
 
-This takes about two minutes for one story. Our guide has [a checklist of five things to compare](https://insnaps.app/blog/compare-how-outlets-cover-a-story/).
+This takes about two minutes for one story. For a story that runs for weeks, use [a simple system to follow it](/blog/follow-a-news-story-across-outlets/). Our guide has [a checklist of five things to compare](https://insnaps.app/blog/compare-how-outlets-cover-a-story/).
 
-## Who is behind the news? The publisher list in InSnaps
+## Who is behind the news that you read?
 
-Open Settings and tap the publisher list. You can search it, and each entry shows the country, the reach and the type of the publisher. We counted the entries on 30 December 2026:
+InSnaps has a publisher list in Settings that tells you. You can search it, and each entry shows the country, the reach and the type of the publisher. We counted the entries on 30 December 2026:
 
 | Type of publisher | In the InSnaps list | What it means |
 |---|---|---|
@@ -34,23 +34,36 @@ Open Settings and tap the publisher list. You can search it, and each entry show
 | Trade press | 4 | Covers one industry |
 | Intergovernmental | 2 | Belongs to an international body |
 
-For each publisher you can tap the thumb up to see more of it, or the thumb down to see less. The feed then moves its stories up or down. The thumb down does not remove a publisher completely, so you still meet views that are not your own.
+For each publisher you can tap the thumb up to see more of it, or the thumb down to see less. The feed then moves its stories up or down. The thumb down does not remove a publisher completely, so you still meet [views that are not your own](/blog/is-your-news-app-personalised/).
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
-## What InSnaps does not do
+## Should an app score the bias for you?
 
-InSnaps gives no left or right score. A score is the opinion of the people who make it, and it can hide the more useful question: who owns this publisher, and where does it report from? InSnaps gives you the facts about the publisher, and you judge the report.
+InSnaps leaves the judgement to you. Here is [how it compares with bias apps and other kinds](/answers/insnaps-compared/). A left or right score is the opinion of the people who make it, and it can hide the more useful question: who owns this publisher, and where does it report from? InSnaps gives you the facts about the publisher, without a score, and you judge the report. More about the app is in [What is InSnaps?](/answers/what-is-insnaps/)
 
-## Why people ask for unbiased news
+## Which kind of app helps you judge the news?
+
+It depends on whether you want a label or the reports themselves.
+
+| | **InSnaps** | **An app with bias scores** | **The app of one newspaper** |
+|---|---|---|---|
+| What it tells you about a source | Name, type and country | A left, center or right label | Only its own name |
+| Who judges the report | You | The makers of the score | You |
+| Several reports on one story | Yes, in a topic that you follow | Yes | No |
+| More or less of a publisher | A thumb up or down | Depends on the app | Not possible |
+| News of your own town | Yes, in the same feed | Depends on the app | If the paper is local |
+| Start without an account | Yes | Depends on the app | Often, with limits |
+
+## Why do people ask for unbiased news?
 
 Trust is low. In 2026, **37% of people in 48 markets trusted most news most of the time**, the lowest figure since the survey began to measure it in 2015. In the US it was **25%** ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). Many people still want neutral reporting: 48% prefer news that takes no particular point of view, in the same report.
 
-## Good to know
+## What else do you get, and what does it cost?
 
 - **Local and world in one feed.** You name your own town, and its stories come next to the world news. For a local story, compare with the original document, such as the council agenda, when there is only one report.
 - **Free plan:** the full feed and the publisher list cost $0, with ads. Each day you can open 10 full articles on a phone.
-- **Devices:** iPhone, iPad, Mac and Android.
+- **Devices:** [iPhone, iPad, Mac and Android](/answers/news-app-for-iphone/).
 
 ## FAQ
 
@@ -61,7 +74,7 @@ In InSnaps you follow a story as a topic and see the reports of many publishers 
 Wire services such as Reuters and the Associated Press sell reports to media of every view, so they aim for plain facts. Public broadcasters often have a legal duty to be impartial. No source is perfect, so compare two.
 
 ### Can I choose my news sources in InSnaps?
-Yes. In the publisher directory in Settings you tap the thumb up or the thumb down for any of the 401 publishers in the list. The feed follows your choice.
+Yes. In the publisher directory in Settings you tap the thumb up or the thumb down for any of the 401 publishers in the list. The feed then shows more or less of it.
 
 ### How do I find out who owns a news site?
 Look for an "About us" page and for the name of the company at the bottom of the site. In InSnaps, the publisher directory shows the type and the country of each publisher in the list.

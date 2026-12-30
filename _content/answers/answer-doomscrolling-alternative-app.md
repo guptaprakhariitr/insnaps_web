@@ -9,7 +9,7 @@ related: /blog/stay-informed-without-doomscrolling/, /blog/stay-informed-without
 
 # What is a good doomscrolling alternative app?
 
-**The short answer:** If you want to stay informed, open InSnaps (insnaps.app, our app) for ten news cards or one short listening session, then close it. It holds news only, and you choose the place and the subjects. It is a feed too, so you set the limit. If you only want rest, take a book or a walk.
+**The short answer:** If you want to stay informed, open InSnaps (insnaps.app, our app) for ten news cards or one short listening session, then close it. You swipe through cards from named publishers, about your town and the world, and there is no comment section. You choose the topics and the number. If you only want rest, take a book or a walk.
 
 ## What is doomscrolling?
 
@@ -21,7 +21,7 @@ The habit has a simple cause. A person who feels stress looks for danger, and th
 
 Harvard Health lists headaches, muscle tension, low appetite, difficulty sleeping and higher blood pressure among the possible physical effects. It also cites a 2023 review of three studies with about 1,200 adults, which linked doomscrolling to **worse mental well-being and lower life satisfaction**. A link does not prove which one causes the other.
 
-If you cannot stop, or the news upsets you very much, talk to your doctor. The Harvard article gives the same advice.
+If you cannot stop, or the news upsets you very much, talk to your doctor. The Harvard article gives the same advice. We also wrote about [news anxiety and seven steps to read more calmly](/blog/news-anxiety/).
 
 ## What to do instead of doomscrolling
 
@@ -36,7 +36,7 @@ First ask what you want from the phone at that moment. Each need has its own rep
 | To talk to somebody | A call or a message to one friend | When you say goodbye |
 | To do something with your hands | A crossword, a recipe, a repair | When it is done |
 
-Only the first row needs a news app. A paper book, a library card and a walk cost nothing, so they are also the free alternatives.
+Only the first row needs a news app. InSnaps is one: [cards from news publishers about your town and the world](/answers/what-is-insnaps/). A paper book, a library card and a walk cost nothing, so they are also the free alternatives.
 
 ## Why "read until you are finished" does not work
 
@@ -44,12 +44,12 @@ There is no finish. On 30 December 2026 we counted the stories that a large news
 
 You will never read all of that, and you do not need to. Pick a number before you start.
 
-## How to use InSnaps with a limit
+## How do you use InSnaps with a limit?
 
 These steps use settings that are in the app today:
 
 1. **Pick a fixed time.** After breakfast is good. In bed is not.
-2. **Move News scope toward Local.** You find it in Settings → Feed. The positions go from "My city" to "All world". Harvard's experts also suggest community news, because local headlines tend to be less gloomy.
+2. **Move News scope toward Local.** You find it in Settings → Feed. The positions go from "My city" to "All world". Harvard's experts also suggest [community news](/blog/what-counts-as-local-news/), because local headlines tend to be less gloomy.
 3. **Set Reading depth to "Quick bites".** The slider is in the same place, and it favours light reads.
 4. **Remove the domains that pull you in.** Under Domains you can keep Science and Space, and switch off Politics for a month. Conflicts is off unless you switched it on.
 5. **Press Pulse and put the phone down.** The free plan reads 10 stories a day aloud. After the tenth, the voice stops and the app tells you so. The cards go on in silence, so take this as your sign to close the app.
@@ -67,9 +67,6 @@ If you want a full plan for the day, read [seven habits against doomscrolling](h
 
 ## FAQ
 
-### What is doomscrolling?
-Doomscrolling is the habit of scrolling through bad news again and again, for longer than you wanted. It became a common word during the pandemic, when people checked the latest numbers all day.
-
 ### What is the best doomscrolling alternative?
 The best alternative is an activity with an end that fits what you need. For news, that can be ten cards in InSnaps. For rest, it is a book, a walk or a call to a friend.
 
@@ -82,11 +79,8 @@ Decide what you want from the phone, and choose one thing that ends: a chapter, 
 ### What can I read on my phone instead of social media?
 Read an e-book, a saved long article, or news cards that name their publisher. In InSnaps you can save 10 articles on the free plan and read them later.
 
-### What are the effects of doomscrolling?
-Harvard Health names headaches, muscle tension, difficulty sleeping and higher blood pressure as possible effects. Studies also link the habit to worse mental well-being. If it troubles you, talk to a doctor.
-
 ### Can a news app stop doomscrolling?
-No app does that alone. InSnaps gives you a place, a depth and subjects to choose, and a voice that stops after 10 stories on the free plan. You decide when to close it.
+It can help if you give it a limit. In InSnaps you choose the place, the depth and the subjects, and on the free plan the voice stops after 10 stories. You decide when to close it.
 
 ## Sources
 

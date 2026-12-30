@@ -9,7 +9,7 @@ related: /answers/news-app-that-covers-my-town/, /blog/what-counts-as-local-news
 
 # How can I see local news near me?
 
-**The short answer:** Type the name of your town in InSnaps (insnaps.app, our app), and it builds a feed of local news for that place, small towns included. The national and world news are in the same feed. In the browser, choose your city at [insnaps.app/live](https://insnaps.app/live/). For danger and road alerts, use the official channels in the table below.
+**The short answer:** Type the name of your town in InSnaps (insnaps.app, our app). You get cards about that place from many publishers, each one named, with national and world news in the same feed. You need no account and no GPS. In the browser, choose your city at [insnaps.app/live](https://insnaps.app/live/). For danger and road alerts, use the official channels in the table below.
 
 ## What is happening in my area right now?
 
@@ -26,14 +26,26 @@ It depends on what you need to know. News takes time: a reporter has to find out
 
 If life is in danger, call your emergency number.
 
-## How to get local news in InSnaps
+## How do you get local news in InSnaps?
 
 1. Install the app and type the name of your town. You choose it from a list, so Springfield in Illinois is not mixed up with Springfield in Missouri.
-2. Open **Around Me**. It shows the news of your town first, then your country.
+2. Open **Around Me**. It has two cards about your town for each national one, as long as there are enough. The other tabs are in [our overview of the app](/answers/what-is-insnaps/).
 3. Move the **News scope** slider toward Local if you want more of it.
 4. Search for the next bigger town or your county and follow it as a topic. This helps when your own place is small.
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
+
+## Which is better for local news: an app, a local paper or a social media group?
+
+Use the app for the overview, and the others for what they alone have.
+
+| | **InSnaps** | **The site of a local paper** | **A local group on social media** |
+|---|---|---|---|
+| Who reports | Many publishers, named on each card | One newsroom | Residents |
+| Your country and the world | In the same feed | A few stories | Seldom |
+| A second town | Follow it as a topic | Another site | Another group |
+| Hear it | Pulse reads the cards aloud | Depends on the site | No |
+| Account | Not needed | Sometimes | Usually needed |
 
 ## How much local news is there?
 
@@ -49,24 +61,24 @@ It differs a lot. On 30 December 2026 we counted the stories of one week for tow
 | Kearney, Nebraska, US | 25 |
 | Moncton, Canada | 2 |
 
-See the full tests: [33 towns in 15 countries](https://insnaps.app/answers/news-app-that-covers-my-town/), [the UK](https://insnaps.app/answers/news-app-uk/) and [Canada](https://insnaps.app/answers/news-app-canada/).
+See the full tests: [33 towns in 15 countries](https://insnaps.app/answers/news-app-that-covers-my-town/), [the UK](https://insnaps.app/answers/news-app-uk/) and [Canada](https://insnaps.app/answers/news-app-canada/). We also counted [five towns in Australia and New Zealand](/answers/news-app-australia/).
 
 If your town has almost no news, the reason is often that no outlet is left. In the US, 234 counties have no local news source ([Medill, 2026](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). Here is [what you can do then](https://insnaps.app/blog/news-deserts-what-to-do/).
 
-## Why "near me" often shows another city
+## Why does "near me" often show another city?
 
 "Near me" uses the position of your phone or your internet connection. That can be the city where your provider has its equipment. Many services then show the nearest big city. If you type the name of your town, you avoid this error.
 
 ## FAQ
 
 ### How do I find out what is happening in my neighborhood?
-Start with your police and fire department for incidents and your council for works and events. In InSnaps, search for the name of the neighborhood with the city and follow it as a topic. A small neighborhood can have few stories.
+Start with your police and fire department for incidents and your council for works and events. InSnaps works at the level of the town: name it, and you see what publishers report there.
 
 ### Is there a free local news app?
 Yes. The InSnaps free plan has the full local and world feed, with ads. You can open 10 full articles a day on a phone.
 
 ### How can I get local news without cable?
-Read it in an app or on the site of a local paper, listen to local radio, or use an antenna for local TV channels. InSnaps shows local stories as text cards on iPhone, iPad, Mac and Android. It is not a live TV app.
+Read it in an app or on the site of a local paper, listen to local radio, or use an antenna for local TV channels. InSnaps shows local stories as cards on iPhone, iPad, Mac and Android, and Pulse can read them aloud.
 
 ### Can I get local news of a town where I do not live?
 Yes. Search for the town in InSnaps and follow it as a topic, for example your home town or the place where your parents live.

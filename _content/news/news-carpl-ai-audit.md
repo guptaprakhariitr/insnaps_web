@@ -93,9 +93,9 @@ There is a disintermediation risk too. Several vendors listed on CARPL's marketp
 
 **The marketplace counts move in the wrong direction.** Company messaging has said 100+ apps and 50+ vendors in February 2024, then 80 apps and 40 vendors in October 2024, then 150+, then **300+ apps and 100+ partners** in July 2026. A count that falls and then quadruples needs an explanation.
 
-**Customer claims are unaudited** — "four of the world's top five private radiology groups," around 30 hospitals, and named governments including Brazil, Singapore, Spain and the UAE. Government contracts also mean lumpy, tender-driven revenue.
+**Customer claims are unaudited** — "four of the world's top five private radiology groups," around 30 hospitals, and named governments including Brazil, Singapore, Spain and the UAE. Sarvam also publishes [usage numbers of its own, without a method](/news/sarvam-ai-sovereign-stack/). Government contracts also mean lumpy, tender-driven revenue.
 
-**The CE mark's class and notified body**, and whether the 2024 $6 million round was legally a seed or a Series A — outlets contradict each other.
+**The CE mark's class and notified body**, and whether the 2024 $6 million round was legally a seed or a Series A — [outlets contradict each other](/blog/compare-how-outlets-cover-a-story/).
 
 **Whether the "30% platform fee" applies to CARPL.** It is a sector-level analyst figure, not a confirmed take rate.
 
@@ -103,7 +103,7 @@ There is a disintermediation risk too. Several vendors listed on CARPL's marketp
 
 ## Why this is on our desk
 
-Because a company whose product is the auditing of other people's claims is the right place to test how claims get made in this industry — and because the gap here is instructive rather than scandalous.
+Because a company whose product is the auditing of other people's claims is the right place to test how claims get made in this industry — and because the gap here is instructive rather than scandalous. Wispr did the opposite: it [published the error rate of its own product](/news/wispr-flow-voice-pivot/).
 
 CARPL is doing something the field needs, and publishing research that undercuts its own sector's marketing. It is also marketing an image-management clearance as a clinical-safety credential, and has no published evidence that its platform improves any clinical outcome. Both things are true. In a category where hospitals are being asked to trust software with diagnoses, the distinction between "cleared to move images" and "shown to help patients" is the whole point.
 

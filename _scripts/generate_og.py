@@ -68,7 +68,7 @@ tw = title_bbox[2] - title_bbox[0]
 draw.text(((W - tw) // 2, 180), title, fill=FG, font=font_title)
 
 # Tagline
-tagline = "Swipe & Share Global News"
+tagline = "Local & World News"
 tag_bbox = draw.textbbox((0, 0), tagline, font=font_tagline)
 tgw = tag_bbox[2] - tag_bbox[0]
 draw.text(((W - tgw) // 2, 270), tagline, fill=ACCENT, font=font_tagline)

@@ -1,10 +1,10 @@
 # How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
-**The short answer:** Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single article link goes out of date as soon as the story moves; a topic link keeps showing the newest coverage. In InSnaps you follow a topic and share it as a link (`insnaps.app/t/<topic>`) that opens a page with the latest headlines in any browser, or the topic itself in the app.
+**The short answer:** Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single article link goes out of date as soon as the story moves; a topic link keeps showing the newest coverage. In InSnaps, our app, you follow a topic and share it as one link.
 
-## The problem with sharing one article
+## What is wrong with sharing one article?
 
 You send a friend an article about a story you are both following. Two days later the story has changed. Your friend reads the old article, or reads nothing, or asks you for "the latest". You send another link. Then another.
 
@@ -16,16 +16,16 @@ A single link has three problems:
 
 Sharing the *topic* solves all three. The person gets a place to look, not a snapshot.
 
-## When a topic link is the better choice
+## When is a topic link better than an article?
 
 - **A developing story:** an election count, a court case, a merger, a storm, a strike.
-- **A long-running subject:** a conflict, a trade dispute, a policy debate, a market.
-- **A group that follows the same thing:** a family chat about home-town news, a class studying a region, a team tracking a competitor or an industry.
+- **A long-running subject:** [a conflict](/blog/track-a-war-or-conflict-reliably/), a trade dispute, a policy debate, a market.
+- **A group that follows the same thing:** a family chat about home-town news, [a class studying a region](/answers/news-app-for-students/), a team tracking a competitor or an industry.
 - **Someone new to a subject** who needs more than one article to understand it.
 
 A single article is still the right choice when the article itself is the point: an investigation, an interview, a great explainer.
 
-## Ways to share a topic, compared
+## How can you share a topic?
 
 | Method | What the other person gets | Stays up to date | Effort for them | Trade-offs |
 |---|---|---|---|---|
@@ -36,32 +36,26 @@ A single article is still the right choice when the article itself is the point:
 | An email keyword alert | They create their own alert from your keywords | Yes | Medium | Each person sets it up; arrives by email |
 | A shared reading list or notes doc | Links you collect by hand | Only if you update it | Low | Takes your time; good for curated depth |
 
-## How to make a topic link useful
+## How do you make a topic link useful?
 
 - **Choose stable keywords.** Name the place, the actor or the event, not today's headline. "Port strike" plus the port's name keeps working for weeks.
 - **Add one line of context.** "This is the topic page for the council budget fight; the vote is next month" helps more than the link alone.
 - **Pick one good starting article.** For someone new, send the topic link and one explainer. The explainer gives them the background; the topic gives them the updates.
 - **Check the link first.** Open it yourself and make sure the headlines are about the right thing. Short, common words can pull in unrelated stories.
 
-## Where InSnaps fits
+## How InSnaps helps with this
 
-Sharing a topic is a core feature of InSnaps. The app is an aggregator: it collects stories from many publishers and links to the original articles; it does not write the stories in its feed.
+In InSnaps, one link carries the whole story, and the other person needs no app. It [collects stories from many publishers and links to the original articles](/answers/what-is-insnaps/).
 
-1. **Follow a topic.** Search any subject (an election, a company, a town, a conflict, a market) and follow it. The topic collects coverage from many publishers, each story labelled with its source.
+1. **Follow a topic.** Search for any subject, such as an election or your town.
 2. **Tap share on the topic.** InSnaps creates a link in the form `insnaps.app/t/<topic>`.
-3. **The other person opens it anywhere.** In a browser, the page shows the latest headlines on that topic, and each headline links to the publisher. If they have InSnaps, the link can open the topic directly in the app, where they can follow it too.
-4. **The link keeps working.** Because it points at the topic, not an article, it shows newer coverage as the story develops.
+3. **The other person opens it anywhere.** A browser shows the latest headlines, each with a link to its publisher.
 
-You can also share single stories as **share cards** in 12 layouts when one article really is the point. On the free plan, share cards carry a small app-download bar; Pro share cards are clean.
 
-The free plan includes topics and topic sharing, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads. InSnaps runs on iPhone, iPad, Mac and Android, and the [live headline wall](/live/) works in any browser.
+Topics and topic links are part of the free plan, which has ads. [Pro](/pro/) removes the ads. The [live headline wall](/live/) works in any browser.
 
-## Good to know
 
-- **Add your own note.** A topic link shows the latest coverage of the subject. One line of context, or one good explainer, makes it more useful.
-- **Use specific words.** Short or common keywords can pull in unrelated headlines.
-- **Paywalls.** Headlines link to the original publishers, so their own paywall rules apply.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+Headlines link to the original publishers, so [their own paywall rules](/answers/read-news-for-free/) apply.
 
 ## FAQ
 
@@ -76,7 +70,6 @@ The free plan includes topics and topic sharing, with ads, **10 full articles a 
 **Can I share a topic about my town?** Yes, if outlets are covering it. Search the town's name, follow it and share the topic. Small places get fewer stories, because fewer outlets report on them.
 
 ## Sources
-- Reuters Institute *Digital News Report 2025*, on how people share and find news: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
 - InSnaps live headline wall (first-party): https://insnaps.app/live/
 - InSnaps topics, free plan and Pro (first-party): https://insnaps.app/pro/
 
@@ -95,7 +88,7 @@ The free plan includes topics and topic sharing, with ads, **10 full articles a 
       "headline": "How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date",
       "description": "Why a single article link goes stale, when to share a whole topic instead, a comparison of topic links, live pages, search links, RSS and alerts, and how InSnaps topic links work in any browser.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",

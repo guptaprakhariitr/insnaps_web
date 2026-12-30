@@ -257,7 +257,7 @@ def article_page(meta, body_html, ld_json, updated_iso):
         link = (f'<a href="{e(target)}" target="_blank" rel="noopener nofollow">{name}</a>'
                 if target else name)
         about = (f'<p class="news-about">This story is about {link}. '
-                 f'{APP_NAME} has no commercial relationship with them.</p>')
+                 f'{e(meta.get("disclosure") or APP_NAME + " has no commercial relationship with them.")}</p>')
 
     # A one-line answer and a fact table, both marked `speakable`. This is what
     # an AI answer engine quotes; burying it in paragraph four means the engine
@@ -748,6 +748,7 @@ def main():
             "image_alt": front.get("image_alt", ""),
             "about_same": [u for u in as_list(front.get("about_same")) if u.startswith("http")],
             "about_desc": front.get("about_desc", ""),
+            "disclosure": front.get("disclosure", ""),
             "founders": [n.strip() for n in front.get("founders", "").split(";") if n.strip()],
             "keywords": [k.strip() for k in front.get("keywords", "").split(";") if k.strip()],
             "summary_line": front.get("summary", ""),

@@ -4,7 +4,7 @@ _Published 30 December 2026_
 
 **The short answer:** Local news is about one town or area, national news is about a whole country, and world news is about other countries or many countries at once. The same event can be all three: a factory that closes is local news in its town, national news if thousands lose their jobs, and world news if the owner is a global company.
 
-## The differences at a glance
+## How do local, national and world news differ?
 
 | | Local news | National news | World news |
 |---|---|---|---|
@@ -14,7 +14,7 @@ _Published 30 December 2026_
 | Can you act on it? | Often: vote, attend, call, avoid a road | Sometimes: vote, plan your money | Seldom directly, but it helps you understand |
 | How much there is | Little, and less each year in many places | A lot | A lot |
 
-## One event, three levels
+## What does one event look like on each level?
 
 Take a higher price for natural gas after an attack on a pipeline far away.
 
@@ -26,19 +26,19 @@ If you read only the world story, you know the cause and not what it means for y
 
 ## Local news or national news: which one matters more?
 
-Both, for different reasons. Local decisions touch your day and you can influence them. National and world news explain why they happen. Local news is also the part that disappears: in the US, **234 counties have no local news source** ([Medill, 2026](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)), while national headlines reach everybody.
+Both, for different reasons. [Local decisions touch your day](/blog/what-counts-as-local-news/) and you can influence them. National and world news explain why they happen. Local news is also [the part that disappears](/blog/news-deserts-what-to-do/): in the US, **234 counties have no local news source** ([Medill, 2026](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)), while national headlines reach everybody.
 
-A useful rule is to check your own place first and the world second. Local stories are few, so this takes two minutes.
+A useful rule is to [check your own place first](/answers/local-news-near-me/) and the world second. Local stories are few, so this takes two minutes.
 
-## How to get all three in one place
+## How InSnaps helps with this
 
-InSnaps (insnaps.app, our app) is made for this mix. You name your town, and its stories come into the same feed as the national and world news. Three settings control it:
+InSnaps (insnaps.app, our app) is [made for this mix](/answers/what-is-insnaps/). You name your town, and its stories come as short cards next to the national and world news, each with the name of its publisher. Three settings control it:
 
 1. **News scope,** a slider from Local to World.
 2. **Around Me and World,** two tabs, if you want only one level.
-3. **Topics.** Follow a second town, a country or a story.
+3. **Topics.** Follow a second town, a country or a story. In Europe, this is also a way to read [news about your country in English](/answers/european-news-app/).
 
-Here is [how to set the mix in five minutes](https://insnaps.app/blog/local-and-world-news-in-one-place/).
+Local and national stories get a 3× boost in the order, so world stories do not hide those from your town. Here is [how to set the mix in five minutes](https://insnaps.app/blog/local-and-world-news-in-one-place/).
 
 ## FAQ
 

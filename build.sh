@@ -49,7 +49,7 @@ for n, c in enumerate(conflicts):
     esc = lambda s: html.escape(str(s))
     # The full brand string is 38 chars; with it every conflict <title> ran
     # 95-107 chars and Google cut off the descriptive half.
-    seo_title = c['seoTitle'].replace('InSnaps : Swipe & Share Global News', 'InSnaps')
+    seo_title = c['seoTitle']
 
     # Optional authored body: _content/conflicts/<slug>.html, named by 'detail'.
     # It replaces the one-paragraph overview; 'reviewed' and 'sources'
@@ -115,12 +115,11 @@ for n, c in enumerate(conflicts):
       \"@type\": \"Organization\",
       \"@id\": \"$SITE_URL/#organization\",
       \"name\": \"InSnaps\",
-      \"alternateName\": \"InSnaps : Swipe & Share Global News\",
+      \"alternateName\": \"InSnaps: Local & World News\",
       \"url\": \"$SITE_URL\",
       \"logo\": {{\"@type\": \"ImageObject\", \"url\": \"$SITE_URL/logo.png\"}},
       \"sameAs\": [
         \"https://x.com/BuildWtPrakhar\",
-        \"https://www.instagram.com/insnapsofficial\",
         \"https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049\",
         \"https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree\"
       ]
@@ -139,7 +138,7 @@ for n, c in enumerate(conflicts):
   <nav class=\"navbar scrolled\" id=\"navbar\">
     <div class=\"nav-container\">
       <a href=\"/\" class=\"nav-logo\">
-        <img src=\"/logo.png\" alt=\"InSnaps : Swipe & Share Global News\" class=\"nav-logo-icon\" width=\"32\" height=\"32\">
+        <img src=\"/logo.png\" alt=\"InSnaps\" class=\"nav-logo-icon\" width=\"32\" height=\"32\">
         <span class=\"nav-logo-text\">InSnaps</span>
       </a>
       <div class=\"nav-links\" id=\"navLinks\">
@@ -189,7 +188,7 @@ for n, c in enumerate(conflicts):
       <section class=\"conflict-cta\">
         <div class=\"cta-card\">
           <h3>{follow} in the app</h3>
-          <p>{follow_text} in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
+          <p>{follow_text} in <strong>InSnaps</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflict', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
@@ -210,7 +209,7 @@ for n, c in enumerate(conflicts):
       </section>
 
       <section class=\"conflict-disclaimer\">
-        <p>This page provides a summary for informational purposes. For the latest real-time updates, open <strong>InSnaps : Swipe & Share Global News</strong>. {source_note}</p>
+        <p>This page provides a summary for informational purposes. For the latest real-time updates, open <strong>InSnaps</strong>. {source_note}</p>
       </section>
     </div>
   </main>
@@ -218,7 +217,7 @@ for n, c in enumerate(conflicts):
   <footer class=\"site-footer\">
     <div class=\"container\">
       <div class=\"footer-bottom\">
-        <p>&copy; $YEAR InSnaps : Swipe & Share Global News. Built by <a href=\"https://x.com/BuildWtPrakhar\" target=\"_blank\" rel=\"noopener\">Prakhar Gupta</a>.</p>
+        <p>&copy; $YEAR InSnaps. Built by <a href=\"https://x.com/BuildWtPrakhar\" target=\"_blank\" rel=\"noopener\">Prakhar Gupta</a>.</p>
       </div>
     </div>
   </footer>
@@ -313,7 +312,7 @@ page = f'''<!DOCTYPE html>
   <nav class=\"navbar scrolled\" id=\"navbar\">
     <div class=\"nav-container\">
       <a href=\"/\" class=\"nav-logo\">
-        <img src=\"/logo.png\" alt=\"InSnaps : Swipe & Share Global News\" class=\"nav-logo-icon\" width=\"32\" height=\"32\">
+        <img src=\"/logo.png\" alt=\"InSnaps\" class=\"nav-logo-icon\" width=\"32\" height=\"32\">
         <span class=\"nav-logo-text\">InSnaps</span>
       </a>
       <div class=\"nav-links\" id=\"navLinks\">\n        <a href=\"/#blend\">How it works</a>\n        <a href=\"/live/\">Live</a>\n        <a href=\"/news/\">News</a>\n        <a href=\"/blog/\">Blog</a>\n
@@ -353,7 +352,7 @@ page = f'''<!DOCTYPE html>
       <section class=\"conflict-cta\" style=\"margin-top:3rem\">
         <div class=\"cta-card\">
           <h3>Follow a conflict in the app</h3>
-          <p>Get the world map of active conflicts, timelines and related news in <strong>InSnaps : Swipe & Share Global News</strong>.</p>
+          <p>Get the world map of active conflicts, timelines and related news in <strong>InSnaps</strong>.</p>
           <div style=\"display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1rem;\">
             <a href=\"{play_url('conflicts_index', 'cta')}\" data-slot=\"cta\" target=\"_blank\" rel=\"noopener\" class=\"btn-primary\" style=\"display:inline-flex;align-items:center;gap:0.5rem;\">
               <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" width=\"20\" height=\"20\"><path d=\"M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734a1 1 0 01.61-.92zm10.893 9.478l2.809-2.81-12.49-7.14 9.681 9.95zm-9.681 9.95l12.49-7.14-2.809-2.81-9.681 9.95zM20.16 11.18l-3.274-1.874-2.96 2.96 2.96 2.96 3.274-1.874c.86-.49.86-1.682 0-2.172z\"/></svg>
@@ -371,7 +370,7 @@ page = f'''<!DOCTYPE html>
 
   <footer class=\"site-footer\">
     <div class=\"container\"><div class=\"footer-bottom\">
-      <p>&copy; $YEAR InSnaps : Swipe & Share Global News. Built by <a href=\"https://x.com/BuildWtPrakhar\" target=\"_blank\" rel=\"noopener\">Prakhar Gupta</a>.</p>
+      <p>&copy; $YEAR InSnaps. Built by <a href=\"https://x.com/BuildWtPrakhar\" target=\"_blank\" rel=\"noopener\">Prakhar Gupta</a>.</p>
     </div></div>
   </footer>
 
@@ -407,11 +406,11 @@ cat > blog/index.html << 'BLOGEOF'
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog — Geopolitics Analysis & Conflict Insights | InSnaps</title>
-  <meta name="description" content="Weekly geopolitics analysis, conflict updates, data-driven articles about wars, sanctions, diplomacy, and global security from the InSnaps : Swipe & Share Global News team.">
+  <meta name="description" content="Weekly geopolitics analysis, conflict updates, data-driven articles about wars, sanctions, diplomacy, and global security from the InSnaps team.">
   <link rel="canonical" href="https://insnaps.app/blog/">
   <link rel="icon" type="image/png" href="/logo.png">
   <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/blog/">
-  <meta property="og:title" content="InSnaps : Swipe & Share Global News — Blog — Geopolitics Analysis & Conflict Insights">
+  <meta property="og:title" content="InSnaps — Blog — Geopolitics Analysis & Conflict Insights">
   <meta property="og:description" content="Weekly data-driven analysis of global conflicts, wars, and geopolitics.">
   <meta property="og:url" content="https://insnaps.app/blog/">
   <meta property="og:type" content="website">
@@ -426,7 +425,7 @@ cat > blog/index.html << 'BLOGEOF'
   <nav class="navbar scrolled" id="navbar">
     <div class="nav-container">
       <a href="/" class="nav-logo">
-        <img src="/logo.png" alt="InSnaps : Swipe & Share Global News" class="nav-logo-icon" width="32" height="32">
+        <img src="/logo.png" alt="InSnaps" class="nav-logo-icon" width="32" height="32">
         <span class="nav-logo-text">InSnaps</span>
       </a>
       <div class="nav-links" id="navLinks">\n        <a href=\"/#blend\">How it works</a>\n        <a href=\"/live/\">Live</a>\n        <a href=\"/news/\">News</a>\n        <a href=\"/blog/\">Blog</a>\n
@@ -462,7 +461,7 @@ cat > blog/index.html << 'BLOGEOF'
 
   <footer class="site-footer">
     <div class="container"><div class="footer-bottom">
-      <p>&copy; 2026 InSnaps : Swipe & Share Global News. Built by <a href="https://x.com/BuildWtPrakhar" target="_blank" rel="noopener">Prakhar Gupta</a>.</p>
+      <p>&copy; 2026 InSnaps. Built by <a href="https://x.com/BuildWtPrakhar" target="_blank" rel="noopener">Prakhar Gupta</a>.</p>
     </div></div>
   </footer>
 

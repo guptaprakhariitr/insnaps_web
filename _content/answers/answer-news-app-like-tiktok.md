@@ -9,9 +9,9 @@ related: /answers/best-news-app-for-gen-z/, /answers/news-app-you-can-listen-to/
 
 # Is there a news app like TikTok?
 
-**The short answer:** Yes, InSnaps (insnaps.app, our app) uses the same movement: one story fills the screen, and you swipe up for the next. Most screens are news cards with a photo, a few lines and an optional voice, not clips by creators. A video from a news channel appears now and then. There is a free plan.
+**The short answer:** Yes, InSnaps (insnaps.app, our app) uses the same swipe, but for news: one story fills the screen, with a photo, a few lines and the publisher's name. Press Pulse, and the cards play by themselves with a voice. Your own town and the world are in one feed. Now and then there is a video from a news channel. It is free with ads, and you need no account.
 
-## What is the same, and what is different
+## What is the same as TikTok, and what is different?
 
 You know the movement already. The content behind it differs:
 
@@ -21,10 +21,10 @@ You know the movement already. The content behind it differs:
 | You move on with | A swipe, or Pulse does it for you | A swipe | A tap and the back button |
 | Sound | A voice reads the card, if you want it | The sound of the clip | Mostly none |
 | Who is behind it | The publisher named on the card | Anybody with an account | One publisher |
-| What decides the order | Your town, your subjects and two sliders | Mostly what you watched before | The editors |
+| What decides the order | Your town, your subjects, two sliders and what you read | Mostly what you watched before | The editors |
 | To read more | Tap for the full article | Search for it | You are there |
 
-So choose InSnaps if you like the swipe but want to know who reported the story.
+So choose InSnaps if you like the swipe but want to know who reported the story. If the app is new to you, start with [what InSnaps is](/answers/what-is-insnaps/).
 
 ## Is there a news app with short videos?
 
@@ -36,9 +36,9 @@ InSnaps has some videos, and most of its feed is cards. This is how it works in 
 
 Are those videos short? We checked 32 English-language channels from that list on 30 December 2026. They had published at least 253 videos in 48 hours, and YouTube marked **104 of them as Shorts**. That is about four in ten. The rest are normal reports, some of them long.
 
-If you want clips only, a video app gives you more of them. If you want to know in one minute what happened, a card is quicker: you read a headline in seconds.
+If you want clips only, a video app gives you more of them. If you want to know in one minute what happened, a card is quicker: you [read a headline in seconds](/answers/short-news-app/).
 
-## What Pulse adds
+## What does Pulse add?
 
 Pulse turns the cards into something you can watch and hear. Press **PULSE** on the feed. The photo fills the screen, the text types itself out, and the voice of your phone reads the story. Then the next card comes by itself.
 
@@ -48,13 +48,13 @@ Pulse turns the cards into something you can watch and hear. Press **PULSE** on 
 
 This is for the bus, the gym or the dishes. For a full comparison of ways to hear the news, see [a news app that you can listen to](https://insnaps.app/answers/news-app-you-can-listen-to/).
 
-## Why people look for this
+## Why do people want news in this form?
 
 News has moved to the swipe. In an August 2026 survey, **a fifth of US adults said that they regularly get news on TikTok, up from 3% in 2020**. Among people aged 18 to 29 it was 39% ([Pew Research Center](https://www.pewresearch.org/short-reads/2025/09/25/1-in-5-americans-now-regularly-get-news-on-tiktok-up-sharply-from-2020/)).
 
-The format is easy. The hard part is to see where a claim comes from, and whether your own town is in the feed at all. We wrote about the format and young readers in [the best news app for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/).
+The format is easy. The hard part is to see where a claim comes from, and whether your own town is in the feed at all. If you want to leave social networks, here are [five ways to follow the news without them](/blog/stay-informed-without-social-media/). We wrote about the format and young readers in [the best news app for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/).
 
-## Set it up in two minutes
+## How do you set it up in two minutes?
 
 1. Install InSnaps and name your town.
 2. Open Settings → Feed → Domains. There are 32. Keep the ones you would talk about with a friend, for example Gaming, AI and Sports.
@@ -62,7 +62,7 @@ The format is easy. The hard part is to see where a claim comes from, and whethe
 4. Move **News scope** to "Balanced", so that your town and the world both appear.
 5. Go back to My Feed and swipe. Try Pulse once with headphones.
 
-The sliders take effect the next time the feed refreshes.
+The sliders take effect the next time the feed refreshes. A feed can hold you longer than you planned, so [set a limit before you start](/answers/doomscrolling-alternative-app/).
 
 ## An example: Sam's bus ride
 
@@ -72,9 +72,6 @@ Sam is 21 and studies in Manchester. His bus takes 12 minutes. He swipes through
 
 ### Is there an app like TikTok but for news?
 Yes, InSnaps has the same swipe, with one news story on each screen. Each card shows a photo, a headline, a few lines and the publisher. A voice can read it to you.
-
-### Is there a news app with short videos?
-On iPhone and Android, InSnaps shows some videos from news channels between its cards, about one for every 8 to 12 cards. Some are YouTube Shorts and some are longer reports. Most of the feed is photo cards with text.
 
 ### What is a swipe news app?
 A swipe news app shows one story at a time, and a swipe brings the next one. In InSnaps you swipe up on a phone, and tap a card to open the full article.

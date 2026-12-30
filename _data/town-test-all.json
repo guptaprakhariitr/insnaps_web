@@ -1,0 +1,1225 @@
+{
+ "tested": "2026-12-30",
+ "towns": [
+  {
+   "town": "Chattanooga",
+   "cc": "US",
+   "week": 89,
+   "day": 38,
+   "geo": 70,
+   "named": 57,
+   "publishers": 12,
+   "sample": [
+    "Pilots To The Rescue airlifts 18 shelter dogs from Chattanooga to New Jersey - WTVC",
+    "Looking For Something Fun To Do This Weekend? We've Got The Rundown - www.chattanoogapulse.com",
+    "Developer proposes commercial site near I-75’s Bonny Oaks exit in Chattanooga - Chattanooga Times Free Press",
+    "Elite Chattanooga private schools cost less than those in Nashville, more than in Knoxville, Memphis - Lebanon Democrat"
+   ],
+   "who": [
+    "Chattanooga Pulse",
+    "Chattanooga Times Free Press",
+    "Lebanon Democrat",
+    "Local 3 News",
+    "U.S. News Real Estate",
+    "WBIR",
+    "WDEF",
+    "WTVC",
+    "WUTC",
+    "crossville-chronicle.com",
+    "wtvcfox",
+    "www.chattanoogapulse.com"
+   ]
+  },
+  {
+   "town": "Sioux Falls",
+   "cc": "US",
+   "week": 89,
+   "day": 37,
+   "geo": 68,
+   "named": 37,
+   "publishers": 15,
+   "sample": [
+    "OSHA investigation underway after incident on Sioux Falls VA campus - Dakota News Now",
+    "Iowa man arrested in Sioux Falls robbery case - KELOLAND.com",
+    "Almost Home Canine Rescue Hosting Free Pet Food Giveaway in Sioux Falls - KWSN",
+    "Court documents detail fatal Sioux Falls stabbing - KELOLAND.com"
+   ],
+   "who": [
+    "97.3 KKRC",
+    "Dakota News Now",
+    "FloHockey",
+    "KELOLAND.com",
+    "KWSN",
+    "Marshall Independent",
+    "Mitchell Now",
+    "Mitchell Republic",
+    "Northeast Radio SD",
+    "PR Underground",
+    "Sioux City Journal",
+    "Sioux Falls Live"
+   ]
+  },
+  {
+   "town": "Bologna",
+   "cc": "IT",
+   "week": 87,
+   "day": 34,
+   "geo": 78,
+   "named": 67,
+   "publishers": 20,
+   "sample": [
+    "Lethicia scomparsa in Italia, la denuncia del padre in Brasile: \"La sentivamo tutti i giorni, poi più nulla\" - BolognaToday",
+    "Eventi 30 dicembre a Bologna e dintorni: il cinema in concerto, Vito o “Il gusto degli altri” - la Repubblica",
+    "Il prezzo del dissenso: Bologna tra proteste e sanzioni | PODCAST - BolognaToday",
+    "Omicidio di Lethicia a Bologna, si indaga sulle con... - Il Resto del Carlino"
+   ],
+   "who": [
+    "ANSA",
+    "Bologna Città della Musica UNESCO",
+    "BolognaToday",
+    "Chiesa di Bologna",
+    "Cineteca di Bologna",
+    "Confartigianato Imprese Bologna Metropolitana",
+    "Corriere di Bologna",
+    "DiariodelWeb.it",
+    "Emilia Romagna News 24",
+    "Gazzetta di Bologna",
+    "Il Resto del Carlino",
+    "La Stampa"
+   ]
+  },
+  {
+   "town": "Boise",
+   "cc": "US",
+   "week": 83,
+   "day": 24,
+   "geo": 70,
+   "named": 58,
+   "publishers": 11,
+   "sample": [
+    "Rain, gusty winds headed to Boise area as new year approaches. See storm forecast - Idaho Statesman",
+    "ICYMI: MICRON TO BUILD $10 BILLION RESEARCH CAMPUS IN BOISE - BoiseDev",
+    "Portion of Boise River Greenbelt closed for construction - KTVB",
+    "43 restaurants, bars and food-and-drink spots closed in greater Boise in 2026 - Idaho Statesman"
+   ],
+   "who": [
+    "Boise Dev",
+    "Boise State Public Radio",
+    "BoiseDev",
+    "BroadwayWorld",
+    "City of Boise",
+    "Idaho News 6",
+    "Idaho Press",
+    "Idaho Statesman",
+    "KBOI",
+    "KTVB",
+    "mountainhomenews"
+   ]
+  },
+  {
+   "town": "Zaragoza",
+   "cc": "ES",
+   "week": 82,
+   "day": 46,
+   "geo": 72,
+   "named": 74,
+   "publishers": 18,
+   "sample": [
+    "Un conductor de Zaragoza acaba en la cárcel por no pagar una multa de 1.200 euros - Heraldo de Aragón",
+    "El nuevo museo que fortalece la relación de Zaragoza con Goya: realidad virtual y una gran sala inmersiva para redescubrir al genio - El Periódico de Aragón",
+    "La Guardia Civil identifica al hombre que murió atropellado en la A-23 junto a la Universidad San Jorge: padre de 4 hijos, llevaba poco en Zaragoza - Heraldo de Aragón",
+    "El ocio nocturno de Zaragoza espera a 100.000 personas en Nochevieja y cuatro de cada diez locales prevén llenarse - Aragón Digital"
+   ],
+   "who": [
+    "AraInfo",
+    "Aragón Digital",
+    "COPE",
+    "Con peques en Zaragoza",
+    "Diario de Navarra",
+    "Diario de Zaragoza",
+    "Eco de Teruel",
+    "El Confidencial",
+    "El Periódico de Aragón",
+    "Enjoy Zaragoza",
+    "Europa Press",
+    "Heraldo de Aragón"
+   ]
+  },
+  {
+   "town": "Galway",
+   "cc": "IE",
+   "week": 81,
+   "day": 28,
+   "geo": 70,
+   "named": 76,
+   "publishers": 11,
+   "sample": [
+    "Galway farmer killed in farming accident named locally - Connacht Tribune",
+    "Fairy trail through Galway woodlands among three projects competing for community vote for funding - Irish Independent",
+    "Award-winning Galway restaurant closes down after nearly ten years - Connacht Tribune",
+    "UG in top 3 for cardiovascular and coronary research - Galway Bay FM"
+   ],
+   "who": [
+    "Afloat",
+    "Connacht Tribune",
+    "Galway Advertiser",
+    "Galway Bay FM",
+    "Galway Daily",
+    "Irish Independent",
+    "Midwest Radio",
+    "RTE.ie",
+    "The Irish Times",
+    "The Journal",
+    "Tuam Herald"
+   ]
+  },
+  {
+   "town": "Groningen",
+   "cc": "NL",
+   "week": 81,
+   "day": 37,
+   "geo": 70,
+   "named": 47,
+   "publishers": 14,
+   "sample": [
+    "Groningse bloeiperiode van popmuziek volgend jaar herdacht met muziekfestijn, docu en monument - OOG Groningen",
+    "Groningen heeft goedkoopste benzine van Nederland, maar wat bespaar je eigenlijk? - DVHN",
+    "Stadjers maken zich meer zorgen over parkeren, minder steun voor groen in plaats van parkeerplek - OOG Groningen",
+    "André Rieu: Kerst met André in Groningen - BiosAgenda.nl"
+   ],
+   "who": [
+    "AD.nl",
+    "Alarmeringen.nl",
+    "BiosAgenda.nl",
+    "DVHN",
+    "DagjeWeg",
+    "Drimble",
+    "Groningen.nieuws.nl",
+    "Groninger Krant",
+    "Head Topics",
+    "Het Parool",
+    "OOG Groningen",
+    "RTV Noord"
+   ]
+  },
+  {
+   "town": "Zwolle",
+   "cc": "NL",
+   "week": 81,
+   "day": 44,
+   "geo": 70,
+   "named": 34,
+   "publishers": 11,
+   "sample": [
+    "UITagenda: Buitenactiviteit outdoor op 30 december 2026 in Zwolle - Pagina 2 - DagjeWeg",
+    "Eindelijk is het hoge woord eruit: deze winkel komt naast Praxis in Zwolle - RTV Focus",
+    "Boutique Hotel Florès opent in Zwolle: 'Geen kamer is hetzelfde' - Misset Horeca",
+    "Stemmen maar: waar in Zwolle haal jij de allerlekkerste oliebollen? - indebuurt.nl"
+   ]
+  },
+  {
+   "town": "Tulsa",
+   "cc": "US",
+   "week": 80,
+   "day": 29,
+   "geo": 70,
+   "named": 54,
+   "publishers": 19,
+   "sample": [
+    "Tulsa County deputies find 235 lbs of marijuana during traffic stop - News On 6",
+    "TP_0127_JenLoren_5108.jpg - TulsaPeople Magazine",
+    "Jacob Fred Jazz Odyssey returning to Tulsa in 2027 for homecoming shows - Tulsa World",
+    "Most Influential: Leigh Goodson, Tulsa Community College - The Journal Record"
+   ],
+   "who": [
+    "2 News Oklahoma KJRH Tulsa",
+    "Bartlesville Radio",
+    "KOKH",
+    "KOKI FOX 23",
+    "KRMG",
+    "KTUL",
+    "McAlester News-Capital",
+    "News 9",
+    "News On 6",
+    "Oklahoma Farm Report",
+    "Public Radio Tulsa",
+    "The Joplin Globe"
+   ]
+  },
+  {
+   "town": "Trento",
+   "cc": "IT",
+   "week": 78,
+   "day": 30,
+   "geo": 72,
+   "named": 32,
+   "publishers": 11,
+   "sample": [
+    "Maxi intervento anti-bracconaggio: sequestro di armi clandestine, 15 indagati e 3 arresti - TrentoToday",
+    "Dopo l'incidente, la tragedia: Sandra si è spenta... - TrentoToday",
+    "In Romania sono pazzi di lui: chi è lo chef... - TrentoToday",
+    "Vandali (e pure ladri) a Pomarolo: nel mirino i... - TrentoToday"
+   ]
+  },
+  {
+   "town": "Spokane",
+   "cc": "US",
+   "week": 76,
+   "day": 24,
+   "geo": 58,
+   "named": 42,
+   "publishers": 9,
+   "sample": [
+    "‘I’m truly so sorry’: Former Gonzaga student pleads guilty after 2025 firework attack in downtown Spokane - KREM",
+    "Minimum wage increase causes increased menu prices at downtown Spokane restaurant - KXLY.com",
+    "Rural advocacy group pushes for continued wildfire funding in Washington - Spokane Public Radio",
+    "Small Business Administration helping Spokane fire victims apply for loans - KXLY.com"
+   ],
+   "who": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "AppleValleyNewsNow.com",
+    "City of Spokane",
+    "KREM",
+    "KXLY.com",
+    "NonStop Local KHQ",
+    "Spokane Public Radio",
+    "Tacoma News Tribune",
+    "The Spokesman-Review"
+   ]
+  },
+  {
+   "town": "Gdańsk",
+   "cc": "PL",
+   "week": 74,
+   "day": 37,
+   "geo": 70,
+   "named": 59,
+   "publishers": 22,
+   "sample": [
+    "Skandal w tramwaju w Gdańsku. Zamiast świątecznych piosenek marsz Wehrmachtu - Interia Wydarzenia",
+    "Fajerwerki w Sylwestra. Zasady w Gdańsku, Gdyni i Sopocie - Trojmiasto.pl",
+    "Zaatakował nożem w Wigilię, grozi mu 20 lat więzienia - Radio Gdańsk",
+    "Zanim Teatr Wybrzeże trafił do Gdańska. Historia, której nie znacie Serwis Kultura - Trojmiasto.pl"
+   ],
+   "who": [
+    "Gdańsk - oficjalny portal miasta",
+    "Interia Wydarzenia",
+    "Inżynier Budownictwa",
+    "Kaszuby24",
+    "Mecze24.pl",
+    "Muzeum II Wojny Światowej w Gdańsku",
+    "Nowości Dziennik Toruński",
+    "PRNews.pl",
+    "Pomorskie.eu",
+    "Radio Gdańsk",
+    "Radio Kaszëbë",
+    "Radio Plus"
+   ]
+  },
+  {
+   "town": "Grenoble",
+   "cc": "FR",
+   "week": 74,
+   "day": 18,
+   "geo": 72,
+   "named": 30,
+   "publishers": 9,
+   "sample": [
+    "Grenoble. Deux concerts pour Bernard Lavilliers en 2027 - Le Dauphiné Libéré",
+    "Grenoble : une nouvelle entrée végétalisée pour le parc Jean-Verlhac - Alpes 1 - Grand Grenoble",
+    "Grenoble. Décès d’un septuagénaire renversé par un bus devant la gare SNCF - Le Dauphiné Libéré",
+    "Métropole de Grenoble : plus de 50 points de collecte pour déposer son sapin après les fêtes, voici où et quand - Actu.fr"
+   ],
+   "who": [
+    "Actu.fr",
+    "Alpes 1 - Grand Grenoble",
+    "ECHOSCIENCES - Grenoble",
+    "Foot National",
+    "Ici-Grenoble.org",
+    "Le Dauphiné Libéré",
+    "Les Affiches de Grenoble et du Dauphiné",
+    "Place Gre'net",
+    "jds.fr"
+   ]
+  },
+  {
+   "town": "Heidelberg",
+   "cc": "DE",
+   "week": 74,
+   "day": 41,
+   "geo": 72,
+   "named": 34,
+   "publishers": 7,
+   "sample": [
+    "Uniklinik Heidelberg: Walldorferin musste fast sieben Stunden auf Untersuchung warten - Rhein-Neckar-Zeitung",
+    "POL-MA: Heidelberg: Versuchter Diebstahl aus Auto - Täterfestnahme - Presseportal",
+    "Heidelberg – Rohrbach: Nachbarschaftsbäumchen auf dem Hospital-Areal Hasenleiser gepflanzt - MRN-NEWS",
+    "Heidelberg: Vernissage „Best of PH – next level“ am 27. Januar - MetropolJournal"
+   ],
+   "who": [
+    "MRN-NEWS",
+    "Mannheimer Morgen",
+    "MetropolJournal",
+    "Presseportal",
+    "Rhein-Neckar-Zeitung",
+    "Schwetzinger Zeitung",
+    "tixio - Nachrichten"
+   ]
+  },
+  {
+   "town": "Kelowna",
+   "cc": "CA",
+   "week": 74,
+   "day": 18,
+   "geo": 56,
+   "named": 55,
+   "publishers": 11,
+   "sample": [
+    "RV catches fire at Kelowna gas station - Castanet",
+    "Year in Review March: Kelowna pastor vanishes amid missing money claims - Kelowna Capital News",
+    "Kelowna hospital discharge raises concerns over patient safety - Kelowna Capital News",
+    "Boutique hotel opens in Kelowna’s Rutland neighbourhood - Kelowna Capital News"
+   ],
+   "who": [
+    "100 Mile Free Press",
+    "AM 1150",
+    "CBC",
+    "CHEK News",
+    "Castanet",
+    "CityNews Vancouver",
+    "Kelowna Capital News",
+    "KelownaNow",
+    "Mission City Record",
+    "Peninsula News Review",
+    "Vernon Matters"
+   ]
+  },
+  {
+   "town": "Cáceres",
+   "cc": "ES",
+   "week": 73,
+   "day": 32,
+   "geo": 70,
+   "named": 57,
+   "publishers": 13,
+   "sample": [
+    "Isabel Rábago se rinde al encanto de Cáceres durante su visita a la ciudad - El Periódico Extremadura",
+    "La Junta dedica 19,7 millones a nuevos pisos de alquiler asequible para colectivos vulnerables en Cáceres - Hoy",
+    "\"La gente no suele escatimar mucho\": Cáceres despide el año entre marisco, ibéricos y recetas de la abuela - El Periódico Extremadura",
+    "Los 48 vecinos de Cáceres que han dedicado un año a labrarse un futuro laboral: \"Hemos crecido como personas\" - El Periódico Extremadura"
+   ]
+  },
+  {
+   "town": "Annecy",
+   "cc": "FR",
+   "week": 72,
+   "day": 31,
+   "geo": 70,
+   "named": 12,
+   "publishers": 6,
+   "sample": [
+    "« Nous présentons nos excuses aux coureurs » : le décalage de l’élection présidentielle plonge les organisateurs du marathon d’Annecy dans l’embarras - Le Dauphiné Libéré",
+    "Annecy. Feu de chambre : un appartement détruit, pas de blessé - Le Dauphiné Libéré",
+    "Annecy : les consignes du marché de Noël rapportent 7 000 euros à deux associations - ODS Radio",
+    "Une trottinette électrique prend feu dans un restaurant d’Annecy - Le Pays Gessien"
+   ]
+  },
+  {
+   "town": "Bergen",
+   "cc": "NO",
+   "week": 70,
+   "day": 41,
+   "geo": 70,
+   "named": 26,
+   "publishers": 4,
+   "sample": [
+    "Bolig, Boligpriser | Hun kjøpte huset for 25,7 millioner: Tjente 3.300.000,- - Bergensavisen",
+    "Gutt skal ha ranet jente ved busstasjonen - Bergens Tidende",
+    "NTB, Helse Bergen | Forsinket åpning av sykehusbygg i Bergen etter brann – behandlinger utsatt - Bergensavisen",
+    "Slik blir nyttårsaften i Bergen - Bergens Tidende"
+   ],
+   "who": [
+    "Bergen kommune",
+    "Bergens Tidende",
+    "Bergensavisen",
+    "Fanaposten"
+   ]
+  },
+  {
+   "town": "Passau",
+   "cc": "DE",
+   "week": 70,
+   "day": 27,
+   "geo": 70,
+   "named": 23,
+   "publishers": 3,
+   "sample": [
+    "Spektakulärer Unfall in Passau: Auto überschlägt sich und landet auf dem Dach - Pnp.de",
+    "Elf Führerscheine sind weg: Ein Fahrer war auf der A3 bei Passau 67 km/h zu schnell unterwegs - Pnp.de",
+    "Lobpreisabend - Bistum Passau",
+    "Im Schongang an die Wirbelsäule am Passauer Klinikum - Pnp.de"
+   ]
+  },
+  {
+   "town": "Quimper",
+   "cc": "FR",
+   "week": 70,
+   "day": 34,
+   "geo": 70,
+   "named": 33,
+   "publishers": 5,
+   "sample": [
+    "Sacha, Maëlys, Louisa… Onze naissances à l’état civil du lundi 28 décembre dans le pays de Quimper - Le Télégramme",
+    "Plan d’urgence en cas de crises majeures : la ville de Quimper invite les habitants à se préparer un kit de secours - Ouest-France",
+    "Une voix de Rick et Morty, One Piece et Pokémon sera à Quimper, à la Japan Manga Wave, les 16 et 17 janvier 2027 - maville.com",
+    "À Quimper, « un quiproquo entre historiens » a créé la confusion sur l’origine du nom de la rue Le Déan - Ouest-France"
+   ]
+  },
+  {
+   "town": "Swansea",
+   "cc": "GB",
+   "week": 69,
+   "day": 32,
+   "geo": 7,
+   "named": 61,
+   "publishers": 14,
+   "sample": [
+    "Step into the New Year with Swansea Ramblers’ free taster walks - InYourArea",
+    "Man, 38, charged after stabbing in Swansea city centre - BBC",
+    "Tides for Swansea, Wales - BBC Weather - BBC",
+    "Man stabbed on Swansea's Wind Street as two arrested - BBC"
+   ],
+   "who": [
+    "BBC",
+    "Compare.bet",
+    "Dave.Sport",
+    "Goal.com",
+    "InYourArea",
+    "Nation.Cymru",
+    "Sky Sports",
+    "Steady",
+    "Swansea Bay News",
+    "Swansea City",
+    "Wales Online",
+    "Wolverhampton Wanderers FC"
+   ]
+  },
+  {
+   "town": "Duluth",
+   "cc": "US",
+   "week": 66,
+   "day": 17,
+   "geo": 58,
+   "named": 38,
+   "publishers": 8,
+   "sample": [
+    "Dennis \"Denny\" Telega - Duluth News Tribune",
+    "Protestors in Downtown Duluth condemn U.S. strikes on Cuba - WDIO News",
+    "Duluth-area Restaurant Roundup: 2026 Openings and Closings - Perfect Duluth Day",
+    "PDD Quiz: 2026 in Review - Perfect Duluth Day"
+   ]
+  },
+  {
+   "town": "Uppsala",
+   "cc": "SE",
+   "week": 65,
+   "day": 22,
+   "geo": 63,
+   "named": 18,
+   "publishers": 4,
+   "sample": [
+    "Man åtalas i Uppsala – misstänks ha haft 21 kilo kristall - Sveriges Radio",
+    "Här är Uppsalakrogarnas bästa rätter 2026 - UNT",
+    "24 december 23.19, Försvunnen person, Uppsala län - polisen.se",
+    "4,7 miljoner för villa i Uppsala - UNT"
+   ],
+   "who": [
+    "Svenska Dagbladet",
+    "Sveriges Radio",
+    "UNT",
+    "polisen.se"
+   ]
+  },
+  {
+   "town": "Göttingen",
+   "cc": "DE",
+   "week": 64,
+   "day": 19,
+   "geo": 64,
+   "named": 26,
+   "publishers": 7,
+   "sample": [
+    "1000 Euro für Böller: So viel geben Menschen in der Region Göttingen für Feuerwerk aus - GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt",
+    "Bis zum 24. Januar: Teilnahme an Umfrage zur Umgestaltung der Weender Landstraße verlängert - StadtRadio Göttingen",
+    "Einladung zum ACK-Gottesdienst an Neujahr - Katholische Kirche im Dekanat Göttingen",
+    "Spritpreise in Göttingen am 30.12.2026: So viel bezahlen Sie fürs Tanken - GT/ET Göttinger Tageblatt - Eichsfelder Tageblatt"
+   ]
+  },
+  {
+   "town": "Albuquerque",
+   "cc": "US",
+   "week": 61,
+   "day": 20,
+   "geo": 57,
+   "named": 38,
+   "publishers": 8,
+   "sample": [
+    "Victim speaks out after Albuquerque man who beat her with shovel released from prison - KRQE",
+    "Albuquerque DWI enterprise figure Ricardo Mendez worked with federal investigators - KOAT",
+    "Historic Santa Fe 3751 steam locomotive bound for Albuquerque Rail Yards - Albuquerque Journal",
+    "Albuquerque couple share their success story of adopting five children - KRQE"
+   ],
+   "who": [
+    "96.3 KKOB",
+    "Albuquerque Journal",
+    "City of Albuquerque (.gov)",
+    "KOAT",
+    "KOB 4",
+    "KRQE",
+    "Santa Fe New Mexican",
+    "The Business Journals"
+   ]
+  },
+  {
+   "town": "Uberaba",
+   "cc": "BR",
+   "week": 60,
+   "day": 25,
+   "geo": 42,
+   "named": 56,
+   "publishers": 7,
+   "sample": [
+    "Adolescente de 17 anos morre de Covid-19 em Uberaba - G1",
+    "Quatro suspeitos são presos após arrombamento de veículo e compras com cartões furtados em Uberaba - Jornal de Uberaba",
+    "Comércio de Uberaba fica movimentado na véspera de Natal com compras de última hora - G1",
+    "Uberaba deve enfrentar períodos de calor intenso, chuvas fortes e estiagem ao longo de 2027 - Jornal de Uberaba"
+   ]
+  },
+  {
+   "town": "Huddersfield",
+   "cc": "GB",
+   "week": 59,
+   "day": 33,
+   "geo": 24,
+   "named": 28,
+   "publishers": 21,
+   "sample": [
+    "Huddersfield railway station to close for more than five weeks as major rail upgrades continue - Kirklees Local TV",
+    "Christmas death notices and funeral notices from Huddersfield Examiner - Yorkshire Live",
+    "YappApp . . Driver hits barrier on Leeds Road, Huddersfield\n\nA male driver has crashed into a barrier on Leeds Road in Huddersfield this evening. Police are at the scene.\n\nSome traffic is building and major delays are possible as this has only just happened.\n\nAnyone else caught up in it or got more details? Let us know below.\n\n📲 Yapp, the app for hyper-local community updates with push notifications in real-time. Link in comments to download, see or add content to the app (anonymously) on iPhone/ Android. Yapp - Shaping local news together!\n\n🎬 This is a teaser. Watch the full video in the Yapp app, link in the comments - Facebook",
+    "Stockport County 1-1 Huddersfield Town: Joe Taylor earns Terriers point - BBC"
+   ],
+   "who": [
+    "AOL.com",
+    "BBC",
+    "Bescot Banter",
+    "Blackpool FC",
+    "Facebook",
+    "Football Insider",
+    "Huddersfield Town",
+    "Kirklees Local TV",
+    "Sky Sports",
+    "Sports & Betting News - bet365",
+    "Sports Mole",
+    "Squawka"
+   ]
+  },
+  {
+   "town": "Kamloops",
+   "cc": "CA",
+   "week": 57,
+   "day": 15,
+   "geo": 49,
+   "named": 48,
+   "publishers": 11,
+   "sample": [
+    "Kamloops water issues - Castanet",
+    "Kamloops mayor outlines early 2027 priorities in year-end message - CFJC Today Kamloops",
+    "From fireworks to pub crawls, here is how Kamloops can ring in the new year - Castanet",
+    "Kamloops cops arrest alleged prolific car thief - Williams Lake Tribune"
+   ],
+   "who": [
+    "100 Mile Free Press",
+    "CFJC Today Kamloops",
+    "Castanet",
+    "Castanet Kamloops",
+    "CityNews Vancouver",
+    "KelownaNow",
+    "Mission City Record",
+    "Radio NL - Kamloops News",
+    "Williams Lake Tribune",
+    "arabcanadanews.ca",
+    "stupidDOPE"
+   ]
+  },
+  {
+   "town": "Flagstaff",
+   "cc": "US",
+   "week": 47,
+   "day": 21,
+   "geo": 44,
+   "named": 10,
+   "publishers": 3,
+   "sample": [
+    "Flagstaff is home to Arizona's oldest New Year's Eve tradition - azcentral.com and The Arizona Republic",
+    "Kyle Gandy builds foundation of first Flagstaff girls golf team - Arizona Daily Sun",
+    "Gallery: The best Daily Sun photos in Flagstaff for 2026 - Arizona Daily Sun",
+    "Flagstaff asks Southside property owners for contact information - Arizona Daily Sun"
+   ]
+  },
+  {
+   "town": "Tromsø",
+   "cc": "NO",
+   "week": 47,
+   "day": 12,
+   "geo": 47,
+   "named": 29,
+   "publishers": 4,
+   "sample": [
+    "Tromsø, Eiendom | Tre grusomme år: – Sikker på at bunnen er nådd - Nord24.no",
+    "Tyveri, Tromsø | Mindreårig gutt skal ha stjålet biler to dager på rad - Nordlys",
+    "Overtar tunnelarbeid til 25 millioner: – Det vil koste, men det er viktig for oss - itromso.no",
+    "TIL, Tromsø il | Magnus (29) får nøkkelrolle i TIL: – Drømt om det siden jeg var liten - Nordlys"
+   ]
+  },
+  {
+   "town": "Bozeman",
+   "cc": "US",
+   "week": 43,
+   "day": 14,
+   "geo": 41,
+   "named": 40,
+   "publishers": 6,
+   "sample": [
+    "Man accused of stealing liquor, damaging property inside closed Bozeman restaurant - KBZK News",
+    "IMG_0764.jpeg - Bozeman Daily Chronicle",
+    "KBZK Bozeman Area Weather: Increasing clouds Wednesday; late PM snow possible - KBZK News",
+    "Bozeman organizations find unconventional ways to feed those in need - Bozeman Daily Chronicle"
+   ]
+  },
+  {
+   "town": "Wrexham",
+   "cc": "GB",
+   "week": 40,
+   "day": 20,
+   "geo": 11,
+   "named": 31,
+   "publishers": 14,
+   "sample": [
+    "Wrexham vs Blackburn - Stats - Football - Sporting Life",
+    "Wrexham - Bolton | Football - The Guardian",
+    "Met Office Wrexham New Year forecast: Showers, sleet and p... - Wrexham.com",
+    "Wrexham Labour leader calls for land testing before decisi... - Wrexham.com"
+   ],
+   "who": [
+    "BBC",
+    "Dave.Sport",
+    "Herald.Wales",
+    "Leader Live",
+    "Sky Sports",
+    "Sporting Life",
+    "Sports Mole",
+    "The Guardian",
+    "The Sentinel",
+    "VAVEL.com",
+    "Wrexham AFC",
+    "Wrexham.com"
+   ]
+  },
+  {
+   "town": "Thunder Bay",
+   "cc": "CA",
+   "week": 39,
+   "day": 15,
+   "geo": 30,
+   "named": 32,
+   "publishers": 2,
+   "sample": [
+    "Weapons incident leads to assault and hate crime charges - Thunder Bay News - TBNewsWatch.com",
+    "Salvation Army says kettle campaign hit goal with new donations - Thunder Bay News - TBNewsWatch.com",
+    "Dew Drop Inn prepares some 500 turkey dinners for Christmas Day in Thunder Bay, Ont. - CBC",
+    "Open alcohol found in impaired traffic stop - Thunder Bay News - TBNewsWatch.com"
+   ]
+  },
+  {
+   "town": "Doncaster",
+   "cc": "GB",
+   "week": 38,
+   "day": 29,
+   "geo": 29,
+   "named": 15,
+   "publishers": 10,
+   "sample": [
+    "15:11 Doncaster | Races Wednesday 30 December | Greyhounds Racecard - Timeform",
+    "Beau Greaves’ record-breaking run at WDC comes to an end - Doncaster Free Press",
+    "Missing man is found safe by police - Doncaster Free Press",
+    "Police confirm helicopter deployed in search for missing person - Doncaster Free Press"
+   ],
+   "who": [
+    "BBC",
+    "Betfair",
+    "Chelmsford Weekly News",
+    "Doncaster Free Press",
+    "Sky Sports",
+    "Squawka",
+    "Timeform",
+    "Yorkshire Post",
+    "chelmsfordcitynews.co.uk",
+    "fish4news.co.uk"
+   ]
+  },
+  {
+   "town": "Milton Keynes",
+   "cc": "GB",
+   "week": 36,
+   "day": 20,
+   "geo": 26,
+   "named": 12,
+   "publishers": 2,
+   "sample": [
+    "Milton Keynes Hospital announces free parking spaces - Milton Keynes Citizen",
+    "Drayton Parslow farmer reflects on ‘incredible year’ with choir - Milton Keynes Citizen",
+    "Friendly companion robot launched at Milton Keynes care homes - Milton Keynes Citizen",
+    "Milton Keynes 2026 in review - May - MKFM"
+   ],
+   "who": [
+    "MKFM",
+    "Milton Keynes Citizen"
+   ]
+  },
+  {
+   "town": "Rotorua",
+   "cc": "NZ",
+   "week": 36,
+   "day": 18,
+   "geo": 35,
+   "named": 10,
+   "publishers": 4,
+   "sample": [
+    "Rotorua house fire: Neighbour heard trapped person calling fo... - NZ Herald",
+    "Shirley St standoff: Man escorted from Rotorua house by police - NZ Herald",
+    "Water-Related Death, Rotorua - Scoop - New Zealand News",
+    "'It was scary': Rotorua resident describes armed police standoff - NZ Herald"
+   ]
+  },
+  {
+   "town": "Medicine Hat",
+   "cc": "CA",
+   "week": 35,
+   "day": 14,
+   "geo": 14,
+   "named": 31,
+   "publishers": 3,
+   "sample": [
+    "Kiwanis Clubs host nearly 130 for Christmas dinner - Medicine Hat News",
+    "Medicine Hat mayor highlights economic growth in year-end review - CHAT News Today",
+    "New students invited to college orientation next week - Medicine Hat News",
+    "Sports scores and schedule for Tuesday, Dec. 29, 2026 - Medicine Hat News"
+   ],
+   "who": [
+    "CBC",
+    "CHAT News Today",
+    "Medicine Hat News"
+   ]
+  },
+  {
+   "town": "Missoula",
+   "cc": "US",
+   "week": 33,
+   "day": 14,
+   "geo": 29,
+   "named": 24,
+   "publishers": 7,
+   "sample": [
+    "Shotgun chase across Missoula: Christmas Day car deal goes wrong - KPAX News",
+    "Missoula on Main brings music, dance and family events to Missoula - Nonstop Local News Montana",
+    "Missoula County Commissioners Dec. 22 letter - The Missoulian",
+    "City Council members consider 2026 successes, 2027 challenges - Missoula Current"
+   ]
+  },
+  {
+   "town": "Red Deer",
+   "cc": "CA",
+   "week": 31,
+   "day": 12,
+   "geo": 20,
+   "named": 17,
+   "publishers": 5,
+   "sample": [
+    "Red Deer firefighters respond to 2 fires since Dec. 26 - Red Deer Advocate",
+    "United States downs Finland in overtime at World Juniors in Red Deer - Red Deer Advocate",
+    "Red Deer Polytechnic, Portage College to offer teacher certificate programs - Edmonton Journal",
+    "1954 ~ Stanley Martin “Marty” Jones ~ 2026 “The family wishes to express their heartfelt gratitude to the healthcare professionals, the caregivers at Better Way Home Care and the staff at Red Deer Hospice who supported Marty throughout the final months of hi - rdnewsnow.com"
+   ],
+   "who": [
+    "Calgary Herald",
+    "CentralAlbertaOnline.com",
+    "Edmonton Journal",
+    "Red Deer Advocate",
+    "rdnewsnow.com"
+   ]
+  },
+  {
+   "town": "Ballarat",
+   "cc": "AU",
+   "week": 26,
+   "day": 7,
+   "geo": 25,
+   "named": 11,
+   "publishers": 3,
+   "sample": [
+    "Weather report for Ballarat - Herald Sun",
+    "'It's just not viable': Ballarat mum fights for a career she is yet to join - The Courier | Ballarat, VIC",
+    "My 12 Year Old Could Do That – Exhibition - The Courier | Ballarat, VIC",
+    "Ballarat volunteers rally to feed those doing it tough for Christmas - Herald Sun"
+   ]
+  },
+  {
+   "town": "Grimsby",
+   "cc": "GB",
+   "week": 26,
+   "day": 12,
+   "geo": 2,
+   "named": 25,
+   "publishers": 10,
+   "sample": [
+    "David Artell says Grimsby made ‘hard work’ of victory over Oldham - Kilburn Times",
+    "Police appeal after reports of robbery at petrol station in Cleethorpes - Grimsby Live",
+    "Police officer rammed off road and into ditch during pursuit near Beesby - Grimsby Live",
+    "Scunthorpe United among local sport teams to encourage men to be aware of prostate cancer symptoms - Grimsby Live"
+   ],
+   "who": [
+    "Chelmsford Weekly News",
+    "Grimsby Live",
+    "Kilburn Times",
+    "Oldham Athletic Football Club",
+    "Oldham Times",
+    "Salford City FC",
+    "Salford City Football Club",
+    "Sky Sports",
+    "The League Paper",
+    "cwibc.co.id"
+   ]
+  },
+  {
+   "town": "Kearney",
+   "cc": "US",
+   "week": 25,
+   "day": 11,
+   "geo": 12,
+   "named": 18,
+   "publishers": 9,
+   "sample": [
+    "KRVN 880 – KRVN 93.1 – KAMI - Kearney man to be sentenced in child sexual abuse material case - Rural Radio Network",
+    "Kearney opens four Christmas tree drop-off sites - KHGI",
+    "Mary Jane Skala: See Cranes on Parade IV artistry at MONA Jan. 12-17 - Kearney Hub",
+    "Good Samaritan employees raise $7,500, collect supplies for seven Kearney nonprofits - Kearney Hub"
+   ]
+  },
+  {
+   "town": "Saskatoon",
+   "cc": "CA",
+   "week": 25,
+   "day": 8,
+   "geo": 21,
+   "named": 16,
+   "publishers": 8,
+   "sample": [
+    "Saskatoon man worried about family in Cuba after U.S. strikes - 650 CKOM",
+    "Higher bus fare rates coming to Saskatoon in 2027 - Saskatoon StarPhoenix",
+    "Saskatoon man wins $100,000 - Country 600 CJWW",
+    "Vonda woodworkers give Christmas PUSH to Saskatoon Knights of Columbus project to “Keep Christ in Christmas” - Catholic Saskatoon News"
+   ],
+   "who": [
+    "650 CKOM",
+    "980 CJME",
+    "CBC",
+    "CTV News",
+    "Catholic Saskatoon News",
+    "Country 600 CJWW",
+    "SaskToday.ca",
+    "Saskatoon StarPhoenix"
+   ]
+  },
+  {
+   "town": "Bodø",
+   "cc": "NO",
+   "week": 24,
+   "day": 9,
+   "geo": 24,
+   "named": 17,
+   "publishers": 3,
+   "sample": [
+    "Bookingsystemet til bodørestaurant hacket – flere hundre gjester kan være utsatt for svindelforsøk - Avisa Nordland",
+    "Jula 2026, Advokat | Slik kobler hun av i julen: – Henger absolutt ikke over vaskebøtta - Bodø Nu",
+    "Nyheter, Bodø | Brann i bygning i Bodø - Avisa Nordland",
+    "Vårt liv, Bodø | Rakel (42) hadde helt andre planer – så ble hun sjef i hjembyen - Avisa Nordland"
+   ]
+  },
+  {
+   "town": "Cairns",
+   "cc": "AU",
+   "week": 24,
+   "day": 10,
+   "geo": 20,
+   "named": 20,
+   "publishers": 2,
+   "sample": [
+    "24-hour Macca’s plan divides beach community - The Cairns Post",
+    "Melbourne visitors jump 5 per cent as FNQ urges ‘think local’ holidays - The Cairns Post",
+    "Melbourne visitors jump 5 per cent as FNQ urges ‘th... - The Cairns Post",
+    "‘Elevated experience’: Intimate beach diner opens - The Cairns Post"
+   ]
+  },
+  {
+   "town": "Lethbridge",
+   "cc": "CA",
+   "week": 24,
+   "day": 9,
+   "geo": 21,
+   "named": 21,
+   "publishers": 3,
+   "sample": [
+    "City of Lethbridge: Property tax prepayments secure a discount for residents - Lethbridge News Now",
+    "University of Lethbridge appoints associate vice-president of people and culture - Lethbridge News Now",
+    "Year in Review: Lethbridge Polytechnic reflects on new programming during 2026 - The Lethbridge Herald",
+    "Downtown Lethbridge businesses hope the good times keep on rolling - CTV News"
+   ],
+   "who": [
+    "CTV News",
+    "Lethbridge News Now",
+    "The Lethbridge Herald"
+   ]
+  },
+  {
+   "town": "Inverness",
+   "cc": "GB",
+   "week": 23,
+   "day": 13,
+   "geo": 21,
+   "named": 17,
+   "publishers": 4,
+   "sample": [
+    "Pair in court accused of serious Inverness attack that two men injured - Press and Journal",
+    "The 4 BIG developments we expect to be completed in Inverness in 2027 - Press and Journal",
+    "ScotRail cancels morning Caithness to Inverness service - Northern Times",
+    "The 5 Inverness landmarks you had NO IDEA were protected as listed buildings - Press and Journal"
+   ],
+   "who": [
+    "Chelmsford Weekly News",
+    "Northern Times",
+    "Press and Journal",
+    "chronicleonline.com"
+   ]
+  },
+  {
+   "town": "George",
+   "cc": "ZA",
+   "week": 21,
+   "day": 4,
+   "geo": 10,
+   "named": 20,
+   "publishers": 11,
+   "sample": [
+    "Fireworks banned in George: R1 000 fine for offenders - George Herald",
+    "Couple marry in Mediclinic George’s first wedding - Knysna-Plett Herald",
+    "Garden Route police arrest 617 suspects during festive season operations - George Herald",
+    "George Municipality warns residents and visitors against swimming at Blou Dam at Witfontein Quarry - George Herald"
+   ]
+  },
+  {
+   "town": "Sligo",
+   "cc": "IE",
+   "week": 21,
+   "day": 9,
+   "geo": 17,
+   "named": 18,
+   "publishers": 5,
+   "sample": [
+    "Man (48) was storing cannabis in his attic for drug dealer in Sligo - Irish Independent",
+    "Sligo planners urged to act on vape shop signage after seventh premises opens in town centre - Irish Independent",
+    "Gardaí in Sligo appeal for witnesses as teenager injured in serious collision - BreakingNews.ie",
+    "Young Roscommon man pleads guilty to assault of another man in Sligo - Irish Independent"
+   ]
+  },
+  {
+   "town": "Kirkcaldy",
+   "cc": "GB",
+   "week": 14,
+   "day": 13,
+   "geo": 12,
+   "named": 3,
+   "publishers": 2,
+   "sample": [
+    "Volunteers sought for Kirkcaldy Parks Running Festival 2027 - Fife Today",
+    "Kirkcaldy in 2026: our community gets a lot done together - Fife Today",
+    "Fife Free Press launches bid to help Kirkcaldy Foodbank - Journalism News from HoldtheFrontPage - HoldtheFrontPage"
+   ],
+   "who": [
+    "Fife Today",
+    "HoldtheFrontPage"
+   ]
+  },
+  {
+   "town": "Wagga Wagga",
+   "cc": "AU",
+   "week": 14,
+   "day": 7,
+   "geo": 12,
+   "named": 5,
+   "publishers": 1,
+   "sample": [
+    "Where to find the cheapest fuel in Wagga Wagga - The Daily Telegraph",
+    "Weather report for Wagga Wagga - The Daily Telegraph",
+    "Wagga Wagga traffic - The Daily Telegraph",
+    "Wagga Wagga District Court civil matters list, Tuesday, December 29 - The Daily Telegraph"
+   ]
+  },
+  {
+   "town": "Carlisle",
+   "cc": "GB",
+   "week": 11,
+   "day": 2,
+   "geo": 1,
+   "named": 10,
+   "publishers": 5,
+   "sample": [
+    "Bishop of Carlisle sends message at Christmas - ITVX",
+    "Five historic Carlisle landmarks that hit the headlines in 2026 - News & Star",
+    "Carlisle’s winning run ended by Hartlepool - Your Local Guardian",
+    "Road in Carlisle set to close to vehicles for four days for works - News & Star"
+   ]
+  },
+  {
+   "town": "Enniskillen",
+   "cc": "GB",
+   "week": 7,
+   "day": 3,
+   "geo": 4,
+   "named": 2,
+   "publishers": 1,
+   "sample": [
+    "Enniskillen Scouts bring Peace Light to two churches in unity service - The Impartial Reporter",
+    "Billy McCutcheon reflects on 61 years at Enniskillen Mart - The Impartial Reporter"
+   ],
+   "who": [
+    "The Impartial Reporter"
+   ]
+  },
+  {
+   "town": "Llandudno",
+   "cc": "GB",
+   "week": 6,
+   "day": 4,
+   "geo": 5,
+   "named": 1,
+   "publishers": 1,
+   "sample": [
+    "Swimmers take the plunge for Llandudno Boxing Day dip - North Wales Live"
+   ],
+   "who": [
+    "North Wales Live"
+   ]
+  },
+  {
+   "town": "Fredericton",
+   "cc": "CA",
+   "week": 5,
+   "day": 1,
+   "geo": 0,
+   "named": 4,
+   "publishers": 4,
+   "sample": [
+    "Last-minute gift idea: local news! - Fredericton Independent",
+    "Fredericton Police continue to seek information in disappearance of Erin Brooks - City of Fredericton",
+    "N.B. Ex follows through with deal to settle compensation dispute with Fredericton - CBC",
+    "Fredericton, N.B. Ex agree on compensation, timeline to terminate lease - Yahoo News Canada"
+   ],
+   "who": [
+    "CBC",
+    "City of Fredericton",
+    "Fredericton Independent",
+    "Yahoo News Canada"
+   ]
+  },
+  {
+   "town": "Whitehorse",
+   "cc": "CA",
+   "week": 4,
+   "day": 2,
+   "geo": 2,
+   "named": 3,
+   "publishers": 3,
+   "sample": [
+    "Year in review: Whitehorse shelter future remains unsettled ahead of 2027 - Yukon News",
+    "Whitehorse Yukon Northern Telecom Provider Northwestel Gains Indigenous Ownership Investment of 125 Million Dollars - The Daily Scrum News",
+    "RCMP investigating after Whitehorse man dies in Telegraph Creek explosion - Mission City Record"
+   ],
+   "who": [
+    "Mission City Record",
+    "The Daily Scrum News",
+    "Yukon News"
+   ]
+  },
+  {
+   "town": "Invercargill",
+   "cc": "NZ",
+   "week": 2,
+   "day": 1,
+   "geo": 2,
+   "named": 1,
+   "publishers": 1,
+   "sample": [
+    "More firefighters from Dunedin and Invercargill to battle Canterbury blaze - ODT"
+   ]
+  },
+  {
+   "town": "Moncton",
+   "cc": "CA",
+   "week": 2,
+   "day": 1,
+   "geo": 0,
+   "named": 2,
+   "publishers": 2,
+   "sample": [
+    "Man charged with sexual assault after allegedly touching women at Moncton bar - CTV News",
+    "Public safety remains priority for Moncton in 2027: mayor - Telegraph-Journal"
+   ],
+   "who": [
+    "CTV News",
+    "Telegraph-Journal"
+   ]
+  },
+  {
+   "town": "Aarhus",
+   "cc": "DK",
+   "week": 0,
+   "day": 0,
+   "geo": 0,
+   "named": 0,
+   "publishers": 0,
+   "sample": [],
+   "who": []
+  },
+  {
+   "town": "Bhilwara",
+   "cc": "IN",
+   "week": 0,
+   "day": 0,
+   "geo": 0,
+   "named": 0,
+   "publishers": 0,
+   "sample": []
+  },
+  {
+   "town": "Nanded",
+   "cc": "IN",
+   "week": 0,
+   "day": 0,
+   "geo": 0,
+   "named": 0,
+   "publishers": 0,
+   "sample": []
+  }
+ ]
+}

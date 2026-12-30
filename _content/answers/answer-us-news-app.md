@@ -9,11 +9,11 @@ related: /answers/news-app-that-covers-my-town/, /answers/unbiased-news-app/, /a
 
 # What is the best US news app?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a US news app that starts with the town that you name and adds national and world news. All three come as short cards in one feed, in English, and every card shows its publisher. A slider sets the mix. The free plan has ads and daily limits.
+**The short answer:** InSnaps (insnaps.app, our app) is a US news app for your own town, the nation and the world in one feed. You swipe through short cards, and each news card shows its publisher. A slider sets the mix, and Pulse reads the cards aloud. In our test, each of six US cities had more than 60 local stories in a week. The free plan has ads and needs no account.
 
 ## American news on three levels, in one place
 
-Most Americans want three kinds of news, and these often sit in three different apps.
+Most Americans want [three kinds of news](/blog/local-national-world-news-difference/), and these often sit in three different apps. InSnaps puts [your town, your country and the world in one feed](/answers/what-is-insnaps/).
 
 | | **InSnaps** | **A national network app** | **A local TV or newspaper app** |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Most Americans want three kinds of news, and these often sit in three different 
 | The nation | Many publishers | One newsroom | A short selection |
 | The world | Yes, with its own tab | Yes | Little |
 | If you move | Change the town in Settings | Nothing changes | You need another app |
-| Who sets the mix | You, with a slider | The editors | The editors |
+| What sets the mix | Your slider and topics, and what you read | The editors | The editors |
 
 **My Feed** mixes the three levels. The tab **Around Me** puts your town first, and the tab **World** puts world news first. National news appears in both.
 
@@ -40,9 +40,26 @@ On 30 December 2026 we sent the requests that InSnaps uses for local news, for s
 
 Each of the six had more than 60 stories in the week and at least 20 in the last day. The last column is smaller, because a story about the county or the state often does not name the city.
 
-Among the newsrooms were the Idaho Statesman and BoiseDev in Boise, the Chattanooga Times Free Press, Public Radio Tulsa, The Spokesman-Review in Spokane, the Albuquerque Journal and KELOLAND in Sioux Falls. A small town gets fewer stories: in our [test of 33 towns](https://insnaps.app/answers/news-app-that-covers-my-town/), Kearney in Nebraska had 25 in a week.
+Among the newsrooms were the Idaho Statesman and BoiseDev in Boise, the Chattanooga Times Free Press, Public Radio Tulsa, The Spokesman-Review in Spokane, the Albuquerque Journal and KELOLAND in Sioux Falls. A small town often gets fewer stories: in our [test of 33 towns](https://insnaps.app/answers/news-app-that-covers-my-town/), Kearney in Nebraska had 25 in a week.
 
 You can use these numbers if you name InSnaps as the source: [download the table as CSV](https://insnaps.app/answers/us-news-app/local-news-test.csv).
+
+## Feature by feature: what a US reader gets
+
+| Feature | InSnaps | What other kinds of apps usually give |
+|---|---|---|
+| A mid-size city | Tulsa: 80 stories in 7 days. Boise: 83 | Large news aggregators: often a few top stories for the metro area |
+| A small town | Kearney, Nebraska: 25 stories in 7 days. Bozeman, Montana: 43 | Local-only apps: only where they have a newsroom |
+| Local TV, radio and paper together | Tulsa had KTUL, News On 6, KRMG and Public Radio Tulsa | One station's app: one newsroom |
+| World news | In the same feed, with its own tab | Local-only apps: little or none |
+| More local or more world | You move a slider, News scope | Set by the app or by its editors |
+| Who reported it | The newsroom is named on every card | AI summary apps: one text made from several reports |
+| The drive to work | Pulse reads cards aloud and goes on by itself, also over Bluetooth. Keep the app open and start it before you drive | Local radio: live, at its own times |
+| A second home town | Follow it as a topic | Local-only apps: a second app |
+| Election season | Switch the domains Politics and Elections off or on | Social feeds: chosen from what you tap |
+| Price | $0 with ads, or Pro at $2.99 a month | Newspapers: often one subscription for each paper |
+
+The counts are from 30 December 2026.
 
 ## Politics: look at more than one newsroom
 
@@ -64,7 +81,7 @@ Dana is a nurse in Spokane, and her son studies in Tulsa. She names Spokane as h
 2. Choose your domains. Leave Local and National on.
 3. Open Settings and find **News scope**. The middle is a balance; move it toward Local for more of your town.
 4. Follow two topics: your state, and one national story that you want to understand.
-5. If you want a round-up as a notification, turn on **Daily news briefings**.
+5. If you want [a round-up as a notification](/answers/daily-news-summary-app/), turn on **Daily news briefings**.
 
 ## What it costs
 
@@ -89,6 +106,12 @@ Yes, InSnaps puts all three into one feed. The News scope slider moves it from y
 
 ### Can I read American news in the UK or in another country?
 Yes. In InSnaps, name a US town as your place, and the feed shows American news in English wherever you are. You can follow the country where you live as a topic.
+
+### What app gives me local news without Facebook?
+InSnaps does: you type your town, and its stories come mostly from newsrooms, with the source named on each card. In a week we counted 76 stories for Spokane and 25 for Kearney, Nebraska.
+
+### Is there an app that reads the news to me while I drive?
+Yes, Pulse in InSnaps reads news cards aloud in English and goes to the next one by itself. Start it before you drive and keep the app open. The free plan has 10 stories a day.
 
 ## Sources
 

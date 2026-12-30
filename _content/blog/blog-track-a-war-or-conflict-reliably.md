@@ -1,10 +1,10 @@
 # How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
-**The short answer:** Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group's CrisisWatch and the CFR Global Conflict Tracker) for the structured picture, and news reports from several outlets for daily events. Treat every casualty figure as an estimate with a range, check its date and method, and wait for confirmation before you trust a dramatic early claim. InSnaps combines a conflict map, which starts from the CFR Global Conflict Tracker, with news coverage from many outlets; its figures are estimates too.
+**The short answer:** Use two kinds of sources together: conflict trackers (such as UCDP, ACLED, ReliefWeb and CrisisWatch) for the overall picture, and news reports from several outlets for daily events. Treat every casualty figure as an estimate with a range, check its date and method, and wait for confirmation before you trust a dramatic early claim. InSnaps, our app, puts a conflict map and the news from many publishers in one place.
 
-## Why conflict news is hard to follow
+## Why is war news hard to follow?
 
 War coverage has problems that ordinary news does not:
 
@@ -15,7 +15,7 @@ War coverage has problems that ordinary news does not:
 
 A reliable routine accepts all four problems and works around them.
 
-## Know your two kinds of sources
+## Which sources are reliable for a war?
 
 | Source type | Examples | What it gives you | Limits |
 |---|---|---|---|
@@ -27,9 +27,11 @@ A reliable routine accepts all four problems and works around them.
 
 The datasets tell you the shape of a conflict. The news tells you what happened this morning. You need both.
 
-## Understand what the numbers mean
+## What do casualty numbers mean?
 
-**Definitions matter.** UCDP counts an "armed conflict" when the use of armed force between two parties, at least one of them a government, causes at least **25 battle-related deaths in a calendar year**. It calls a conflict a "war" when it reaches at least **1,000 battle-related deaths in a calendar year**. Other trackers use other rules. When two sources disagree, the first question is often whether they are counting the same thing.
+**Definitions matter.** UCDP counts an "armed conflict" when the use of armed force between two parties, at least one of them a government, causes at least **25 battle-related deaths in a calendar year**. It calls a conflict a "war" when it reaches at least **1,000 battle-related deaths in a calendar year**. 
+
+In 2025, UCDP counted 65 conflicts with a state on at least one side, and 13 of them were wars. Other trackers use other rules. When two sources disagree, the first question is often whether they are counting the same thing. The same care helps with the question [whether World War 3 has started](/blog/is-world-war-3-happening/).
 
 **Estimates come as ranges.** UCDP publishes a **best estimate** alongside **low** and **high** estimates. The best estimate is the most reliable figure its researchers can support; the range shows the uncertainty. A single exact number reported early in a conflict is almost never final.
 
@@ -41,15 +43,15 @@ The datasets tell you the shape of a conflict. The news tells you what happened 
 
 If a report does not tell you these three things, treat its number as a claim, not a fact.
 
-## A weekly routine that works
+## How often should you check? A routine
 
-**Daily (five minutes).** Follow the conflict as a topic or alert in one place. Scan headlines from several outlets. Note big events only: a major attack, a ceasefire, a change of control over a city, a large displacement.
+**Daily (five minutes).** Follow the conflict as a topic or alert in one place. [Scan headlines from several outlets](/blog/compare-how-outlets-cover-a-story/). Note big events only: a major attack, a ceasefire, a change of control over a city, a large displacement.
 
 **Weekly (fifteen minutes).** Read one longer piece: a wire service roundup, a ReliefWeb situation report, or an analysis piece. Ask what changed in the trend, not only in the events.
 
-**Monthly (ten minutes).** Check a tracker such as CrisisWatch, which reports each month whether situations have improved or worsened. This is the best defence against the feeling that "nothing changes" or "everything is collapsing", because it shows direction over time.
+**Monthly (ten minutes).** Check a tracker such as CrisisWatch, which reports each month whether situations have improved or worsened. It shows you the direction, which daily headlines do not.
 
-## How to handle claims in the first 48 hours
+## What can you believe in the first 48 hours?
 
 Early reports of a big event are often wrong in detail. Some habits help:
 
@@ -58,23 +60,17 @@ Early reports of a big event are often wrong in detail. Some habits help:
 - **Be careful with images and video.** Old footage from other conflicts often circulates as new. Reverse image search and check the date.
 - **Watch for corrections.** Reputable outlets correct their reports. Note them.
 
-## Where InSnaps fits
+## How InSnaps helps with this
 
-InSnaps is a news app with a conflict map and tracker built in. It is an aggregator: it collects news from many publishers and links to the original articles; it does not write the reports in its feed.
+InSnaps is a news app with a conflict map and tracker built in. It [collects news from many publishers](/answers/what-is-insnaps/) and shows them next to the news of your own town.
 
-- **[Conflict map and tracker](/answers/news-app-with-conflict-map/).** A world map of active conflicts. Each conflict has the parties involved and related coverage. The map starts from the CFR Global Conflict Tracker. The figures are **estimates from public sources**.
-- **Conflict pages on the web.** The site has a page for each tracked conflict at [insnaps.app/conflicts](/conflicts/), for example [Sudan](/conflicts/sudan-civil-war/) and [Ukraine–Russia](/conflicts/ukraine-russia/).
-- **Follow the conflict as a topic.** Search the conflict or the place and follow it; coverage from many outlets collects under it, each story labelled with its source.
-- **Share the whole topic.** Send it as a link that keeps updating, so someone else can follow without relying on one old article.
-- **Keep the rest of the world in view.** Conflicts and Geopolitics are two of the 32 topic domains, next to world, national and local news.
+- **[Conflict map and tracker](/answers/news-app-with-conflict-map/).** A world map of active conflicts. Tap one to see the parties and the reports. The map starts from the CFR Global Conflict Tracker, and its figures are **estimates from public sources**.
+- **Conflict pages on the web.** See [insnaps.app/conflicts](/conflicts/), for example [Sudan](/conflicts/sudan-civil-war/) and [Ukraine–Russia](/conflicts/ukraine-russia/). There is also one for [Israel and Palestine](/conflicts/israel-palestine/).
+- **Follow the conflict as a topic.** Each report names its publisher.
 
-The conflict map is part of the free plan. Free reading is **10 full articles a day on phones** (15 on iPad, 20 on Mac), with ads; [Pro](/pro/) removes the limits and the ads.
+The map is part of the free plan, which has ads. [Pro](/pro/) removes them.
 
-## Good to know
 
-- **Estimates.** The figures in InSnaps are estimates from public sources, and maps lag behind events, as all conflict data does. For research, cite UCDP, ACLED or ReliefWeb directly.
-- **Claims.** A claim in a news story is a claim until it is confirmed. InSnaps names the outlet on every story, so you can compare who says what.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -90,6 +86,7 @@ The conflict map is part of the free plan. Free reading is **10 full articles a 
 
 ## Sources
 - UCDP definitions (armed conflict at 25 battle-related deaths a year; war at 1,000; best, low and high estimates): https://www.uu.se/en/department/peace-and-conflict-research/research/ucdp/ucdp-definitions
+- Uppsala University, UCDP figures for 2025, 9 June 2026: https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states
 - Uppsala Conflict Data Program: https://ucdp.uu.se/
 - ACLED (Armed Conflict Location & Event Data): https://acleddata.com/
 - ReliefWeb, humanitarian information service of UN OCHA: https://reliefweb.int/
@@ -112,7 +109,7 @@ The conflict map is part of the free plan. Free reading is **10 full articles a 
       "headline": "How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine",
       "description": "How to follow a war or armed conflict reliably: which sources to combine (UCDP, ACLED, ReliefWeb, CrisisWatch, CFR and news), what conflict estimates and definitions mean, a daily-weekly-monthly routine, and where the InSnaps conflict map fits.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",

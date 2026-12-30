@@ -4,7 +4,7 @@ _Published 1 August 2026 · Updated 30 December 2026_
 
 **The short answer:** You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin, a podcast or your phone's read-aloud tool. For your own feed, InSnaps, our app, narrates 10 stories a day on its free plan.
 
-## The five ways compared
+## What are the five ways?
 
 | Way | What you hear | Your own town | Best moment |
 |---|---|---|---|
@@ -14,42 +14,42 @@ _Published 1 August 2026 · Updated 30 December 2026_
 | News podcast | One show's choice of stories | Only if a show covers it | A commute or walk |
 | Phone read-aloud | Text on your screen | If you open a local article | One long article |
 
-## Listen to the news today: radio from public broadcasters
+## Where can you listen to the news today? Radio from public broadcasters
 
 For what is happening today, start with live radio or a short bulletin. Public broadcasters put both on their own websites. Some may ask you to sign in.
 
 - **World:** the BBC World Service publishes a [five-minute news bulletin](https://www.bbc.co.uk/programmes/p002vsmz).
 - **UK:** BBC stations are at [bbc.co.uk/sounds](https://www.bbc.co.uk/sounds/stations). Outside the UK, use bbc.com for Radio 4 and the World Service.
 - **US:** public radio stations stream on their own sites; [WNYC in New York](https://www.wnyc.org/) is one example.
-- **Canada:** CBC has [live radio by city](https://www.cbc.ca/listen/live-radio).
-- **Australia:** the [ABC's listening page](https://www.abc.net.au/listen) carries local radio stations and ABC NewsRadio.
+- **Canada:** CBC has [live radio by city](https://www.cbc.ca/listen/live-radio). To read instead, see [local news in nine Canadian places](/answers/news-app-canada/).
+- **Australia:** the [ABC's listening page](https://www.abc.net.au/listen) carries local radio stations and ABC NewsRadio. For news to read, see [our page for Australia and New Zealand](/answers/news-app-australia/).
 - **Ireland:** [RTÉ Radio](https://www.rte.ie/radio/) has live listening.
 - **New Zealand:** [RNZ](https://www.rnz.co.nz/listen) streams RNZ National.
 
 To hear local news, choose the station for your city or region, not the national channel. Check the station schedule for the time of the next news bulletin, so you do not sit through a programme you did not want.
 
-## News podcasts
+## Which news podcasts are free?
 
 A podcast is recorded, so you can start it when you like. The BBC's [Global News Podcast](https://www.bbc.co.uk/programmes/p02nq0gn) is published twice a day on weekdays and daily at weekends. In the US, [PBS News](https://www.pbs.org/newshour/podcasts) offers its full News Hour programme as a podcast.
 
 Podcasts suit background and explanation more than local detail. Check the date of an episode before you treat it as today's news. The [Reuters Institute Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary) found news podcast use unchanged at 11% across the markets it covers.
 
-## An app that reads news articles aloud
+## How InSnaps helps with this
 
-InSnaps has a mode called Pulse. It plays your news feed as cards that move on by themselves. For each story it reads the headline, the summary and the source. To read the publisher's full article, tap the card.
+InSnaps reads your own feed to you, with stories from your town and the world. The mode is called Pulse: it reads the headline, the short text and the publisher of one card, then moves on by itself. Tap a card if you want the full article. Here is [what InSnaps does besides audio](/answers/what-is-insnaps/).
 
 To start:
 
-1. Install InSnaps on iPhone, iPad, Mac or Android.
+1. [Install InSnaps on iPhone, iPad, Mac](/answers/news-app-for-iphone/) or Android.
 2. Name your town.
 3. Set the News scope slider between Local and World.
 4. Start Pulse and keep the app open on the screen.
 
-Pulse uses the English text-to-speech voice of your device. It pauses if the screen locks, so it is not a background player. The free plan narrates 10 stories a day and shows ads. InSnaps Pro removes the narration limit and costs $2.99 a month, $24.99 a year or $149.99 once in the US.
+The voice is English. The free plan reads 10 stories a day aloud, and Pro has no limit.
 
-For a full comparison of what Pulse plays, see [a news app you can listen to](/answers/news-app-you-can-listen-to/).
+More about Pulse: [a news app you can listen to](/answers/news-app-you-can-listen-to/).
 
-## Hear any article with tools on your phone
+## How can your phone read any article aloud?
 
 Your phone can read a publisher's page to you at no extra cost.
 
@@ -63,7 +63,7 @@ These tools read one page at a time, so you choose each article yourself. They s
 
 Match the tool to the moment. In a ten-minute breakfast, play one world bulletin, then let Pulse read local stories. On a long drive, set up a radio stream or podcast before you leave and do not touch the phone while driving.
 
-A simple daily plan uses two sources: one for the wider world and one for home. Stop when you have heard what you need.
+[A simple daily plan](/blog/how-to-keep-up-with-current-events/) uses two sources: one for the wider world and one for home. Stop when you have heard what you need.
 
 If something you hear sounds dramatic, look for the written report. Names and numbers are easier to check on a page. You can also read [today's headlines in short](/live/) on our website.
 
@@ -71,7 +71,7 @@ If something you hear sounds dramatic, look for the written report. Names and nu
 
 **How can I listen to the news for free?** Use the free plan of InSnaps, our app: it narrates 10 stories a day. You can also stream a public broadcaster's radio, play a news podcast or use your phone's read-aloud feature.
 
-**Is there an app that reads news articles to me?** InSnaps, our app, reads each story card aloud: headline, summary and source. It does not narrate the publisher's full article, so use your phone's screen reader for that.
+**Is there an app that reads news articles to me?** Yes. InSnaps, our app, reads each news card aloud: headline, short text and publisher. For a full article, open it and use the read-aloud tool of your phone.
 
 **Where can I listen to the news today?** Start Pulse in InSnaps to hear your own feed. For world headlines you can also play a public broadcaster's short bulletin, or the live stream of a public radio station near you.
 
@@ -121,7 +121,7 @@ If something you hear sounds dramatic, look for the written report. Names and nu
           "name": "Is there an app that reads news articles to me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "InSnaps, our app, reads each story card aloud: headline, summary and source. It does not narrate the publisher's full article, so use your phone's screen reader for that."
+            "text": "Yes. InSnaps, our app, reads each news card aloud: headline, short text and publisher. For a full article, open it and use the read-aloud tool of your phone."
           }
         },
         {

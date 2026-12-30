@@ -55,7 +55,7 @@ Go Zero is the brand. The company behind it is **SKKY Desserts Private Limited**
 
 The founder and CEO is **Kiran Shah**. He studied at IIM Lucknow and worked for Procter & Gamble in Singapore. In 2014 he joined his family's business, Apsara Ice Creams, which had one outlet. BW Disrupt reports that it had about 100 stores by 2021.
 
-Go Zero was built the other way round. It opened no parlours, and contract manufacturers make the product. According to Open magazine, citing Mint, it now sells through about 6,000 quick-commerce dark stores in more than 200 cities.
+Go Zero was built the other way round. It opened no parlours, and contract manufacturers make the product. According to Open magazine, citing Mint, it now sells through about 6,000 quick-commerce dark stores in more than 200 cities. Behind such stores is another business: [Yulu rents e-bikes to the delivery riders](/news/yulu-gig-fleet/).
 
 ## Go Zero revenue: the filed numbers
 
@@ -102,7 +102,7 @@ The sellers are not named. Go Zero's known backers are DSG Consumer Partners, Sa
 
 The first two rows are what the sharks were told on the show, as reported by Restaurant India. On Shark Tank, Shah asked for Rs 1 crore for 1%, a valuation of Rs 100 crore, and accepted less. The new figure is about nine times the television one.
 
-Is Rs 600 crore high? It is **5.8 times** FY26 turnover, or about three times the FY27 estimate. For comparison, the ice cream maker Hocco raised money in April 2026 at Rs 2,500 crore, on FY26 revenue of Rs 532 crore. That is about 4.7 times. Go Zero costs more per rupee of sales, and it is also much smaller.
+Is Rs 600 crore high? It is **5.8 times** FY26 turnover, or about three times the FY27 estimate. For comparison, the ice cream maker Hocco raised money in April 2026 at Rs 2,500 crore, on FY26 revenue of Rs 532 crore. That is about 4.7 times. Go Zero costs more per rupee of sales, and it is also much smaller. Not every price goes up: [Navi's was a third lower than it had wanted](/news/navi-prosus-markdown/).
 
 ## The buyer is borrowing to pay
 
@@ -157,7 +157,7 @@ For Go Zero, a shop freezer is a second channel that no delivery app controls. T
 
 ## Why this is on our desk
 
-A sale like this is usually told as a television success story: Rs 67 crore on Shark Tank, Rs 600 crore two years later. That is true, but it leaves out the useful part. A brand that raised about Rs 50 crore, owns no parlours and outsources production is about to be bought by the company with the freezers. And that company needs a bank loan to do it.
+A sale like this is usually told as a television success story: Rs 67 crore on Shark Tank, Rs 600 crore two years later. Another brand from the show, [Snitch, now grows through its own shops](/news/snitch-offline-profit/). That is true, but it leaves out the useful part. A brand that raised about Rs 50 crore, owns no parlours and outsources production is about to be bought by the company with the freezers. And that company needs a bank loan to do it.
 
 The next dates to watch are the closing, due by March 2027, and the summer after it. That summer will show if Go Zero can fill the orders it missed in May.
 

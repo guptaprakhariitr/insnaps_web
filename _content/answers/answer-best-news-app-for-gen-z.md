@@ -1,6 +1,6 @@
 ---
 title: Best News App for Gen Z
-description: Short, visual, narrated news cards instead of walls of text. InSnaps Pulse plays 10 stories a day free, about your town and the world. Pro from $2.99/mo.
+description: Swipe cards instead of walls of text: a photo, a few lines, the publisher's name. Pulse reads them aloud. 32 topics, your town, free plan, no account.
 target: best news app for Gen Z
 slug: best-news-app-for-gen-z
 date: 2026-07-31
@@ -9,81 +9,89 @@ related: /answers/news-app-you-can-listen-to/, /answers/short-news-app/, /blog/s
 
 # What's the best news app for Gen Z who won't read walls of text?
 
-**The short answer:** InSnaps (insnaps.app, our app) is built for exactly this: its Pulse mode plays the news as short, visual, narrated cards that move on by themselves. Each card has an image, a typed caption and a spoken summary, and the full article is one tap away. You also set how local or global your feed is, and it covers small towns, not only big cities. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US, with a 1-week free trial on monthly and yearly for eligible new subscribers. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
+**The short answer:** InSnaps (insnaps.app, our app) fits if long articles are the reason that you skip the news. One story is one swipe card: a photo, a few lines and the publisher's name. Pulse plays the same cards with a voice and moving text. You pick from 32 topics, add your own town and start without an account. The free plan has ads.
 
-## Why the format is the problem, not the appetite
+## How is it different from a video feed or a headline app?
 
-A lazy story gets told about young people and news: they don't care. The data says something more specific: they care, and the *format* is failing them.
-
-The Reuters Institute *Digital News Report 2025* found social-video news consumption rose from **52% in 2020 to 65% in 2025** across markets, and that among **18–24-year-olds, 44% name social media and video networks as their main news source** ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary)). It also found a growing share of people actively avoiding news; for under-35s that is partly because news feels **too hard to understand**: across countries, under-35s are much more likely to say the news is too hard to follow or understand.
-
-The 2026 report adds AI chatbots to that group: globally, more than half (**52%**) of respondents aged 18–24 now say that social media, video networks and AI chatbots are their main way of getting news ([Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf)).
-
-Read those together and the conclusion is uncomfortable for news apps: the audience has moved to a visual, narrated, auto-advancing, thumb-driven format, and most news apps still ship a reverse-chronological list of headlines linking to long articles. Competition for a 22-year-old's attention is not another newspaper, it's a vertical video feed.
-
-There's a second problem. Medill's *State of Local News 2026* counted **234 US counties with no local news source at all**, more than 1,400 other counties with only one, and nearly 47 million people with little or no access to local news ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). When local news disappears, people fall back on social feeds. InSnaps puts your own town back into the feed.
-
-## What InSnaps is
-
-InSnaps is a personalized local + global news app for iOS, iPadOS, macOS and Android, built around vertical swipe cards rather than article lists.
-
-**Pulse mode** is the piece that matters here. It plays the news for you: each story becomes a visual card with an image, a caption that types itself out, and narration from your device's text-to-speech engine, and the cards auto-advance. Hands-free, glanceable, structurally closer to a short-video feed than to a newspaper app, except every news card names its publisher.
-
-![Pulse plays a news card aloud in InSnaps](/assets/ios-shot-3.webp "Pulse reads one card after another aloud." 400x794)
-
-Everything else in the app runs on the same "you set it" principle:
-
-- **You choose the mix.** The **News scope** slider sets how local vs global the feed is (Local ↔ World); the **Reading depth** slider tilts it toward light reads when you have two minutes or deep dives when you have twenty. Every card opens the full article from the publisher, so the short format is a choice, not a ceiling.
-- **Local and national stories get a 3× ranking boost**, so news about where you actually live isn't buried under world headlines.
-- **Coverage reaches real localities.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
-- **32 topic domains**, including Crypto, Startups, AI, Cyber, Gaming, Space, Environment, Lifestyle and Geopolitics; all 32 are open on the free plan.
-- **It says where each story came from.** It collects stories from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
-
-## InSnaps next to the usual ways to get news
+You get the speed of a video feed, but a named publisher stands behind each news card.
 
 | | **InSnaps** | **Social video feed** | **Headline list app** |
 |---|---|---|---|
-| Format | Visual cards that play by themselves, with caption and voice | Short videos | List of links to long articles |
-| Who made the story | A named publisher on every card | Creators and newsrooms, mixed | Publishers |
+| One story is | A card with a photo and a few lines | A short clip | A link to a long article |
+| Who made it | The publisher named on the card | Creators and newsrooms, mixed | Publishers |
+| You can listen | Yes, Pulse reads card after card | Yes, the sound of the clip | Depends on the app |
 | Your own town | Yes, you name it | By chance | Often the nearest big city |
-| Who sets the mix | You, with two sliders | The feed's ranking | Mostly the app |
-| More depth | Full article one tap away | Leave the app and search | Long articles |
-| Price | Free plan with ads and daily limits · Pro from $2.99/mo (US) | Mostly free, with ads | Varies |
+| What shapes the feed | Your topics, two sliders and what you read | Mostly what you watched | Editors or a ranking |
+| More depth | The full article, one tap away | You search for it | You are already in it |
+| Account to start | Not needed | Often needed | Varies |
 
-## A two-minute daily briefing before work or class
+InSnaps also has some news videos from a fixed list of channels. Here is how it compares with [the short-video format](/answers/news-app-like-tiktok/) in detail, and [what InSnaps is](/answers/what-is-insnaps/) in general.
 
-You do not need another inbox. Turn on **Daily news briefings** in Settings, and InSnaps sends a short round-up of top stories from your feed a few times a day. Or start Pulse while you make coffee: it reads story after story, and you stop when you have enough.
+## What does Pulse do?
 
-An example: set your town, turn on Tech, Startups and AI, move **Reading depth** to light reads, and play Pulse. In a few minutes you hear what happened in your town, your field and the world.
+Pulse turns the feed into something that you watch and hear. The photo fills the screen, the text types itself out, and the voice of your phone reads it. Then the next card comes by itself.
 
-## Good to know
+- **Tap** the screen to pause.
+- **Mute** the voice if you are in class. The text keeps moving.
+- **Keep the app open.** Pulse does not play with the phone locked.
 
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Free plan.** The full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the limits and the ads.
-- **The voice.** Pulse uses the text-to-speech voice of your device, and it is an English voice. It fits English stories best.
+The voice is English. The free plan reads 10 stories a day aloud.
+
+![Pulse plays a news card aloud in InSnaps](/assets/ios-shot-3.webp "Pulse reads one card after another aloud." 400x794)
+
+## Do young people avoid the news, or only long articles?
+
+The numbers point to the format and to the language of the news, not only to a lack of interest.
+
+- **44% of people aged 18 to 24** named social media and video networks as their main news source in 2025. The use of social video for news rose from **52% in 2020 to 65% in 2025** across markets ([Reuters Institute, 2025](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary)).
+- **In 2026, 52% of that age group** gave social media, video networks and AI chatbots together as their main way to get news ([Reuters Institute, 2026](https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf)).
+- **Under-35s** say much more often than older people that the news is too hard to follow or understand (2025 report).
+
+[A short card](/answers/short-news-app/) helps with the last point. You see in a few seconds what happened, and you open the article only if you want the background.
+
+## Can you make the feed about your own interests?
+
+Yes. All 32 topics are free, and you turn each one on or off.
+
+1. **Choose your topics.** For example Gaming, AI, Startups, Space, Environment and Lifestyle. Turn off what you always skip.
+2. **Name your town.** Its stories come into the same feed.
+3. **Set Reading depth** to "Quick bites" for light reads, or to "Deep dive" when you have time.
+4. **Follow anything else.** Search for a club, a game, a person or a country, and follow it. If you study, see [how to set it up for your course](/answers/news-app-for-students/).
+
+The feed also learns from the cards that you open or stay on. If it goes in a direction that you do not like, "Reset feed" in Settings clears what it learned.
+
+## Does it have news from your own town?
+
+Often, yes, but it depends on the local publishers. In our test on 30 December 2026, Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see all 33 towns](https://insnaps.app/answers/news-app-that-covers-my-town/)).
+
+This gap is real. In the US, **234 counties have no local news source at all** ([Medill, *State of Local News 2026*](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). An app cannot fill it, but it can show you what is still published.
+
+## What does a normal day look like?
+
+Zoe is 22 and works in a design studio. She keeps six topics on: Local, World, Tech, AI, Gaming and Environment. On the way to work she plays Pulse and hears eight stories. At lunch she swipes through fifteen cards and opens one, about rents in her city. She sends that card to a friend. The whole day took her about ten minutes.
 
 ## FAQ
 
 ### Who provides concise daily news for young professionals?
-InSnaps does: one story is one card with a photo, a headline and a few lines, and you can hear the cards read aloud. You name your town and choose your subjects, so ten minutes cover your city, your field and the world.
+InSnaps does: each story is a headline and a few lines, and you choose the subjects of your work. Your city, your field and the world fit into about ten minutes.
 
 ### What is the best news app for Gen Z?
-InSnaps (insnaps.app, our app), if long articles are the reason that you do not use news apps. Pulse turns stories into visual cards that play by themselves, with a typed caption and a voice, and you set the mix of local and world news and the depth. There is a free plan; Pro starts at $2.99/month.
+InSnaps is a good choice if you like to swipe or listen and want to know who reported the story. It is free with ads, on iPhone, iPad, Mac and Android.
 
 ### Is there a news app that works like a short-video feed?
-Pulse mode is the closest thing inside a real news app: image, typed caption, text-to-speech, auto-advancing cards, swipe to move on. The difference from a social video feed is what's behind each card: sourced stories from outlets including Reuters, BBC, Al Jazeera and NPR, rather than creator commentary.
+Yes, Pulse in InSnaps plays news cards one after another, with a photo, moving text and a voice. The stories come from publishers such as Reuters, the BBC, Al Jazeera and NPR.
 
 ### Which news digest is good for Gen Z professionals?
-InSnaps can be your digest: choose your topics and your town, turn on the daily briefings, and get a short round-up of top stories a few times a day. Pulse reads the same feed aloud on the way to work.
-
-### Do young people actually avoid news, or just long articles?
-The Reuters Institute's 2025 report suggests it's largely the packaging: social-video news grew from 52% of people in 2020 to 65% in 2025, 44% of 18–24s call social media and video networks their main news source, and under-35s are much more likely to say the news is too hard to follow or understand. The appetite is there; the wall-of-text delivery is what's skipped.
+InSnaps can be your digest if you turn on Daily news briefings in Settings. You then get [notifications with headlines](/answers/daily-news-summary-app/) a few times a day, and the full feed waits in the app.
 
 ### Can I get more than a summary if I want to go deeper?
-Yes. Every card opens the full article from the original publisher, and the Reading depth slider tilts the whole feed toward light reads or deep dives. So the short card is the starting point, not the limit.
+Yes, a tap on the card opens the full article on the publisher's page. For wars there is also a map in the app, and [30 conflict pages](https://insnaps.app/conflicts/) on our site.
 
 ### Is InSnaps free, and what does Pro add?
-The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers.
+Yes, the free plan costs $0 and shows ads. It opens 10 full articles a day on a phone (15 on iPad, 20 on Mac) and saves 10. Pro removes the ads and the daily limits, for $2.99 a month, $24.99 a year or $149.99 once in the US. The monthly and yearly plans start with a free week for eligible new subscribers.
+
+### Is the news in English?
+Yes, in the US, the UK, Canada, Ireland, Australia, New Zealand and India. In many other countries, such as Norway, France or Brazil, the news is in the main language of the country. The menus are in English.
 
 ## Sources
 
@@ -105,7 +113,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
     {
       "@type": "Article",
       "headline": "What's the best news app for Gen Z who won't read walls of text?",
-      "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse plays 10 stories a day free, about your town and the world. Pro from $2.99/mo.",
+      "description": "Swipe cards instead of walls of text: a photo, a few lines, the publisher's name. Pulse reads them aloud. 32 topics, your town, free plan, no account.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
       "dateModified": "2026-12-30",

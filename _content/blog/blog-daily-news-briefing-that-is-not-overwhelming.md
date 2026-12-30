@@ -1,87 +1,81 @@
 # How Do You Get a Daily News Briefing That Isn't Overwhelming?
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
-**The short answer:** Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same time each day. InSnaps does this in one app: you choose the topics, name your town, and stop after ten cards or one Pulse run. It can also send a short round-up of top stories a few times a day, at fixed times.
+**The short answer:** Choose one briefing with a fixed length, limit it to about five subjects, and read or listen to it at the same time each day. Five to ten stories, or five to fifteen minutes of audio, are enough. In InSnaps, our app, you can build one from your own town and topics.
 
-## What makes a briefing overwhelming
+## Why does a news briefing become overwhelming?
 
-A briefing is meant to save time. It becomes overwhelming when:
+A briefing should save you time. It fails when it has one of these faults:
 
-- **It has no end.** A feed that keeps loading is not a briefing.
-- **It covers everything.** Thirty stories across every subject means you remember none of them.
-- **It arrives too often.** Five updates a day feels like a briefing about the briefing.
-- **It is all alarm.** If every item is a crisis, you start to avoid it.
-- **It repeats itself.** The same story from five outlets adds time, not information.
+- **No end:** new stories load as long as you scroll.
+- **Too many subjects:** you read thirty items and remember none.
+- **Too many deliveries:** five updates a day are five interruptions.
+- **Repeats:** the same event comes from five outlets.
 
-A good briefing does the opposite: a fixed number of items, a few chosen subjects, at set times, with enough context to understand each story.
+## Which kind of daily briefing suits you?
 
-## What a good daily briefing looks like
+| Kind of briefing | Usual length | Can you choose the subjects? | Your own town? |
+|---|---|---|---|
+| **InSnaps** (our app), ten cards | You set it | Yes, 32 topics | Yes, you name it |
+| Email newsletter | 5 to 10 minutes | No, the editors choose | Only from a local publisher |
+| News podcast | 10 to 25 minutes | No | Seldom |
+| Radio bulletin | 2 to 5 minutes | No | Yes, on a local station |
 
-- **Short.** Five to ten items, or five to fifteen minutes of audio.
-- **Chosen.** It covers the subjects you care about, plus the few biggest stories you should know.
-- **Mixed by level.** Some world, some national, some local. Otherwise you know about a distant summit and nothing about your town.
-- **Sourced.** Each item says where it came from, so you can go to the full report.
-- **Predictable.** Same time, same place, same length.
+If you have your hands free, read. If you cook or drive, listen to the radio or a podcast. If you want your town in the briefing, check for it first: most national newsletters and podcasts leave it out.
 
-## Options compared
+## What does a good briefing contain?
 
-| Option | Length | You choose the topics | Includes your local area | Format | Trade-offs |
-|---|---|---|---|---|---|
-| **InSnaps**, set up for your topics | You decide | Yes | Yes, you name your town | Cards, audio, optional notifications | A few minutes of setup |
-| Newsletter from a major outlet | Fixed; 5–10 minutes | No | Rarely | Email | One outlet's choices; once a day |
-| Daily news podcast | 10–25 minutes | No | Rarely | Audio | Deep on a few stories; you cannot skim |
-| Smart speaker or radio bulletin | 2–5 minutes | Partly (choose the station) | Sometimes | Audio | Very short; headlines only |
-| Aggregator "top stories" digest | Varies | Partly | Sometimes | App or email | Ranking may favour popular over important |
+Use this pattern for ten stories:
 
-One app that you set up once covers your topics, your town and the world. If you want more depth on one subject, add a single newsletter or podcast. More than two sources is usually where overwhelm starts.
+1. **Three about your town or region.** These are the ones that you can act on.
+2. **Three about your country.**
+3. **Two about the world.**
+4. **One about your work or a hobby.**
+5. **One surprise,** from a subject that you do not normally read. Here is [where to find interesting news](/blog/interesting-news-every-day/).
 
-## How to build your own briefing in ten minutes
+Each story should name its publisher, so that you can open the full report and judge it.
 
-1. **Pick the time.** One morning slot, and optionally one in the evening. Not last thing at night.
-2. **Pick five subjects at most.** For example: your town, your country's politics, one world story you follow, your industry, and one interest such as science or sport.
-3. **Pick one main source.** A newsletter, a podcast or an app. Turn off news alerts from the others.
-4. **Set a length.** Ten cards, ten minutes or one podcast episode. Stop when you reach it.
-5. **Read one item in full each day.** The briefing tells you what happened; one full article tells you why.
-6. **Review after two weeks.** Drop a subject you always skip. Add one you keep searching for.
+## How do you build your own briefing in ten minutes?
 
-## Where InSnaps fits
+1. **Choose the time (1 minute).** Tie it to something that you already do, such as breakfast.
+2. **Write down five subjects (2 minutes).** For example: your town, national politics, one world story, your industry, science.
+3. **Choose one source (3 minutes).** Take the kind from the table that covers most of your five subjects.
+4. **Remove the competition (3 minutes).** Unsubscribe from the other newsletters and turn off their alerts.
+5. **Set the end (1 minute).** Decide on ten stories, ten minutes or one episode.
 
-InSnaps can be your daily briefing if you set it up for that. It is an aggregator: it shows stories from many publishers, each with its source, and links to the original articles. It does not write the stories in its feed.
+After two weeks, look at it again. Remove a subject that you always skip, and add one that you often search for.
 
-- **Choose your subjects.** Pick from 32 topic domains (World, National, Local, Politics, Business, Tech, Science, Health, Sports and more) and turn off the rest.
-- **Add your area.** Set your city or country, then use the **News scope** slider to choose how local or global the feed is. Local and national stories get a 3× ranking boost.
-- **Keep it light.** The **Reading depth** slider, set toward Light reads, suits a quick briefing. Move it toward Deep dives on days with more time.
-- **Follow your few stories.** Search any subject and follow it, so updates are easy to find.
-- **Optional daily briefings by notification.** Turn on "Daily news briefings" in Settings and InSnaps sends a short round-up of top stories from your feed a few times a day. They come a few times a day, at fixed times. To stop them, turn the switch off; on Android, also block notifications for InSnaps in the phone settings.
-- **Listen instead.** **Pulse** reads stories aloud one after another, which works as a spoken briefing while you get ready or commute.
-- **Something lighter.** Explore has Stories, Today in History and two news games.
+## Should you read or listen to your briefing?
 
-The free plan works for a short daily briefing for most people: the full feed, topics and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), **10 narrated stories a day** and 10 saved articles. [Pro](/pro/) gives unlimited reading and audio and removes the ads. InSnaps runs on iPhone, iPad, Mac and Android.
+Reading is faster, because you can skip a story after its headline. Listening is easier when your hands are busy, but you get the stories in the order of the programme. You can combine them: listen on weekdays, and read one long article at the weekend.
 
-## Good to know
+## How InSnaps helps with this
 
-- **Set your own length.** Choose ten cards or ten minutes, and stop there.
-- **Briefing times.** The optional notifications come at fixed times a few times a day. You can turn them on or off.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
+In [InSnaps](/answers/what-is-insnaps/), your briefing starts from your own life. Name your town, leave on the topics that you want, and set the balance between local and world news with one slider. Then swipe through ten cards, each in the publisher's own words, or start Pulse and hear them one after another while the app is open. No account is necessary.
+
+You can also switch on Daily news briefings in Settings: [short round-ups of top stories](/answers/daily-news-summary-app/) that arrive as notifications at fixed times. The free plan reads ten stories a day aloud, which is one full briefing. [Pro](/pro/) has unlimited audio and no ads.
 
 ## FAQ
 
-**What is the best way to get a daily news briefing?** Choose one briefing with a fixed length, limit it to about five subjects, and use it at the same time each day. InSnaps does this in one place: you choose the topics, name your town, and read or listen. More than two sources usually becomes overwhelming.
+**What is the best way to get a daily news briefing?** Choose one source with a fixed length, about five subjects and the same time each day. One source that you finish is more useful than three that you skim.
 
-**How long should a daily news briefing be?** Five to ten items, or about five to fifteen minutes. Add one full article a day for depth.
+**How long should a daily news briefing be?** Five to ten stories, or five to fifteen minutes of audio, is a good length. Read one more article in full if a story matters to you.
 
-**Can I get a news briefing that includes my local area?** Yes, but most newsletters and podcasts are national or global. A news app that lets you set your town by name, such as InSnaps, can include local stories in the same briefing as world news.
+**Can I get a daily briefing with my local news?** Yes, from a local newspaper's newsletter, a local radio station, or a news app in which you name your town. National newsletters and podcasts seldom include it.
 
-**Does InSnaps send a daily news briefing?** Yes, if you turn it on. InSnaps can send a short round-up of top stories a few times a day by notification. They come at fixed times, and you can turn the briefings off at any time.
+**Does InSnaps send a daily news briefing?** Yes, if you switch on "Daily news briefings" in Settings. InSnaps then sends short round-ups of top stories as notifications at fixed times.
 
-**Can I listen to my daily briefing instead of reading it?** Yes. In InSnaps, Pulse reads stories from your feed aloud one after another; the free plan includes 10 narrated stories a day, and Pro makes audio unlimited.
+**Can I listen to my daily briefing?** Yes. You can play a radio bulletin or a podcast, or use Pulse in InSnaps, which reads ten stories a day aloud on the free plan.
+
+**How do I stop too many news notifications?** Turn off news alerts for every app except one, in the notification settings of your phone. Keep official warnings for weather and danger on.
 
 ## Sources
-- Reuters Institute *Digital News Report 2025* (40% sometimes or often avoid the news): https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
-- News Literacy Project, resources on news habits: https://newslit.org/
-- InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
-- InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
+
+- Reuters Institute, *Digital News Report 2026*, on news habits and news avoidance: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary
+- News Literacy Project, free resources on judging news: https://newslit.org/
+- InSnaps free plan and Pro: https://insnaps.app/pro/
+- InSnaps on the App Store: https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
 ## Related reading
 - [How can you keep up with world news in 10 minutes a day?](/blog/world-news-in-10-minutes-a-day/)
@@ -97,18 +91,19 @@ The free plan works for a short daily briefing for most people: the full feed, t
     {
       "@type": "Article",
       "headline": "How Do You Get a Daily News Briefing That Isn't Overwhelming?",
-      "description": "What makes a news briefing overwhelming, what a good one looks like, a comparison of newsletters, podcasts, bulletins and apps, a ten-minute setup for your own briefing, and how InSnaps briefings and Pulse audio work.",
+      "description": "What makes a news briefing too much, which kind suits you, a pattern for ten stories, and how to build your own briefing in ten minutes.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "What is the best way to get a daily news briefing?", "acceptedAnswer": {"@type": "Answer", "text": "Choose one briefing with a fixed length, limit it to about five subjects, and use it at the same time each day. InSnaps does this in one place: you choose the topics, name your town, and read or listen. More than two sources usually becomes overwhelming."}},
-        {"@type": "Question", "name": "How long should a daily news briefing be?", "acceptedAnswer": {"@type": "Answer", "text": "Five to ten items, or about five to fifteen minutes. Add one full article a day for depth."}},
-        {"@type": "Question", "name": "Can I get a news briefing that includes my local area?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but most newsletters and podcasts are national or global. A news app that lets you set your town by name, such as InSnaps, can include local stories in the same briefing as world news."}},
-        {"@type": "Question", "name": "Does InSnaps send a daily news briefing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you turn it on. InSnaps can send a short round-up of top stories a few times a day by notification. They come at fixed times, and you can turn the briefings off at any time."}},
-        {"@type": "Question", "name": "Can I listen to my daily briefing instead of reading it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In InSnaps, Pulse reads stories from your feed aloud one after another; the free plan includes 10 narrated stories a day, and Pro makes audio unlimited."}}
+        {"@type": "Question", "name": "What is the best way to get a daily news briefing?", "acceptedAnswer": {"@type": "Answer", "text": "Choose one source with a fixed length, about five subjects and the same time each day. One source that you finish is more useful than three that you skim."}},
+        {"@type": "Question", "name": "How long should a daily news briefing be?", "acceptedAnswer": {"@type": "Answer", "text": "Five to ten stories, or five to fifteen minutes of audio, is a good length. Read one more article in full if a story matters to you."}},
+        {"@type": "Question", "name": "Can I get a daily briefing with my local news?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, from a local newspaper's newsletter, a local radio station, or a news app in which you name your town. National newsletters and podcasts seldom include it."}},
+        {"@type": "Question", "name": "Does InSnaps send a daily news briefing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you switch on \"Daily news briefings\" in Settings. InSnaps then sends short round-ups of top stories as notifications at fixed times."}},
+        {"@type": "Question", "name": "Can I listen to my daily briefing?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can play a radio bulletin or a podcast, or use Pulse in InSnaps, which reads ten stories a day aloud on the free plan."}},
+        {"@type": "Question", "name": "How do I stop too many news notifications?", "acceptedAnswer": {"@type": "Answer", "text": "Turn off news alerts for every app except one, in the notification settings of your phone. Keep official warnings for weather and danger on."}}
       ]
     }
   ]

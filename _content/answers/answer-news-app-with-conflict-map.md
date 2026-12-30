@@ -1,5 +1,5 @@
 ---
-title: War News App With a Conflict Map
+title: War Map App: Conflicts on a Map, With the News
 description: InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android.
 target: news app with a map of current wars and conflicts
 slug: news-app-with-conflict-map
@@ -9,25 +9,25 @@ related: /conflicts/, /blog/track-a-war-or-conflict-reliably/
 
 # Which news app shows a map of current wars and conflicts?
 
-**The short answer:** InSnaps (insnaps.app, our app) does: it has a world map of conflicts, and each conflict on it leads to the news. You turn a 3D globe or a flat 2D map, tap a point and then its card, and get a timeline of articles from many publishers. The same app carries world news and the news of your own town. The map is part of the free plan, which has ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US. InSnaps runs on iPhone, iPad, Mac and Android.
+**The short answer:** InSnaps (insnaps.app, our app) does: it has a world map of conflicts, and each conflict on it leads to the news. Tap a point on the 3D globe or the flat map, and you get a timeline of articles from many publishers, each one named. World news and the news of your own town are in the same app. The map is free, with ads in the app, and you need no account.
 
-## Why a map and the news belong together
+## Why do you need a map and the news together?
 
-There are many wars to follow. The Uppsala Conflict Data Program counted **65 conflicts that involved a state in 2025, the most since its data starts in 1946** ([UCDP](https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states)). Only a few of them reach a normal front page on a given day.
+There are many wars to follow. The Uppsala Conflict Data Program counted **65 conflicts that involved a state in 2025, the most since its data starts in 1946** ([UCDP](https://www.uu.se/en/press/press-releases/2026/2026-06-09-ucdp-record-number-of-conflicts-between-states)). Only a few of them reach a normal front page on a given day. We also answer a bigger question: [is World War 3 happening?](/blog/is-world-war-3-happening/)
 
 A map without news shows you where a war is, but not what happened this week. A news feed without a map shows you today's headline, but not the wars that it leaves out. In InSnaps you go straight from one to the other: from the map to the articles on a conflict, and from there to the original report.
 
-## What the conflict map in InSnaps does
+## What can you do with the conflict map in InSnaps?
 
 - **Globe or flat map.** Open **Explore**, then tap **World map**. Switch between 3D and 2D with one tap.
-- **One point for each conflict.** The color shows how intense it is, and the top of the screen counts the active and the critical ones. The points come from the CFR Global Conflict Tracker, from Ukraine and Sudan to Myanmar, Haiti and the South China Sea.
+- **One point for each conflict.** The color shows how intense it is, and the top of the screen counts the active and the critical ones. The points come from the CFR Global Conflict Tracker, from Ukraine and Sudan to [Myanmar](/conflicts/myanmar-civil-war/), Haiti and the [South China Sea](/conflicts/south-china-sea/).
 - **A timeline of news.** Tap a point, then its card, to open the conflict. The Timeline tab collects articles on it and names the source of each one. You can also fetch articles on the same conflict in other languages.
 - **The background.** The Info tab shows the type, the status, the region and the country. The Parties tab lists the countries involved.
 - **Share it.** Send a conflict as a card.
 
-An example: you hear about the fighting in Sudan. Open the map, tap Sudan and open its timeline. Read the reports of several outlets on the same event, one after another.
+An example: you hear about [the fighting in Sudan](/conflicts/sudan-civil-war/). Open the map, tap Sudan and open its timeline. [Read the reports of several outlets](/blog/compare-how-outlets-cover-a-story/) on the same event, one after another. The map is one part of [a news app for your town and the world](/answers/what-is-insnaps/).
 
-## Map, news and your town in one app
+## One app, or a map and a separate news app?
 
 | | **InSnaps** | **A map and a separate news app** |
 |---|---|---|
@@ -36,14 +36,14 @@ An example: you hear about the fighting in Sudan. Open the map, tap Sudan and op
 | Follow one war | Follow it as a topic, next to your other topics | Depends on the app |
 | The rest of the world | 32 topic domains, Geopolitics and Defense among them | In the second app |
 | News of your own town | Yes, you name the town | Often a third app |
-| Listen to it | Pulse reads your feed aloud | Depends on the app |
+| Listen to it | Pulse reads the cards of your feed aloud | Depends on the app |
 | Price | The map is in the free plan · Pro $2.99/mo · $24.99/yr · $149.99 lifetime (US) | Depends on the two apps |
 
-## Good to know
+## What should you know before you use the map?
 
 - **What a point means.** Each conflict is one point on the map, and the figures are estimates from public sources. For the events of the day, open the timeline.
 - **Free plan.** The map, all 32 topic domains and the full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the ads and the daily limits, and saves up to 200 articles.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries it follows the main language of the country. The menus of the app are in English.
+- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries it follows the main language of the country. See [which language you read in each European country](/answers/european-news-app/). The menus of the app are in English.
 - **On the web.** The site has a [list of the wars going on now](https://insnaps.app/conflicts/) and a page for each of 30 conflicts, for example [Yemen](https://insnaps.app/conflicts/yemen-war/), [Syria](https://insnaps.app/conflicts/syria-civil-war/) and [West Papua](https://insnaps.app/conflicts/west-papua/).
 
 ## FAQ

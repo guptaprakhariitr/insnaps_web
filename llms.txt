@@ -13,7 +13,7 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 - Location: you name your town, or you let the app find it when you set it up. The app does not follow your location in the background, and you can change the town at any time.
 - Topic domains: 32 user-selectable, including Geopolitics, Conflicts, Defense, Energy, World, Local, Business, Crypto, Tech, AI, Science, Health, Sports and Travel.
 - Formats: swipe cards, Pulse (narrated full-screen reels), article audio, saved articles, share cards.
-- Languages: the app menus are in English. In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English; in many other countries it follows the main language of the country (for example German in Germany). The Pulse voice is English, so it fits English stories best.
+- Languages: the app menus are in English. In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English; in many other countries it follows the main language of the country (for example German in Germany). A country without a news edition, such as Switzerland, gets the US edition in English. The Pulse voice is English, so it fits English stories best.
 - Conflict map: the conflicts come from the CFR Global Conflict Tracker; the news on each one comes from many publishers.
 
 
@@ -30,28 +30,88 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 - [https://insnaps.app/privacy/](https://insnaps.app/privacy/): privacy policy
 - [https://insnaps.app/terms/](https://insnaps.app/terms/): terms of use
 
-## Articles
+## About InSnaps
 
-Written to answer the question in the title, whether or not the reader ever installs anything.
+What InSnaps is, what kind of news it brings, what you can do in it and what it costs.
 
-- [How to keep up with current events](https://insnaps.app/blog/how-to-keep-up-with-current-events/): Read the news for ten minutes at a fixed time each weekday, and add one longer read at the weekend. Use one source for daily news, one for your town and…
-- [Where can you find interesting news every day?](https://insnaps.app/blog/interesting-news-every-day/): Look in the topic sections, not on the front page: science, space, health, environment and your own town. Choose three topics and read ten headlines from…
-- [Is World War 3 happening?](https://insnaps.app/blog/is-world-war-3-happening/): No. On 30 December 2026 there is no world war: the large military powers are not all fighting each other in one war. But in 2025 there were more armed…
-- [Local, national and world news: what is the difference?](https://insnaps.app/blog/local-national-world-news-difference/): Local news is about one town or area, national news is about a whole country, and world news is about other countries or many countries at once. The same…
-- [What is news anxiety, and how can you enjoy the news again?](https://insnaps.app/blog/news-anxiety/): News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects…
+- [What Is InSnaps? The Local and World News App](https://insnaps.app/answers/what-is-insnaps/): InSnaps is a news app for your own town, your country and the world, as short cards in one feed. What it does, what it costs and how to start.
+- [InSnaps Compared With Other Kinds of News Apps](https://insnaps.app/answers/insnaps-compared/): InSnaps next to AI summary apps, local apps, aggregators, bias apps, video, social feeds, newsletters and publisher apps, feature by feature.
+- [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/): One feed for your town, your country and the world, with a slider that sets the mix. InSnaps has a free plan; Pro from $2.99/mo. iPhone, iPad, Mac, Android.
+- [Quick News App: Short Cards, Local and World](https://insnaps.app/answers/short-news-app/): InSnaps shows the news as short cards you swipe: a photo, a headline and a few lines, for the world and your own town. Free plan. iPhone, iPad, Mac, Android.
+- [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/): InSnaps Pulse reads your news cards aloud, one after another: your town, your country, the world. 10 stories a day free, no limit with Pro.
+- [War Map App: Conflicts on a Map, With the News](https://insnaps.app/answers/news-app-with-conflict-map/): InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android.
+- [News App for iPhone, iPad and Mac](https://insnaps.app/answers/news-app-for-iphone/): InSnaps is a free news app for iPhone, iPad and Mac: your town and the world in one feed, stories read aloud, no account needed. What works on each device.
+
+## InSnaps in your country and town
+
+What local, national and world news you get where you live.
+
+- [US News App: Your Town, the Nation, the World](https://insnaps.app/answers/us-news-app/): An American news app for your own town, the country and the world in one feed. See our test of 6 US cities, Boise to Tulsa. Free on iPhone and Android.
+- [News App for the UK: Your Town and the World](https://insnaps.app/answers/news-app-uk/): A UK news app for your town, the country and the world in one feed. See our test for 10 places, from Swansea to Inverness. Free plan on iPhone and Android.
+- [European News App: Europe News in English and Local](https://insnaps.app/answers/european-news-app/): A European news app for your town, your country and the world. How to get Europe news in English, and our test of 10 towns. Free on iPhone and Android.
+- [News App for Canada: Your City and the World](https://insnaps.app/answers/news-app-canada/): A news app for Canada: your own city, the country and the world in one feed. See our test for 9 cities. Free plan on iPhone, iPad, Mac and Android.
+- [News App for Australia and New Zealand: Town and World](https://insnaps.app/answers/news-app-australia/): A news app for Australia and New Zealand: your own town, the country and the world in one feed. See our counts for 5 towns, prices and features.
+- [World News App, Free: Every Country, Plus Your Town](https://insnaps.app/answers/world-news-app/): A world news app with a free plan. Swipe cards from many publishers, follow any country or story, see conflicts on a map. iPhone, iPad, Mac, Android.
+- [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/): InSnaps builds a feed for the town you name, small towns included, next to national and world news. Four quick checks show if an app really covers your city.
+- [Local News Near Me: What Is Happening in Your Area](https://insnaps.app/answers/local-news-near-me/): How to see what is happening in your area today: name your town in InSnaps, follow it as a topic, and check four official sources for alerts.
+
+## Stay informed with less scrolling
+
+News without a social media feed, in a few minutes a day.
+
 - [How to stay informed without social media](https://insnaps.app/blog/stay-informed-without-social-media/): Choose two or three sources that name their publisher, read them at a fixed time, and turn off all other news alerts. A good set is one news app for your…
-- [How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing](https://insnaps.app/blog/compare-how-outlets-cover-a-story/): Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted…
-- [How Do You Get a Daily News Briefing That Isn’t Overwhelming?](https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/): Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same time each day.…
-- [How Do You Follow One News Story Across Many Outlets? A Simple System That Works](https://insnaps.app/blog/follow-a-news-story-across-outlets/): Name the story with a few stable keywords, then put every outlet’s coverage of it in one place: a topic you follow in a news app, a news alert, or an RSS…
-- [What Is the Best Way to Get Local and World News in One Place?](https://insnaps.app/blog/local-and-world-news-in-one-place/): Use one source that lets you name your own town and also covers the world, then choose the balance yourself. InSnaps does exactly that: your city, your…
-- [How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date](https://insnaps.app/blog/share-a-news-topic-not-a-link/): Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single…
-- [How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral](https://insnaps.app/blog/stay-informed-without-doomscrolling/): Give your news a fixed time, a fixed place and an end. Check one source once or twice a day instead of an endless feed, follow a few chosen stories…
-- [How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine](https://insnaps.app/blog/track-a-war-or-conflict-reliably/): Use two kinds of sources together: conflict datasets and trackers (such as UCDP, ACLED, ReliefWeb, Crisis Group’s CrisisWatch and the CFR Global Conflict…
-- [How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits](https://insnaps.app/blog/world-news-in-10-minutes-a-day/): Split ten minutes into three parts: about four minutes to scan headlines from one source that mixes world and local news, about five minutes to read one…
+- [How Do You Stay Informed Without Doomscrolling? Seven Habits That Keep the News and Lose the Spiral](https://insnaps.app/blog/stay-informed-without-doomscrolling/): Read the news once or twice a day at a set time, from one main source, and stop at a limit that you chose before you began. Follow three to five subjects…
+- [How Can You Keep Up With World News in 10 Minutes a Day? A Routine That Actually Fits](https://insnaps.app/blog/world-news-in-10-minutes-a-day/): Split the ten minutes into 4-5-1: four minutes to scan headlines, five minutes to read one story in full, and one minute to check the stories that you…
+- [How Do You Get a Daily News Briefing That Isn’t Overwhelming?](https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/): Choose one briefing with a fixed length, limit it to about five subjects, and read or listen to it at the same time each day. Five to ten stories, or five…
+- [What is news anxiety, and how can you enjoy the news again?](https://insnaps.app/blog/news-anxiety/): News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects…
+- [Where can you find interesting news every day?](https://insnaps.app/blog/interesting-news-every-day/): Look in the topic sections, not on the front page: science, space, health, environment and your own town. Choose three topics and read ten headlines from…
+- [How to keep up with current events](https://insnaps.app/blog/how-to-keep-up-with-current-events/): Read the news for ten minutes at a fixed time each weekday, and add one longer read at the weekend. Use one source for daily news, one for your town and…
+- [Doomscrolling Alternative App: What to Open Instead](https://insnaps.app/answers/doomscrolling-alternative-app/): What doomscrolling is, and what to do instead: a news app with a set limit, a book, a walk or a radio bulletin. How to use InSnaps for ten stories.
+- [News App Like TikTok: Swipe Cards, Not Clips](https://insnaps.app/answers/news-app-like-tiktok/): Want an app like TikTok but for news? InSnaps shows one story per screen: a photo, a few lines and a voice, plus some news videos. Free plan.
+- [Daily News Summary App: The Day in 5 Minutes](https://insnaps.app/answers/daily-news-summary-app/): How to get a summary of the news every day: 30 short stories take about four minutes to read. What InSnaps sends you, when it comes and what is free.
+
+## Choose a news app
+
+What to look for, what is free and what it costs to remove the ads.
+
+- [Best News App for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/): Swipe cards instead of walls of text: a photo, a few lines, the publisher's name. Pulse reads them aloud. 32 topics, your town, free plan, no account.
+- [Best News App for Students: Short, Free, Read Aloud](https://insnaps.app/answers/news-app-for-students/): A free news app for students: short cards, 32 subjects to switch on or off, stories read aloud, and a 10-minute plan to keep up with current events.
+- [News Aggregator App: Many Sources in One Feed](https://insnaps.app/answers/news-aggregator-app/): A news aggregator puts many publishers in one feed. InSnaps adds your own town, names every source and links to the original. Free on iPhone, Mac, Android.
+- [Unbiased News App: See Who Reports It, and Choose](https://insnaps.app/answers/unbiased-news-app/): No news app is free of bias. InSnaps names the publisher on every card, tells you who runs it, and lets you see more or less of each. How to use it.
+- [News App Without Ads: Your Options and Costs](https://insnaps.app/answers/news-app-without-ads/): InSnaps Pro is an ad-free news app for local and world news: $2.99 a month, $24.99 a year or once $149.99. The first week is free on monthly and yearly.
+- [News App Without a Subscription: What Is Free](https://insnaps.app/answers/news-app-without-subscription/): You can use InSnaps without a subscription: the full feed, local and world, costs $0 with ads. What is free each day, and what to do at a paywall.
+- [How to Read the News for Free: 7 Legal Ways](https://insnaps.app/answers/read-news-for-free/): Seven legal ways to read news articles for free: public broadcasters, wire services, your library card, free articles, newsletters, and a free news app.
 - [What is a personalized news app? How to check yours](https://insnaps.app/blog/is-your-news-app-personalised/): A personalized news app changes which stories you see, or their order, to suit you. It can use choices you make, such as your town and topics, or guess…
-- [How to listen to the news online for free: 5 ways](https://insnaps.app/blog/listening-to-the-news/): You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin, a podcast or your…
-- [What is a news desert? Meaning, causes and what to do](https://insnaps.app/blog/news-deserts-what-to-do/): A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University’s Medill School counted 234…
+
+## Switch from another news app
+
+For readers who want to leave an app they use now.
+
+- [Apple News Alternative: Android, Europe and Free](https://insnaps.app/answers/apple-news-alternative/): InSnaps is an alternative to Apple News for Android and for countries without Apple News: your town and the world in one feed, on a free plan.
+- [Ground News Cost, and an Alternative With a Free Plan](https://insnaps.app/answers/ground-news-alternative-cheaper/): InSnaps has local and world news in one feed of swipe cards, and shows many outlets on each topic. Free plan $0. Prices and features side by side.
+- [NewsBreak Alternative Outside the US](https://insnaps.app/answers/newsbreak-alternative-outside-us/): NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, for towns in many countries. Free plan available.
+- [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/): Want your own town and the world, not only India? InSnaps has swipe cards, a slider for the mix, and Pulse, which reads the news aloud. Free plan.
+
+## How the news works
+
+Local news, outlets and formats, explained. Useful with or without an app.
+
+- [Local News by Town: 61 Towns Counted in 18 Countries](https://insnaps.app/answers/local-news-by-town/): How many local news stories does a town get in a week? We counted 61 towns in 18 countries on 30 December 2026. See every town and download the data.
+- [Local, national and world news: what is the difference?](https://insnaps.app/blog/local-national-world-news-difference/): Local news is about one town or area, national news is about a whole country, and world news is about other countries or many countries at once. The same…
 - [What is local news? Definition, examples and how to find it](https://insnaps.app/blog/what-counts-as-local-news/): Local news is reporting about events and decisions that mainly affect people in one area, such as a town, city or county. Typical examples are council…
+- [What is a news desert? Meaning, causes and what to do](https://insnaps.app/blog/news-deserts-what-to-do/): A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University’s Medill School counted 234…
+- [What Is the Best Way to Get Local and World News in One Place?](https://insnaps.app/blog/local-and-world-news-in-one-place/): Use one source in which you can name your own town and that also carries world news, such as InSnaps, our app. If you prefer two, pair one local outlet…
+- [How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing](https://insnaps.app/blog/compare-how-outlets-cover-a-story/): Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted…
+- [How Do You Follow One News Story Across Many Outlets? A Simple System That Works](https://insnaps.app/blog/follow-a-news-story-across-outlets/): Name the story with a few stable keywords, then put every outlet’s coverage of it in one place: a topic you follow in a news app, a news alert, or an RSS…
+- [How Do You Share a Whole News Topic Instead of One Link? Ways That Stay Up to Date](https://insnaps.app/blog/share-a-news-topic-not-a-link/): Send something that updates, not a single article: a topic page, a live page, a shared reading list, or an RSS or alert feed for the subject. A single…
+- [How to listen to the news online for free: 5 ways](https://insnaps.app/blog/listening-to-the-news/): You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin, a podcast or your…
+
+## World events
+
+Wars and conflicts today, with sources.
+
+- [Is World War 3 happening?](https://insnaps.app/blog/is-world-war-3-happening/): No. On 30 December 2026 there is no world war: the large military powers are not all fighting each other in one war. But in 2025 there were more armed…
+- [How Do You Track an Ongoing War or Conflict Reliably? Sources, Estimates and a Routine](https://insnaps.app/blog/track-a-war-or-conflict-reliably/): Use two kinds of sources together: conflict trackers (such as UCDP, ACLED, ReliefWeb and CrisisWatch) for the overall picture, and news reports from…
 
 ## Original reporting
 
@@ -66,35 +126,6 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [Sarvam took the government's compute and gave the weights away](https://insnaps.app/news/sarvam-ai-sovereign-stack/) [about: Sarvam AI]: Sarvam AI reached a $1.5 billion valuation in June 2026 on a $234 million Series B led by HCLTech, four months after open-sourcing two foundation models…
 - [Snitch was an online brand. Its growth now comes from shops](https://insnaps.app/news/snitch-offline-profit/) [about: Snitch]: Snitch reported FY26 revenue up about 80% to roughly Rs 900 crore and its first profitable year, with offline stores growing at about 75% year on year and…
 - [Wispr spent three years on a wristband that read silent speech. The test harness became a $2 billion company](https://insnaps.app/news/wispr-flow-voice-pivot/) [about: Wispr]: Wispr raised $280 million at a $2 billion valuation on 17 August 2026 for a dictation app that began life as scaffolding for the neural wristband it spent…
-
-## Answers
-
-- [Apple News Alternative: Android, Europe and Free](https://insnaps.app/answers/apple-news-alternative/)
-- [Best News App for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/)
-- [Daily News Summary App: The Day in 5 Minutes](https://insnaps.app/answers/daily-news-summary-app/)
-- [Doomscrolling Alternative App: What to Open Instead](https://insnaps.app/answers/doomscrolling-alternative-app/)
-- [European News App: Europe News in English and Local](https://insnaps.app/answers/european-news-app/)
-- [Ground News Alternative With a Free Plan](https://insnaps.app/answers/ground-news-alternative-cheaper/)
-- [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/)
-- [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
-- [Local News Near Me: What Is Happening in Your Area](https://insnaps.app/answers/local-news-near-me/)
-- [News Aggregator App: Many Sources in One Feed](https://insnaps.app/answers/news-aggregator-app/)
-- [News App for Canada: Your City and the World](https://insnaps.app/answers/news-app-canada/)
-- [News App for iPhone, iPad and Mac](https://insnaps.app/answers/news-app-for-iphone/)
-- [Best News App for Students: Short, Free, Read Aloud](https://insnaps.app/answers/news-app-for-students/)
-- [News App Like TikTok: Swipe Cards, Not Clips](https://insnaps.app/answers/news-app-like-tiktok/)
-- [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
-- [News App for the UK: Your Town and the World](https://insnaps.app/answers/news-app-uk/)
-- [War News App With a Conflict Map](https://insnaps.app/answers/news-app-with-conflict-map/)
-- [News App Without Ads: Your Options and Costs](https://insnaps.app/answers/news-app-without-ads/)
-- [News App Without a Subscription: What Is Free](https://insnaps.app/answers/news-app-without-subscription/)
-- [News App That Reads Headlines Aloud](https://insnaps.app/answers/news-app-you-can-listen-to/)
-- [NewsBreak Alternative Outside the US](https://insnaps.app/answers/newsbreak-alternative-outside-us/)
-- [How to Read the News for Free: 7 Legal Ways](https://insnaps.app/answers/read-news-for-free/)
-- [Short News App in English: World and Local](https://insnaps.app/answers/short-news-app/)
-- [Unbiased News App: See Who Reports It, and Choose](https://insnaps.app/answers/unbiased-news-app/)
-- [US News App: Your Town, the Nation, the World](https://insnaps.app/answers/us-news-app/)
-- [World News App, Free: Every Country, Plus Your Town](https://insnaps.app/answers/world-news-app/)
 
 ## Conflict tracker
 

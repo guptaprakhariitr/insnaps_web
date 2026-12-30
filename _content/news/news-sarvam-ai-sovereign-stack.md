@@ -73,7 +73,7 @@ Both February models are **Mixture-of-Experts**, which is the pragmatic choice w
 
 Around the models sits a product surface aimed at deployment rather than benchmarks: **Saaras V3** for speech-to-text across Indian languages, **Sarvam Vision** for document understanding and OCR, a consumer app called **Indus** built on the 105B model, a startup programme handing out API credits, and — announced for May 2026 — a pair of AI glasses called **Sarvam Kaze**. There is also a **UIDAI** collaboration from March 2025 on voice interaction for Aadhaar services.
 
-The hardware is the odd one out. Everything else follows from "we have models and Indian-language data, sell access to them." Consumer eyewear is a different company.
+The hardware is the odd one out. Everything else follows from "we have models and Indian-language data, sell access to them." Consumer eyewear is a different company. Wispr went the other way, [from a wristband to dictation software](/news/wispr-flow-voice-pivot/).
 
 ## The thing that makes this interesting
 
@@ -89,7 +89,7 @@ The open question is whether "best model for Indian languages" is a defensible p
 
 **Usage is self-reported; revenue is not disclosed at all.** Sarvam does publish volume: it says its conversational platform handles **more than 2 million interactions a day** and its inference platform serves **over 10 million API calls a day**. Those are the company's own numbers, with no methodology attached — an "interaction" is whatever Sarvam counts as one. What is genuinely absent is money: no revenue, no paying-customer count, no headcount. A $1.5 billion valuation four months after two open-weight releases is priced on a national position, not on published financials.
 
-**Benchmark claims are not independently settled.** Sarvam's own evaluations of its models against comparable open models are the company's; we have not reproduced them, and Indic-language benchmarking is contested enough that leaderboard placement should be treated as a claim rather than a fact.
+**Benchmark claims are not independently settled.** Sarvam's own evaluations of its models against comparable open models are the company's; we have not reproduced them, and Indic-language benchmarking is contested enough that leaderboard placement should be treated as a claim rather than a fact. Medical AI has the same problem: see [what CARPL's own clearance proves](/news/carpl-ai-audit/).
 
 **The Series B is a first close.** Sarvam announced the round as $300 million and disclosed $234 million as the first close; the balance had not been confirmed as closed at the time of writing.
 
@@ -97,7 +97,7 @@ The open question is whether "best model for Indian languages" is a defensible p
 
 ## Why this is on our desk
 
-Because it is the clearest test case anywhere of a specific proposition: that a country can fund its own foundation models, keep the output open, and still end up with a company worth something.
+Because it is the clearest test case anywhere of a specific proposition: that a country can fund its own foundation models, keep the output open, and still end up with a company worth something. The state also has a large part in [Skyroot's road to orbit](/news/skyroot-vikram-orbit/).
 
 ## FAQ
 

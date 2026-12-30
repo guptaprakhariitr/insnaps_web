@@ -88,7 +88,7 @@
   text-transform: uppercase;
   color: var(--fg-muted);
 }
-.blogx-card h2 {
+.blogx-card h3 {
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.08rem;
@@ -176,3 +176,10 @@
   font-size: 0.98rem;
   line-height: 1.6;
 }
+
+/* Jump links to the groups of /blog/, and the groups of /answers/. */
+.blogx-jump { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 24px; }
+.blogx-jump a { color: var(--fg-secondary); font-size: 0.95rem; text-underline-offset: 4px; padding: 4px 0; }
+.blogx-jump a:hover { color: var(--accent); }
+.blogx-guides { scroll-margin-top: 96px; }
+.blogx-guides .blogx-grid + .qa-list { margin-top: 26px; }

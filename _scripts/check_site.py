@@ -111,6 +111,12 @@ def main():
         if not os.path.isfile(os.path.join(ROOT, required)):
             failures.setdefault(required, []).append(("missing", "required file is missing"))
 
+    # Each answer and blog page belongs to one group; without a group it gets no links.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import groups
+    if groups.main():
+        failures.setdefault("_data/groups.json", []).append(("groups", "a page is in no group or in two"))
+
     counts = {}
     for probs in failures.values():
         for kind, _ in probs:

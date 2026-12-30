@@ -43,7 +43,7 @@ For eight years, Navi was funded by one man. Sachin Bansal put roughly **Rs 3,96
 
 On **19 August 2026** that ended: **Prosus is investing $100 million**, at a valuation reported at about **$1.3 billion**.
 
-The number to hold onto is the one from two years earlier. In 2024 Bansal went looking for external capital at around **$2 billion** and did not close it. This round is roughly **35% below** that. And it lands weeks before Navi files for an IPO at which it reportedly wants **$2 billion** again.
+The number to hold onto is the one from two years earlier. In 2024 Bansal went looking for external capital at around **$2 billion** and did not close it. This round is roughly **35% below** that. Go Zero went the other way, [from Rs 25 crore to Rs 600 crore](/news/go-zero-valuation/). And it lands weeks before Navi files for an IPO at which it reportedly wants **$2 billion** again.
 
 ## What Navi is
 
@@ -96,13 +96,13 @@ Its own rating agency, CARE, attributes the group loss to thin margins at the NB
 
 **UPI is a regulated cost centre.** Fourth place and rising share, zero MDR, and named by the rating agency as a primary driver of losses. The cross-sell thesis has never produced a full profitable year.
 
-**Two shelved IPOs.** Navi filed in 2022 with SEBI approval and shelved it. This is the third attempt, reportedly a Rs 3,000 crore fresh issue with no offer for sale — Bansal selling nothing — targeting a March 2027 listing.
+**Two shelved IPOs.** Navi filed in 2022 with SEBI approval and shelved it. This is the third attempt, reportedly a Rs 3,000 crore fresh issue with no offer for sale — Bansal selling nothing — targeting a March 2027 listing. Snitch is waiting with its own IPO until its [net profit reaches about Rs 100 crore](/news/snitch-offline-profit/).
 
 The closest comparable is **Paytm**: payments funnel plus lending, the same regulatory fragility, and a post-RBI derating that the market will remember when pricing this.
 
 ## What we could not verify
 
-**Prosus's stake and the official post-money.** Prosus's release discloses neither; the $1.3 billion figure is press-sourced. The deal was **still subject to closing conditions and CCI clearance** at announcement, so it has not closed.
+**Prosus's stake and the official post-money.** Prosus's release discloses neither; the $1.3 billion figure is press-sourced. The same is true of [Yulu's reported valuation](/news/yulu-gig-fleet/). The deal was **still subject to closing conditions and CCI clearance** at announcement, so it has not closed.
 
 **FY26 audited group accounts.** The Rs 3,091 crore revenue and Rs 466 crore loss are provisional, company-supplied figures. CARE's last audited column is FY25.
 
@@ -116,7 +116,7 @@ The closest comparable is **Paytm**: payments funnel plus lending, the same regu
 
 Because a founder taking outside money for the first time at two-thirds of his own prior ask is a price signal, and because it arrives with three other things in the same frame: a lender that was stopped by its regulator for charging too much, a payments business that by law cannot earn revenue, and a third run at a listing.
 
-The group has been profitable in exactly one of its last three reporting periods. It is asking public markets for the valuation private markets just declined to pay.
+The group has been profitable in exactly one of its last three reporting periods. It is asking public markets for the valuation private markets just declined to pay. For the opposite case, see [Skyroot's price after its first orbit](/news/skyroot-vikram-orbit/).
 
 ## FAQ
 

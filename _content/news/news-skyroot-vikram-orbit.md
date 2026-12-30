@@ -83,7 +83,7 @@ Set that against the accounts. **FY25 revenue was Rs 32 crore** — up about 10%
 
 And in early August 2026 it was reported to be raising about **$200 million at close to a $2 billion valuation** — roughly 80% up in three months — reportedly by asking investors to submit bids rather than taking pitches. Skyroot has not confirmed this.
 
-A near-doubling of valuation three months after one successful flight is priced on a milestone, not a profit-and-loss account. Forbes India reported that investors had "modelled the failure case," which is a polite way of saying a second-flight failure would re-rate the company hard.
+A near-doubling of valuation three months after one successful flight is priced on a milestone, not a profit-and-loss account. Forbes India reported that investors had "modelled the failure case," which is a polite way of saying a second-flight failure would re-rate the company hard. Navi shows [what a lower price looks like](/news/navi-prosus-markdown/).
 
 ## The comparables nobody wants
 
@@ -93,7 +93,7 @@ Two companies reached further than Skyroot has and did not survive the business.
 
 Skyroot's stated plan is **12 launches a year by the end of 2027**. It has flown once. Rocket Lab took years to reach monthly cadence. Commercial operations do not begin until 2027, with another test flight before then.
 
-There is also a competitor at home with the state behind it: **HAL** has taken over ISRO's SSLV, which addresses the same 300–500 kg domestic government segment. The government is simultaneously Skyroot's enabler, its landlord and, through HAL, its competitor.
+There is also a competitor at home with the state behind it: **HAL** has taken over ISRO's SSLV, which addresses the same 300–500 kg domestic government segment. The government is simultaneously Skyroot's enabler, its landlord and, through HAL, its competitor. Sarvam has its own tie to the state: it [trained its models on public compute](/news/sarvam-ai-sovereign-stack/).
 
 ## What we could not verify
 
@@ -111,7 +111,7 @@ There is also a competitor at home with the state behind it: **HAL** has taken o
 
 ## Why this is on our desk
 
-Because it is the clearest current example of a real technical achievement and an unproven business arriving at the same moment, and of how quickly the second gets read as settled by the first.
+Because it is the clearest current example of a real technical achievement and an unproven business arriving at the same moment, and of how quickly the second gets read as settled by the first. CARPL is a similar case: [an FDA clearance that says nothing about clinical results](/news/carpl-ai-audit/).
 
 Skyroot is at roughly Rocket Lab's 2018 position, in a market that has since turned out harsher than 2018 assumed. The engineering question has been answered. The one that decides the company — whether enough customers will pay a multiple of rideshare pricing for control — has not.
 

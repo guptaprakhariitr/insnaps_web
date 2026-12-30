@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from store_links import app_store_url, play_url, smart_banner, NAV_CTA, STORE_JS  # noqa: E402
 BLOG_DIR = "blog"
 YEAR = datetime.now().year
-APP_NAME = "InSnaps : Swipe & Share Global News"
+APP_NAME = "InSnaps"
 NAV_WORDMARK = "InSnaps"
 
 RSS_FEEDS = {
@@ -147,7 +147,7 @@ def generate_blog_post(slug, config, articles):
   <title>{esc(config['seo_title'])}</title>
   <meta name="description" content="{esc(config['description'])}">
   <meta name="keywords" content="{esc(config['keywords'])}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
   <link rel="canonical" href="{SITE_URL}/blog/{slug}/">
   <link rel="icon" type="image/png" href="/logo.png">
   {smart_banner('/blog/' + slug + '/')}
@@ -179,12 +179,11 @@ def generate_blog_post(slug, config, articles):
       "@type": "Organization",
       "@id": "{SITE_URL}/#organization",
       "name": "InSnaps",
-      "alternateName": "{APP_NAME}",
+      "alternateName": "InSnaps: Local & World News",
       "url": "{SITE_URL}",
       "logo": {{"@type": "ImageObject", "url": "{SITE_URL}/logo.png"}},
       "sameAs": [
         "https://x.com/BuildWtPrakhar",
-        "https://www.instagram.com/insnapsofficial",
         "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
         "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"
       ]

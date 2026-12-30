@@ -43,6 +43,9 @@ BUZZ_DIR = os.environ.get("BUZZ_CONTENT_DIR", DEFAULT_BUZZ)
 
 # ───────────────────────── frontmatter ─────────────────────────
 
+import groups  # noqa: E402  page groups: _data/groups.json
+
+
 def parse_frontmatter(text):
     """Minimal YAML frontmatter: flat `key: value` pairs only."""
     meta = {}
@@ -291,9 +294,9 @@ THEME_SCRIPT = """  <script>
 """ + "  " + STORE_JS + "\n"
 
 
-def related_html(paths, labels):
-    """Links to related pages. An answer page had 2 links from the rest of the site, so Google saw it as unimportant."""
-    rows = ['<li><a href="%s">%s</a></li>' % (p, html.escape(labels[p], quote=False)) for p in paths if p in labels]
+def related_html(items):
+    """Links to related pages: (path, title). Shared by the answers and the blog posts."""
+    rows = ['<li><a href="%s">%s</a></li>' % (p, html.escape(t, quote=False)) for p, t in items]
     return ('<nav class="ans-related" aria-label="Related pages"><h2>Read next</h2><ul>%s</ul></nav>' % "".join(rows)) if rows else ""
 
 
@@ -373,7 +376,6 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
         "logo": {"@type": "ImageObject", "url": SITE_URL + "/logo.png"},
         "sameAs": [
             "https://x.com/BuildWtPrakhar",
-            "https://www.instagram.com/insnapsofficial",
             "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
             "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree",
         ],
@@ -445,8 +447,8 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
       <p class="ans-meta">Updated {updated_h} · {app}</p>
       {body}
       <aside class="ans-cta">
-        <h2>Try it on your own town</h2>
-        <p>Type any place on earth on the homepage and watch the feed fill in — then get the app for the parts the web cannot do.</p>
+        <h2>What InSnaps is</h2>
+        <p>{explain} <a href="/answers/what-is-insnaps/">More about InSnaps</a></p>
         <div class="ans-cta-row">
           <a class="btn-primary" href="/">Try the town demo</a>
           <a class="btn-secondary" href="{apple}" target="_blank" rel="noopener" data-slot="cta">App Store</a>
@@ -476,6 +478,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
            updated_h=e(updated[:10]), body=body_html, related=meta.get("related_html", ""),
            apple=app_store_url("answer", "cta"), play=play_url("answer", "cta"),
            banner=smart_banner("/answers/%s/" % slug),
+           explain=html.escape(groups.EXPLAIN, quote=False),
            year=datetime.now(timezone.utc).year, theme=THEME_SCRIPT)
 
 
@@ -511,7 +514,11 @@ def qa_list_html(pages, heading_level=2):
 
 def index_html(pages, updated):
     e = lambda s: html.escape(str(s), quote=True)
-    cards = qa_list_html(pages)
+    by = {"/answers/%s/" % p["slug"]: p for p in pages}
+    secs = [(g, [by[x] for x in g["pages"] if x in by]) for g in groups.groups()]
+    cards = "\n".join(
+        '      <section class="qa-group" id="%s">\n        <h2>%s</h2>\n        <p>%s</p>\n        <div class="qa-list">\n%s\n        </div>\n      </section>'
+        % (g["id"], e(g["title"]), e(g["intro"]), qa_list_html(ps, 3)) for g, ps in secs if ps)
     ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -561,9 +568,7 @@ def index_html(pages, updated):
       <span class="qa-kicker">Answers</span>
       <h1>Questions, answered straight.</h1>
       <p class="ans-index-lede">The questions people actually type, each with sources, clear steps and examples. {n} answers, updated {updated_h}.</p>
-      <div class="qa-list">
 {cards}
-      </div>
       <p class="qa-more">Looking for the longer write-ups? <a href="/blog/">Read the guides &rarr;</a></p>
     </div>
   </main>
@@ -615,22 +620,6 @@ def main():
         print("  no answer markdown — nothing to render")
         return 0
 
-    # Titles for the "Read next" links: all answer pages, then the blog posts of the last build.
-    labels, order = {}, []
-    for name in files:
-        m, _ = parse_frontmatter(open(os.path.join(VENDOR_DIR, name), encoding="utf-8").read())
-        if m.get("slug"):
-            order.append("/answers/%s/" % m["slug"])
-            labels[order[-1]] = m.get("title") or m["slug"]
-    try:
-        d = json.load(open(os.path.join(ROOT, "_data", "blog-posts.json"), encoding="utf-8"))
-        for p in (d if isinstance(d, list) else d.get("posts", [])):
-            labels["/blog/%s/" % p["slug"]] = p["title"]
-    except (OSError, ValueError, KeyError):
-        pass
-    labels["/conflicts/"] = "Conflict tracker: the world's wars today"
-    labels["/live/"] = "Live news wall: your town and the world"
-
     pages = []
     for name in files:
         raw = open(os.path.join(VENDOR_DIR, name), encoding="utf-8").read()
@@ -643,11 +632,7 @@ def main():
             meta["title"] = h1 or slug.replace("-", " ").title()
         me = "/answers/%s/" % slug
         picks = [x.strip() for x in meta.get("related", "").split(",") if x.strip()]
-        at = order.index(me) if me in order else 0
-        # The titles of "<rival> alternative" pages name a rival, so only such a page links to another one.
-        ring = [o for o in order[at + 1:] + order[:at] if "alternative" in slug or "alternative" not in o]
-        picks += ring[:3]
-        meta["related_html"] = related_html([x for k, x in enumerate(picks) if x != me and x not in picks[:k]][:6], labels)
+        meta["related_html"] = related_html(groups.related(me, picks))
         out_dir = os.path.join(OUT_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:

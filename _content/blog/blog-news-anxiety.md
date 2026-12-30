@@ -2,9 +2,9 @@
 
 _Published 30 December 2026_
 
-**The short answer:** News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects and stop checking in between. InSnaps, our app, lets you choose the subjects. If the worry stays or disturbs your daily life, talk to a doctor.
+**The short answer:** News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects and stop checking in between. If the worry stays or disturbs your daily life, talk to a doctor.
 
-## News anxiety: meaning and limits of the word
+## Is there a medical word for news anxiety?
 
 A related term is "headline stress disorder". The University of Queensland says that it is "not an official clinical diagnosis". It describes "the anxiety, sleep problems, and emotional exhaustion people feel from the constant news cycle" ([UQ, 2026](https://news.uq.edu.au/2026-03-can-watching-news-impact-your-mental-health)).
 
@@ -26,35 +26,30 @@ We found no official number of minutes. Early in the COVID-19 outbreak, the Worl
 
 Try a simple check of your own. Ten minutes after you stop, can you go on with your day? If you want to look again at once, make the next session shorter.
 
-## Seven steps to read the news more calmly
+## How can you read the news more calmly? Seven steps
 
-1. **Set one or two times,** and keep the news out of the bedroom.
+1. **[Set one or two times](/blog/daily-news-briefing-that-is-not-overwhelming/),** and keep the news out of the bedroom.
 2. **Set a limit on the phone.** Screen Time on iPhone and Digital Wellbeing on Android can do it.
 3. **Choose your subjects.** Add one that you enjoy, such as science, food or your town.
 4. **Wait for the full report.** Early reports change.
 5. **Turn a worry into one action.** Vote, give, or call a friend. Then stop.
-6. **Notice compulsive refreshing.** UQ psychologist Michael Noetel advises you to treat it as a warning sign.
+6. **[Notice compulsive refreshing](/answers/doomscrolling-alternative-app/).** UQ psychologist Michael Noetel advises you to treat it as a warning sign.
 7. **Take days off.** You can return without reading what you missed.
 
 An example: Tom, an invented reader, checks war news in bed. He moves his news time to lunch, for 15 minutes. He reads about his town first, then one world story, then one about space. At night his phone stays in the kitchen.
 
-## Where a news app can help
+## How InSnaps helps with this
 
-InSnaps is a news reader and not a treatment. It gives you control over the mix:
+[InSnaps is a news reader](/answers/what-is-insnaps/) that lets you decide which subjects reach you, and each card names its publisher. It is not a treatment.
 
-| | **InSnaps** | **Social media feed** | **TV news channel** |
-|---|---|---|---|
-| Who chooses the subjects | You: 32 topics, each on or off | Mostly the ranking of the feed | The editors |
-| Local or world | A slider from Local to World | Depends on the feed | Depends on the channel |
-| Who reported it | The publisher's name on each card | Not always clear | The channel |
 
-Open **Settings → Feed**. Under **Domains**, Conflicts is off unless you switched it on. Switch off Politics for a while, and switch on two subjects that you like. A big story can still appear under World. Leave **Daily news briefings** off if alerts make you tense. For more habits, read [how to stay informed without doomscrolling](https://insnaps.app/blog/stay-informed-without-doomscrolling/).
+Open **Settings → Feed**. Under **Domains**, Conflicts is off until you switch it on. You can switch off Politics for a while and add two subjects that you like. Move News scope towards Local for more news from your town. World topics can still bring a big story. **Daily news briefings** come only if you turn them on. For more habits, read [how to stay informed without doomscrolling](https://insnaps.app/blog/stay-informed-without-doomscrolling/).
 
-## How to enjoy the news again
+## How do you start to enjoy the news again?
 
 Start with curiosity, not duty. For one week, read only about your town and one subject that you love. Our guide to [interesting news every day](https://insnaps.app/blog/interesting-news-every-day/) has ideas. Then add one world story. When you want the full picture again, use the [weekly plan for current events](https://insnaps.app/blog/how-to-keep-up-with-current-events/).
 
-## When to talk to a doctor
+## When should you talk to a doctor?
 
 The UK's National Health Service says to see a doctor if you struggle to cope with anxiety, fear or panic, or if the things that you try yourself do not help ([NHS](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/anxiety-fear-panic/)).
 

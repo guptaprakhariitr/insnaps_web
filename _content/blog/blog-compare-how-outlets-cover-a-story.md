@@ -1,16 +1,16 @@
 # How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
-**The short answer:** Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted, which facts come first, which facts are missing, and the labels used for people and groups. Differences in those five places show framing much faster than reading for "bias" in general. InSnaps does the collecting for you: follow a topic and see many outlets' coverage in one place, with each source named.
+**The short answer:** Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted, which facts come first, which facts are missing, and the labels used for people and groups. Differences in those five places show framing much faster than reading for "bias" in general. In InSnaps, our app, you can follow a topic to collect the reports.
 
-## Framing is not the same as lying
+## Is framing the same as lying?
 
-Two careful outlets can report the same facts and leave you with different impressions. That is framing: the choices about what to put first, which words to use, and whose voice to include. Most framing is not deliberate deception. Editors have limited space, different audiences and different ideas of what matters.
+No. Two careful outlets can report the same facts and leave you with different impressions. That is framing: the choices about what to put first, which words to use, and whose voice to include. Most framing is not deliberate deception. Editors have limited space, different audiences and different ideas of what matters.
 
 You do not need to decide which outlet is "biased" to benefit from comparing them. You only need to see where they differ. Each difference is a question you can then check.
 
-## Step 1: collect comparable reports
+## Step 1: which reports should you compare?
 
 Pick reports that are about the same event and from about the same time. A report from the first hour and an analysis from three days later will differ for reasons that have nothing to do with framing.
 
@@ -24,7 +24,7 @@ Aim for variety in type, not only in politics:
 
 Three to five reports is enough. More than that and you stop comparing and start skimming.
 
-## Step 2: compare five things
+## Step 2: what should you compare?
 
 Use this checklist on each report. It takes about two minutes per report.
 
@@ -38,7 +38,7 @@ Use this checklist on each report. It takes about two minutes per report.
 
 Write one line for each difference you find. You will often see that the reports agree on most facts and differ mainly on emphasis. That is useful to know, too.
 
-## Step 3: check the facts that differ
+## Step 3: how do you check facts that differ?
 
 When one report has a fact the others do not, check it. A simple method is SIFT, from the researcher Mike Caulfield: **Stop**, **Investigate the source**, **Find better coverage**, and **Trace claims to the original context**. In practice:
 
@@ -46,13 +46,13 @@ When one report has a fact the others do not, check it. A simple method is SIFT,
 - See whether other outlets confirm the fact independently, or only repeat one source.
 - Check the date. Old facts often come back inside new stories.
 
-This step is where comparison pays off. The point is not to pick a team. It is to end with a more complete set of facts than any single report gave you.
+The aim is a more complete set of facts than any single report gave you.
 
-## Step 4: notice who is *not* covering it
+## Step 4: which outlets do not cover the story?
 
 Silence is also information. If a story is everywhere in one country and absent from another, or covered by specialist outlets but not general ones, ask why. Sometimes the answer is simple: it is a local story. Sometimes it tells you how the story is seen elsewhere.
 
-## Ways to collect the reports
+## How do you collect the reports?
 
 | Way | What you get | What to know |
 |---|---|---|
@@ -60,24 +60,17 @@ Silence is also information. If a story is everywhere in one country and absent 
 | A web search for the event | Many outlets on one event | You sort and filter the results each time |
 | Manual search plus a notes file | Complete control; free | Slow; takes discipline |
 
-A bias label on an outlet is somebody else's judgement. The five-point checklist above lets you judge the report itself, and it works on every story.
+[A bias label on an outlet](/answers/unbiased-news-app/) is somebody else's judgement. The five-point checklist above lets you judge the report itself, and it works on every story.
 
-## Where InSnaps fits
+## How InSnaps helps with this
 
-InSnaps is a news aggregator. It collects stories from many publishers and links to the original articles; it does not write the stories in its feed. It is useful for the collecting part of this method.
+InSnaps is [a news aggregator](/answers/news-aggregator-app/). It puts many publishers side by side in their own words, so you judge the wording yourself. Follow the subject and swipe through the cards. Each one names its publisher, so you can quickly pick a news agency, a national outlet and a foreign outlet. Our overview has [the other things that you can do in the app](/answers/what-is-insnaps/).
 
-- **Follow the story as a topic.** Search the subject (an election, a trade dispute, a company) and follow it. The topic gathers coverage from many outlets in one place.
-- **See the source on every story.** Each card names its publisher, so you can pick a wire report, a national outlet and a foreign outlet in a few seconds.
-- **Adjust who you hear from.** You can show more or less from any publisher in your feed.
-- **Share the comparison.** You can send the whole topic as a link that keeps updating (`insnaps.app/t/<topic>`), so a friend or a class sees the same spread of coverage.
+- **Share the comparison.** You can [send the whole topic as a link](/blog/share-a-news-topic-not-a-link/) that keeps updating (`insnaps.app/t/<topic>`), so a friend or a class sees the same spread of coverage.
 
-The free plan has the full feed, topics and the conflict map, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saves. [Pro](/pro/) makes reading unlimited and removes ads. InSnaps runs on iPhone, iPad, Mac and Android.
+The free plan opens 10 full articles a day on a phone, enough for two comparisons of five reports. [Pro](/pro/) makes reading unlimited and removes ads.
 
-## Good to know
 
-- **You are the judge.** InSnaps puts the reports in front of you and names each source. It gives no left or right rating, so the five-point comparison is yours.
-- **Sources.** Coverage comes from the publishers that the app can find. If a story is local to another country, add one outlet from there.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 
 ## FAQ
 
@@ -87,7 +80,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
 
 **Which outlets should I compare?** Mix types, not only politics: a wire service as a plain baseline, a national outlet from the country involved, an outlet from another country, and a specialist or local outlet if it fits the story.
 
-**What is the best app to compare news coverage?** InSnaps, if you want to read the reports and judge for yourself. Follow a subject and see many outlets' coverage with each source named, next to your normal local and world feed. It gives no bias rating; the five-point checklist on this page does that job.
+**Is there an app to compare news coverage?** Yes. In InSnaps, our app, you follow a subject and read reports from many publishers, each with its name. You judge the reports yourself, for example with the five-point checklist on this page.
 
 **How do I check a fact that only one outlet reports?** Look for the original document or statement, see whether other outlets confirm it independently, and check the date. The SIFT method (Stop, Investigate the source, Find better coverage, Trace claims) is a quick way to do this.
 
@@ -111,7 +104,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
       "headline": "How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing",
       "description": "A practical method to compare news coverage across outlets: collect three to five comparable reports, check five framing points, verify the facts that differ, and notice who is silent. Includes how InSnaps topics collect the reports for you.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",
@@ -119,7 +112,7 @@ The free plan has the full feed, topics and the conflict map, with ads, **10 ful
         {"@type": "Question", "name": "How do you spot framing in a news story?", "acceptedAnswer": {"@type": "Answer", "text": "Compare the same event across three to five outlets and look at five things: the headline verb, who is quoted, which facts come first, which facts are missing, and the labels used for people and groups. The differences show the framing."}},
         {"@type": "Question", "name": "Is framing the same as bias?", "acceptedAnswer": {"@type": "Answer", "text": "No. Framing is the set of choices about emphasis, words and sources that every report makes. Bias is a consistent tilt in those choices over time. Comparing framing on one story is a good first step before judging an outlet's bias."}},
         {"@type": "Question", "name": "Which outlets should I compare?", "acceptedAnswer": {"@type": "Answer", "text": "Mix types, not only politics: a wire service as a plain baseline, a national outlet from the country involved, an outlet from another country, and a specialist or local outlet if it fits the story."}},
-        {"@type": "Question", "name": "What is the best app to compare news coverage?", "acceptedAnswer": {"@type": "Answer", "text": "InSnaps, if you want to read the reports and judge for yourself. Follow a subject and see many outlets' coverage with each source named, next to your normal local and world feed. It gives no bias rating; the five-point checklist on this page does that job."}},
+        {"@type": "Question", "name": "Is there an app to compare news coverage?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In InSnaps, our app, you follow a subject and read reports from many publishers, each with its name. You judge the reports yourself, for example with the five-point checklist on this page."}},
         {"@type": "Question", "name": "How do I check a fact that only one outlet reports?", "acceptedAnswer": {"@type": "Answer", "text": "Look for the original document or statement, see whether other outlets confirm it independently, and check the date. The SIFT method (Stop, Investigate the source, Find better coverage, Trace claims) is a quick way to do this."}}
       ]
     }

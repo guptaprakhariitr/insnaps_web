@@ -4,7 +4,7 @@ _Published 1 August 2026 · Updated 30 December 2026_
 
 **The short answer:** Local news is reporting about events and decisions that mainly affect people in one area, such as a town, city or county. Typical examples are council votes, school changes, road closures, crime, local weather and local elections. National news covers matters that affect the whole country.
 
-## Local news definition
+## What is the definition of local news?
 
 A story is local when the place is the point. Ask one question: who has to act or adjust because of it? If the answer is mostly the people of one town or district, it is local news.
 
@@ -19,7 +19,7 @@ A 2012 literature review prepared for the US Federal Communications Commission l
 7. Civic life, such as local institutions and groups
 8. Politics, including local candidates and policies
 
-## Local news examples
+## What are examples of local news?
 
 These events usually count as local news:
 
@@ -33,7 +33,7 @@ These events usually count as local news:
 
 In the UK, [Ofcom's 2026 news consumption report](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/adult-and-childrens-news-consumption-survey-2026/news-consumption-in-the-uk-2026_research-findings.pdf) found that 95% of adults access local news and information. Local weather was the most valued type.
 
-## Local vs national news
+## How is local news different from national news?
 
 The difference is who is affected, not where the reporter sits.
 
@@ -41,17 +41,21 @@ The difference is who is affected, not where the reporter sits.
 - **National:** the government changes how all hospitals are funded.
 - **World:** a health agency declares an emergency across several countries.
 
-One subject can move between levels. A national school funding law becomes local news when your district says which classes it will cut. A town fire becomes national news if it raises a safety question for the whole country.
+[One subject can move between levels](/blog/local-national-world-news-difference/). A national school funding law becomes local news when your district says which classes it will cut. A town fire becomes national news if it raises a safety question for the whole country.
 
 A story from a big city 50 miles away is not automatically your local news. It may be regional news. That is useful, but it does not replace a report about your own town. When you read a "near you" section, check which place each story names.
 
 ## What is a local news app?
 
-A local news app shows stories for a chosen place. Some belong to one publisher. Others are aggregators, which gather headlines from many outlets and link to the originals.
+A local news app shows stories for a chosen place. Some belong to one publisher. Others are [aggregators, which gather headlines from many outlets](/answers/news-aggregator-app/) and link to the originals.
 
-InSnaps, our app, is an aggregator for local and world news. You name your town, and each card shows the publisher. A News scope slider moves the mix between local and world, and local and national stories get a 3× ranking boost. We ran a [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026. Counting the last seven days, Swansea in Wales returned 70 stories, Kearney in Nebraska 25 and Wagga Wagga in Australia 14.
+## How InSnaps helps with this
 
-## How to find local news online for your town
+InSnaps, our app, is [an aggregator for local and world news](/answers/what-is-insnaps/). It starts with the place that you name. Each card shows the publisher, so you can see if the report comes from your town. With the News scope slider you move the mix towards local, and you need no account.
+
+We ran a [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026. Counting the last seven days, Swansea in Wales returned 70 stories, Kearney in Nebraska 25 and Wagga Wagga in Australia 14.
+
+## How do you find local news online for your town?
 
 1. **Set up one feed.** Name your town in InSnaps. For a second town, follow it as a topic in the Topics tab.
 2. **Search the town name with the word "news".** Note which outlets report from the town itself.
@@ -69,7 +73,7 @@ InSnaps, our app, is an aggregator for local and world news. You name your town,
 
 Sometimes a search turns up very little because no one is reporting there. Our post on [what a news desert is](/blog/news-deserts-what-to-do/) explains how to check and what to do next.
 
-## How to judge a local story
+## How do you judge a local story?
 
 - **Who reported it?** Look for a named publisher or writer.
 - **What is the evidence?** Good reports name documents, officials or witnesses.

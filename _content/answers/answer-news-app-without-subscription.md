@@ -9,9 +9,9 @@ related: /answers/news-app-without-ads/, /answers/short-news-app/
 
 # Is there a news app without a subscription?
 
-**The short answer:** Yes, InSnaps (insnaps.app, our app) works without a subscription. The full feed with world news and the news of your own town costs $0, with ads. Each day you can open 10 full articles on a phone and hear 10 narrated stories. You can swipe through headlines and short texts without a daily limit. A few publishers ask for a subscription on their own sites, and no app can change that.
+**The short answer:** Yes, InSnaps (insnaps.app, our app) works without a subscription and without an account. You swipe through as many news cards as you like, about your own town and the world, each with its publisher's name. The price is $0, with ads. Each day you can also open 10 full articles on a phone and hear 10 stories read aloud.
 
-## What you get for $0
+## What do you get for $0?
 
 | | **InSnaps, free plan** |
 |---|---|
@@ -24,27 +24,35 @@ related: /answers/news-app-without-ads/, /answers/short-news-app/
 | Saved articles | 10 |
 | Ads | Yes: banners, ad cards between the news cards, and now and then a full-screen ad when you open the app |
 
-You choose a subscription only if you want more: InSnaps Pro removes the ads and the daily limits. If you do not want a subscription at all, there is also a lifetime price, paid once ($149.99 in the US).
+You choose a subscription only if you want more: InSnaps Pro [removes the ads](/answers/news-app-without-ads/) and the daily limits. If you do not want a subscription at all, there is also a lifetime price, paid once ($149.99 in the US).
 
-## Most people do not pay for online news
+## How does it compare with other free news?
 
-You are not alone. In 20 richer countries, **17% of people paid for online news** in 2026, and in the UK it was 10% ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). So a free way to stay informed is the normal case and not the exception.
+| | **InSnaps, free plan** | **A newspaper site with a paywall** | **Social media** |
+|---|---|---|---|
+| Free to read | All cards, and 10 full articles a day on a phone | A few articles, then a subscription | All posts |
+| Publishers | Many, named on each card | One | Mixed with posts of people |
+| Your town and the world | One feed, a slider sets the mix | The area of the paper | By chance |
+| Account | Not needed | Often needed | Usually needed |
+| Paid with | Ads | Money, often ads too | Ads |
 
-## What about paywalls?
+## Do most people pay for online news?
 
-InSnaps shows the headline, the publisher and a short text of each story. When you tap a card, the article opens on the site of its publisher. Most sites let you read it. A few ask you to subscribe first.
+No. In 20 richer countries, **17% of people paid for online news** in 2026, and in the UK it was 10% ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary)). So [a free way to stay informed](/answers/read-news-for-free/) is the normal case and not the exception.
+
+## What can you do at a paywall?
+
+InSnaps shows [the headline, the publisher and a short text of each story](/answers/what-is-insnaps/). When you tap a card, the article opens on the site of its publisher. Most sites let you read it. A few ask you to subscribe first.
 
 When you meet a paywall:
 
-1. **Search for the topic in InSnaps.** Big stories are reported by many publishers, and other reports are often free to read.
+1. **Search for the topic in InSnaps.** Big stories are [reported by many publishers](/answers/news-aggregator-app/), and other reports are often free to read.
 2. **Look for a public broadcaster or a news agency** in the list. They usually have no paywall.
-3. **Pay for the one outlet that you read most,** if you can. Reporting costs money, and local papers need it most.
+3. **Pay for the one outlet that you read most,** if you can. Reporting costs money, and [local papers need it most](/blog/news-deserts-what-to-do/).
 
-InSnaps does not get around paywalls.
+## How do the limits and the free trial work?
 
-## Good to know
-
-- **Two uses of the 10 articles.** The limit counts full articles that you open, not cards that you swipe. If you read the cards and open only what matters to you, 10 a day go a long way.
+- **10 full articles a day.** The limit counts full articles that you open, not cards that you swipe. If you read the cards and open only what matters to you, 10 a day go a long way. An example is [a student's ten minutes a day](/answers/news-app-for-students/).
 - **Free trial.** The monthly and yearly Pro plans start with one week free for eligible new subscribers. The app shows the price before you confirm.
 - **Devices.** iPhone, iPad, Mac and Android.
 

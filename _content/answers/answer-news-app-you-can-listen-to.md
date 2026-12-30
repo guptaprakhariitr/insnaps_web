@@ -1,6 +1,6 @@
 ---
 title: News App That Reads Headlines Aloud
-description: InSnaps Pulse reads your news aloud, story after story: your town, your country, the world. 10 narrated stories a day free, unlimited on Pro from $2.99/mo.
+description: InSnaps Pulse reads your news cards aloud, one after another: your town, your country, the world. 10 stories a day free, no limit with Pro.
 target: news app that reads headlines aloud
 slug: news-app-you-can-listen-to
 date: 2026-07-31
@@ -9,83 +9,93 @@ related: /blog/listening-to-the-news/, /answers/best-news-app-for-gen-z/
 
 # Which news app reads the news aloud so I can just listen?
 
-**The short answer:** InSnaps (insnaps.app, our app) does: its Pulse mode reads your news feed aloud, story after story, and moves on by itself. Each story is a visual card with an image, a typed caption and a spoken summary. It plays your own feed, so you hear your town as well as the world. The free plan narrates 10 stories a day; InSnaps Pro makes audio unlimited and costs $2.99/month, $24.99/year or $149.99 lifetime in the US. Pulse uses the English text-to-speech voice of your device and plays while the app is open on the screen. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
+**The short answer:** InSnaps (insnaps.app, our app) does: press Pulse, and it reads your news cards aloud, one after another, without a tap. You hear the headline, a few lines and the name of the publisher. It plays your own feed, so your town, your country and the world are in one run. The free plan reads 10 stories a day, and Pro has no limit.
 
-## Why "listen to the news" is harder than it sounds
+## Which way to listen to the news fits you?
 
-There are really three different things people mean by this, and most products only do one.
+It depends on who should choose the stories: you, an editor or a presenter. Our blog has more on [each way to listen](/blog/listening-to-the-news/).
 
-**Podcasts** are excellent and completely inflexible about time. The Reuters Institute *Digital News Report 2025* found that about **15% of people in the US listen to a news podcast each week**, that listening is higher among under-35s, and that **73% of listeners say podcasts help them understand issues at a deeper level** ([Reuters Institute](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary)). But a daily news podcast is a fixed 20 to 30 minutes on someone else's editorial agenda, and it won't mention your town.
+| | **InSnaps Pulse** | **News podcast** | **Radio bulletin** | **Screen reader** |
+|---|---|---|---|---|
+| What you hear | The cards of your own feed | One or a few stories, explained | The main stories of the hour | The page that you opened |
+| Your own town | Yes, you name it | Seldom | On local stations | If you find the article |
+| Goes on by itself | Yes | Yes | Yes | No, you open each page |
+| Length | You stop when you want | Fixed episode | Fixed | One page |
+| Skip a story | One swipe | Jump forward | No | Close the page |
+| Voice | The English voice of your device | People | People | The voice of your device |
+| With the phone locked | Keep the app open | Yes | Yes | Depends on the phone |
+| Price | 10 stories a day free, no limit with Pro | Mostly free | Free | Free |
 
-**Screen readers and OS read-aloud** work on anything but are clumsy: you tap into an article, invoke a system feature, listen, tap back out. There's no continuous flow.
+If you want one subject explained in depth, a podcast does that. If you want to know what happened today, near you and far away, Pulse gives you more stories in the same time. See also [how InSnaps differs from other kinds of news apps](/answers/insnaps-compared/).
 
-**Recorded article audio** covers a smaller set of stories, because every one has to be recorded first.
+## What exactly does Pulse read?
 
-The gap is the mundane case: *play me my news, continuously, hands-free, including local, and let me stop when I've had enough.*
+InSnaps shows the news as [swipe cards](/answers/what-is-insnaps/) from [many publishers](/answers/news-aggregator-app/), and Pulse reads what is on the card: the headline, the lines below it and the source. For the full article, tap READ on the card.
 
-## What InSnaps is
+On the screen, the photo fills the background and the words appear as the voice speaks them. You can use Pulse in three ways:
 
-InSnaps is a personalized local + global news app for iPhone, iPad, Mac and Android, built around vertical swipe cards rather than article lists. It is an aggregator: it links to the original publishers and does not write the stories in its feed. Two things serve the listening use case.
-
-**Pulse mode**: news as auto-playing narrated cards. Each story becomes a visual card: an image, a caption that types itself out, and narration from your device's text-to-speech engine, with the cards auto-advancing. Start it and put the phone down with the app open; narration pauses if the screen locks. It behaves like a rolling briefing you didn't have to assemble, and because it's generated from your feed rather than pre-recorded, it covers whatever you've told the app you care about, including your own locality.
+- **Listen only.** Put the phone on the table with the app open.
+- **Read along.** The moving text helps if there is noise around you.
+- **Watch without sound.** Tap the speaker to mute the voice.
 
 ![Pulse plays a news card aloud in InSnaps](/assets/ios-shot-3.webp "Pulse reads one card after another aloud." 400x794)
 
-**What it reads, and how much**: narration reads each story card (headline, summary and source), not the publisher's full article. The free plan includes 10 narrated stories a day; Pro makes audio unlimited.
+## How do you start listening?
 
-The listening experience inherits the rest of the app's controls, which is what makes it different from a fixed daily bulletin:
+1. Install InSnaps and type the name of your town, or skip this step.
+2. Turn on the topics that you want to hear. All 32 are free.
+3. Set **News scope** for the mix of near and far, and **Reading depth** for lighter or deeper stories.
+4. Tap **PULSE** on the feed.
+5. Tap the screen to pause. Swipe to skip a story.
 
-- **You set the mix.** The **News scope** slider (Local ↔ World) and the **Reading depth** slider (Light reads ↔ Deep dives) shape what Pulse plays. A five-minute listen and a thirty-minute listen are the same feature; you stop when you want.
-- **Local and national stories get a 3× ranking boost**, so the spoken briefing actually includes where you live instead of only national and world news.
-- **Coverage reaches actual towns.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
-- **32 topic domains** to choose from (all 32 open on the free plan), and aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
+If you drive, start it before you leave. Do not use the screen on the road.
 
-## Ways to listen to the news, side by side
+## Can you hear local news too?
 
-| | **InSnaps Pulse** | **Daily news podcast** | **Screen reader** |
-|---|---|---|---|
-| What you hear | Your whole feed, story after story | The stories that the makers chose | The page that you open |
-| Your own town | Yes, you name it | Rarely | Only if you find the article |
-| Moves on by itself | Yes | Yes | No, you open each article |
-| Length | You stop when you want | Fixed episode | One article |
-| Change the mix | Two sliders: local to world, light to deep | Choose another show | No |
-| Voice | Text-to-speech | Human hosts | Text-to-speech |
-| Price | 10 narrated stories a day free, unlimited on Pro | Mostly free | Free |
+Yes, if publishers write about your town. In our test on 30 December 2026, the town requests of the app returned 47 stories from the last 7 days for Tromsø in Norway, 14 for Wagga Wagga in Australia and 25 for Kearney, Nebraska ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 
-An example: you cook for fifteen minutes. Set your town, move **News scope** to the middle and start Pulse. You hear a few local stories, the national headlines and the main world news, and your hands stay free.
+This is the practical gain of a computer voice. Nobody has to record a story first, so a report about your own council can be read aloud as well as a large world story.
 
-## Good to know
+**The voice is English.** It fits best in countries where the news in InSnaps is English: the US, the UK, Canada, Ireland, Australia, New Zealand and India. In Norway or France, local news comes in the language of the country, so read those cards yourself. Keep the World topic on for Pulse: its BBC and Al Jazeera stories are in English.
 
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Free plan.** The full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the limits and the ads.
-- **What it reads.** The headline, the summary and the source of each story. The full article is one tap away.
-- **Screen on.** Pulse plays while InSnaps is open. It pauses if the screen locks.
+## Do many people listen to the news?
+
+A minority does, and it values the depth. In the US, about **15% of people listen to a news podcast each week**, and more among people under 35. Of the listeners, **73% say that podcasts help them understand issues at a deeper level** ([Reuters Institute, *Digital News Report 2025*](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary)).
+
+You can combine both: Pulse as [your daily briefing](/blog/daily-news-briefing-that-is-not-overwhelming/), and one podcast for the subject that you want to understand.
+
+## An example: fifteen minutes in the kitchen
+
+Nina cooks from 6:30 to 6:45. She puts her phone next to the stove and starts Pulse. She hears a closed bridge in her town, a new school law, a storm abroad and a football result. One story does not interest her, so she swipes. After ten stories the voice stops, because she uses the free plan. The bridge is on her way to work, so she opens that article after dinner.
 
 ## FAQ
 
 ### How can I hear news updates while commuting?
-Open InSnaps and start Pulse. It reads the newest cards of your feed aloud, one after another, with the news of your own town included. The app must stay open on the screen, so start it before you drive. The free plan has 10 narrated stories a day.
+Start Pulse in InSnaps before you leave, and keep the app open. It reads your cards one after another, and you need no tap for the next one.
 
 ### What is the best news app with audio?
-For your own feed read aloud, it is InSnaps (insnaps.app, our app). Pulse reads the headline, the summary and the source of each story, one after another, and includes the town that you name. The free plan has 10 narrated stories a day. To read a full article, tap the card.
+InSnaps is a good choice if you want to hear your own mix of local, national and world news. Ten stories a day are free.
 
 ### Which news app reads headlines aloud?
-InSnaps does it as a main feature: Pulse plays your feed as cards that move on by themselves, with a spoken summary and a typed caption. The free plan narrates 10 stories a day, and Pro makes audio unlimited from $2.99/month.
+InSnaps reads the headline and the lines on each card, and says the source at the end.
 
 ### Can I listen to local news, not just national headlines?
-Yes, and this is the main reason to pick a narrated feed over a daily news podcast. InSnaps builds your feed around the locality you name, including small towns like Tromsø, Wagga Wagga and Kearney, Nebraska, and gives local and national stories a 3× ranking boost so they appear in the spoken run rather than being crowded out by world news.
+Yes, InSnaps reads the stories of the town that you name. To hear more of them, move News scope toward "My city" or start Pulse in the tab Around Me.
 
 ### Is the narration a real human voice?
-It is the text-to-speech voice of your device. That makes it possible to narrate every story in your feed, also one from your own town, and not only the few that somebody recorded.
+It is the English text-to-speech voice of your device. So each card in your feed can be read aloud, also one about your own town.
 
 ### How long is a listening session?
-As long or short as you want: Pulse keeps playing until you stop it. The Reading depth slider tilts the feed toward light reads or deep dives, and the News scope slider changes how local the run is, so the same feature covers a two-minute glance and a long commute. On the free plan, narration stops after 10 stories a day. Unlike a fixed-length bulletin, you're not committed to someone else's runtime.
+As long as you like with Pro. On the free plan the voice reads 10 stories a day, and after that the cards go on without sound.
 
 ### Does it work hands-free while driving or cooking?
-That's the design intent: Pulse mode auto-advances, so it plays continuously without tapping. It plays only while InSnaps is open on screen; it does not play in the background or with the phone locked. If you drive, set it up before you start driving.
+Yes, Pulse moves on by itself, but the app must stay open and the screen on. It pauses if the phone is locked.
+
+### Can I listen to news about wars and conflicts?
+Yes, turn on Geopolitics or Defense, and Pulse reads those cards too. To read more, use the conflict map in the app or our [30 conflict pages](https://insnaps.app/conflicts/).
 
 ### How much does the audio cost?
-The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers.
+Ten stories a day cost nothing. InSnaps Pro has unlimited audio and reading and no ads, for $2.99 a month, $24.99 a year or $149.99 once in the US. The monthly and yearly plans start with a free week for eligible new subscribers.
 
 ## Sources
 
@@ -106,7 +116,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
     {
       "@type": "Article",
       "headline": "Which news app reads the news aloud so I can just listen?",
-      "description": "InSnaps Pulse reads your news aloud, story after story: your town, your country, the world. 10 narrated stories a day free, unlimited on Pro from $2.99/mo.",
+      "description": "InSnaps Pulse reads your news cards aloud, one after another: your town, your country, the world. 10 stories a day free, no limit with Pro.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
       "dateModified": "2026-12-30",

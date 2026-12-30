@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insnaps.app/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
+    <lastmod>2026-12-30T13:51:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insnaps.app/live/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
+    <lastmod>2026-12-30T13:51:26+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,13 +25,13 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
+    <lastmod>2026-12-30T13:51:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/news/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
+    <lastmod>2026-12-30T13:51:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -318,7 +318,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://insnaps.app/answers/insnaps-compared/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://insnaps.app/answers/local-and-world-news-in-one-app/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://insnaps.app/answers/local-news-by-town/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -331,6 +343,12 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-aggregator-app/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://insnaps.app/answers/news-app-australia/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -426,6 +444,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://insnaps.app/answers/what-is-insnaps/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://insnaps.app/answers/world-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -469,19 +493,19 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/compare-how-outlets-cover-a-story/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/follow-a-news-story-across-outlets/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -493,25 +517,25 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/share-a-news-topic-not-a-link/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/stay-informed-without-doomscrolling/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/track-a-war-or-conflict-reliably/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/world-news-in-10-minutes-a-day/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -592,41 +616,5 @@
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/africa-conflicts/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/geopolitics-sanctions/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/global-conflicts/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/middle-east-conflict/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/military-defense-news/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://insnaps.app/blog/ukraine-russia-war/</loc>
-    <lastmod>2026-12-30T13:24:49+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.6</priority>
   </url>
 </urlset>

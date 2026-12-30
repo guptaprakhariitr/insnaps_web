@@ -73,7 +73,7 @@ Three and a half years to raise $14.6 million for the hardware. Fourteen months 
 
 Wispr Flow transcribes speech into any text field, and the interesting part is not the transcription. It strips filler words, resolves mid-sentence corrections, formats automatically, matches tone to the application it is typing into, and learns names and jargon specific to the user. That post-processing layer — not raw speech recognition — is what people describe when they say it feels different from dictation they have used before.
 
-Pricing is **free** for 2,000 words a week on desktop, or **$15 a month** for Pro, **$12** billed annually. It covers **100-plus languages** across Mac, Windows, iPhone and Android. In August 2026 the company added a **Notetaker** for meetings, currently Mac-only, and opened an **Advanced Interfaces Lab** under **Ariya Rastrow**, previously of Amazon Alexa.
+Pricing is **free** for 2,000 words a week on desktop, or **$15 a month** for Pro, **$12** billed annually. It covers **100-plus languages** across Mac, Windows, iPhone and Android. For Indian languages, [Sarvam builds its own speech models](/news/sarvam-ai-sovereign-stack/). In August 2026 the company added a **Notetaker** for meetings, currently Mac-only, and opened an **Advanced Interfaces Lab** under **Ariya Rastrow**, previously of Amazon Alexa.
 
 And the hardware has come back in through the side door. Wispr is now partnered with **Oasis Devices**, whose ring carries a microphone tuned for whispering and a trackpad on the finger. Having failed to build a wearable that reads speech you do not voice, the company is now attached to one that hears speech you barely voice.
 
@@ -83,11 +83,11 @@ Alongside the round, Wispr previewed **Canto**, its first in-house speech model.
 
 Read that again, because it is an unusual thing to announce. The company is saying that the product it has been selling — the one that just raised at $2 billion — misses more than three words in ten when conditions are bad. A four-fold accuracy improvement is good news about the future and a fairly stark disclosure about the present.
 
-Canto was **previewed rather than shipped**, and there is no independent benchmark of it. Which matters more given the competitive picture: on the Open ASR Leaderboard in October 2025, Aqua Voice's Avalon model posted a **6.24% average word error rate** — sixth overall, first among proprietary systems. A much smaller rival is already at or ahead of what Canto has only promised.
+Canto was **previewed rather than shipped**, and there is no independent benchmark of it. We asked the same question about [CARPL and its proof](/news/carpl-ai-audit/). Which matters more given the competitive picture: on the Open ASR Leaderboard in October 2025, Aqua Voice's Avalon model posted a **6.24% average word error rate** — sixth overall, first among proprietary systems. A much smaller rival is already at or ahead of what Canto has only promised.
 
 ## Where the scepticism sits
 
-**On the valuation.** The most useful quote in the coverage comes from Michael Ashley Schulman of Cerity Partners, speaking to The Next Web: *"Triple digit quarterly growth off a small base is the easiest number in venture capital to generate for a few quarters"* — and the company, on his reading, is *"pricing a trajectory rather than a business."*
+**On the valuation.** The most useful quote in the coverage comes from Michael Ashley Schulman of Cerity Partners, speaking to The Next Web: *"Triple digit quarterly growth off a small base is the easiest number in venture capital to generate for a few quarters"* — and the company, on his reading, is *"pricing a trajectory rather than a business."* We saw the same in [Skyroot's valuation after one flight](/news/skyroot-vikram-orbit/).
 
 **On the moat.** Dictation is free and built into every operating system. Apple, Google, Microsoft, OpenAI and Anthropic are all adjacent, and Superwhisper, Aqua Voice, MacWhisper and others are directly competing. Menlo's counter-argument is worth stating because it is the actual investment thesis: free dictation has existed for a decade with minimal adoption, because *a feature can transcribe, but acting on intent takes a company*. Whether that is a moat or a head start is the whole question.
 
@@ -111,7 +111,7 @@ Canto was **previewed rather than shipped**, and there is no independent benchma
 
 ## Why this is on our desk
 
-Because the honest version of this story is not "founders had a vision and executed it." It is that a hardware company failed for three years, and the instrument it built to measure its own failure turned out to be the product. That happens more often than founder mythology admits, and it is usually written out of the narrative afterwards.
+Because the honest version of this story is not "founders had a vision and executed it." It is that a hardware company failed for three years, and the instrument it built to measure its own failure turned out to be the product. That happens more often than founder mythology admits, and it is usually written out of the narrative afterwards. Another pivot of this kind is [Yulu's turn from commuters to delivery riders](/news/yulu-gig-fleet/).
 
 It is also worth noticing what got funded. The wristband was the ambitious idea and raised $14.6 million over three and a half years. The unglamorous utility that types what you say raised $347 million in fourteen months.
 

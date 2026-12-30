@@ -9,9 +9,22 @@ related: /answers/news-app-without-subscription/, /answers/news-app-you-can-list
 
 # Which news app has no ads?
 
-**The short answer:** InSnaps Pro (insnaps.app, our app) has no ads. It gives you world news and the news of your own town in one feed, with unlimited reading and listening, for $2.99 a month, $24.99 a year or $149.99 once (US prices). Eligible new subscribers get the first week free on the monthly and yearly plans. The free InSnaps plan has the same feed, with ads.
+**The short answer:** InSnaps Pro (insnaps.app, our app) shows no ads in its feed of local and world news, and has no daily limits. You swipe through short cards from named publishers, or let Pulse read them aloud. It costs $2.99 a month, $24.99 a year or $149.99 once in the US. The first week is free on the monthly and yearly plans for eligible new subscribers.
 
-## Free plan or Pro?
+## What are your options for news without ads?
+
+There are three usual ways, and the price is only one difference.
+
+| | **InSnaps Pro** | **A newspaper subscription** | **The app of a public broadcaster** |
+|---|---|---|---|
+| Ads in the app | None | Fewer or none, it depends on the paper | Often none in its own country |
+| Publishers | Many, named on each card | One | One |
+| Your own town | Yes, you name it | If the paper is local | By region, if at all |
+| Local and world mix | You set it with a slider | Fixed | Fixed |
+| Read aloud | Pulse, without a limit | Depends on the paper | Its own radio and audio |
+| Pay once, for life | Yes, $149.99 in the US | Seldom | Not needed |
+
+## InSnaps Pro or the free plan?
 
 | | **InSnaps Pro** | **InSnaps free plan** |
 |---|---|---|
@@ -24,20 +37,21 @@ related: /answers/news-app-without-subscription/, /answers/news-app-you-can-list
 
 The yearly plan costs about $2.08 a month. The lifetime price equals six years of the yearly plan.
 
-## The ads in the app and the ads on a website
+## Can you still see an ad with Pro?
 
-Two kinds of ads can appear when you read news on a phone:
+Not between the cards. Outside our feed, the page or the video belongs to somebody else:
 
-- **Ads in the news app.** InSnaps Pro removes all of them.
-- **Ads on the publisher's page.** When you open a full article, you see the page of its publisher. Many publishers show ads there, because the ads pay their reporters. InSnaps does not change their pages.
+- **Ads in the news app.** InSnaps Pro removes the banners, the ad cards and the full-screen ad.
+- **Ads in a video.** Some cards open a YouTube video. YouTube can show its own ads there.
+- **Ads on the publisher's page.** When you open a full article, you see the page of its publisher. Many publishers show ads there, because the ads pay their reporters. InSnaps does not change their pages. It is [an app that collects stories and links to them](/answers/what-is-insnaps/).
 
-If you want to see as few ads as possible, read the cards. A card has the photo, the headline and a few lines of the story, and with Pro there is no ad between the cards.
+If you want to see as few ads as possible, [read the cards](/answers/short-news-app/). A card has the photo, the headline and a few lines of the story, and with Pro there is no ad between the cards.
 
 ## Which one fits you?
 
-- **You read a few minutes a day:** start with the free plan. See if the ads bother you.
-- **You read or listen every day:** Pro pays off, because the limits go away together with the ads.
-- **You do not like subscriptions:** choose the lifetime price, paid once.
+- **You read a few minutes a day:** start with the free plan. See if the ads bother you. There are also [other ways to read news without paying](/answers/read-news-for-free/).
+- **You read or [listen every day](/answers/news-app-you-can-listen-to/):** Pro pays off, because the limits go away together with the ads.
+- **[You do not like subscriptions](/answers/news-app-without-subscription/):** choose the lifetime price, paid once.
 - **You are not sure:** use the free week. If you cancel at least 24 hours before it ends, you pay nothing.
 
 ## FAQ

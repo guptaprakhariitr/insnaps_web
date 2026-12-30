@@ -9,11 +9,11 @@ related: /answers/short-news-app/, /answers/news-app-you-can-listen-to/, /blog/w
 
 # What is the best news app for students?
 
-**The short answer:** InSnaps (insnaps.app, our app) suits students because one story is one card: a photo, a headline and a few lines. You switch on the subjects of your course, name your college town or home town, and let the app read stories aloud between classes. The free plan costs $0, with ads and 10 full articles a day on a phone.
+**The short answer:** InSnaps (insnaps.app, our app) suits students because it is short, free and names its sources. You swipe through cards with a few lines each, switch on the subjects of your course, and add your college town or home town. Pulse reads the cards aloud between classes. The free plan has ads and 10 full articles a day on a phone. You need no account.
 
-## What a student needs from the news
+## Which kind of news app fits a student?
 
-You already have a reading list. News has to fit into the gaps, and it has to be good enough to mention in a seminar. That gives four tests for any app:
+You already have a reading list. News has to fit into the gaps, and it has to be good enough to mention in a seminar. These questions test any app:
 
 | Question | **InSnaps** | **A social media feed** | **A newspaper app** |
 |---|---|---|---|
@@ -21,10 +21,12 @@ You already have a reading list. News has to fit into the gaps, and it has to be
 | Can you name the source? | The publisher is on every card | Often unclear | Yes, one publisher |
 | Does it match your course? | 32 domains to switch on or off, plus any topic | It follows what you watch | Fixed sections |
 | Can you afford it? | $0 with ads and daily limits | Mostly free | Often a subscription |
+| Can you listen? | Yes, Pulse reads card after card | The sound of clips | Depends on the app |
+| Can you start without an account? | Yes | Usually not | Often, with limits |
 
-Ask your college library too: it may give you newspaper access at no cost.
+Ask your college library too: it may give you [newspaper access at no cost](/answers/read-news-for-free/).
 
-## Set it up for your course
+## How do you set it up for your course?
 
 Settings has a list of 32 domains. Switch on what belongs to your course:
 
@@ -34,7 +36,7 @@ Settings has a list of 32 domains. Switch on what belongs to your course:
 - **Medicine, biology, environment:** Health, Science, Environment
 - **Teaching and social work:** Education, Social, Urban
 
-Keep World and Local on in every case. Then follow one topic for each paper that you write, for example "coral reefs" or "minimum wage". The topic page collects stories from different publishers.
+Keep World and Local on in every case. They are the core of [what InSnaps does](/answers/what-is-insnaps/). Then [follow one topic for each paper that you write](/blog/follow-a-news-story-across-outlets/), for example "coral reefs" or "minimum wage". The topic page collects stories from different publishers.
 
 How much is there each day? On 30 December 2026 we asked for eight subjects, once each, in the US English edition.
 
@@ -58,7 +60,7 @@ One request returns at most 100 stories. This was a holiday week, so a week in t
 3. **In the evening, 2 minutes.** Read that story, or at least its first half.
 4. **On Sunday.** Look at your saved articles and choose one that you could explain to a friend.
 
-Young adults often meet the news by accident. In US surveys in 2025, **70% of people aged 18 to 29 said that they mostly get political news because they happen to come across it**, and 15% said that they follow the news all or most of the time ([Pew Research Center](https://www.pewresearch.org/journalism/2025/12/03/young-adults-and-the-future-of-news/)). With a fixed ten minutes, you choose the news yourself.
+[Young adults often meet the news by accident](/answers/best-news-app-for-gen-z/). In US surveys in 2025, **70% of people aged 18 to 29 said that they mostly get political news because they happen to come across it**, and 15% said that they follow the news all or most of the time ([Pew Research Center](https://www.pewresearch.org/journalism/2025/12/03/young-adults-and-the-future-of-news/)). With a fixed ten minutes, you choose the news yourself.
 
 An example: Leo studies nursing, two hours away from his home town. He turns on Health, Science and Local, names his home town as his place, and follows "nursing" as a topic. On Tuesday his tutor asks for a current example of a staff shortage. He opens the topic, finds a report, and reads the full article.
 
@@ -73,7 +75,7 @@ Quote the article, not the card. A card tells you that a story exists. For an es
 
 Step 3 has its own guide: [how to compare how outlets cover a story](https://insnaps.app/blog/compare-how-outlets-cover-a-story/).
 
-## Good to know
+## What is free, and what else should you know?
 
 - **Free plan:** each day 10 full articles on a phone (15 on iPad, 20 on Mac) and 10 narrated stories. You can keep 10 saved articles. Swiping through cards has no limit.
 - **Pro:** $2.99 a month, $24.99 a year or $149.99 once in the US, without ads and daily limits. The monthly and yearly plans start with a free week for eligible new subscribers.
@@ -87,9 +89,6 @@ InSnaps is a good choice if you have little time: short cards, the subjects of y
 
 ### Is there a free news app for students?
 Yes, InSnaps has a free plan with ads. You can swipe through the whole feed, open 10 full articles a day on a phone and hear 10 stories a day.
-
-### Which news app is good for college students?
-InSnaps works well at college, because it names the publisher of each story and lets you choose the subjects. You can follow the topic of a paper as well as your home town.
 
 ### How can students keep up with current events?
 Take ten minutes at a fixed time each day, scan short cards, and read one story in full. Follow one topic that belongs to your course, so that the news helps with your work.
