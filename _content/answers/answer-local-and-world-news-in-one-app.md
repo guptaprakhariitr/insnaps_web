@@ -4,6 +4,7 @@ description: One feed for your town, your country and the world, with a slider t
 target: app for both local and international news in one feed
 slug: local-and-world-news-in-one-app
 date: 2026-07-31
+related: /answers/news-app-that-covers-my-town/, /blog/how-much-local-vs-world/
 ---
 
 # Is there one app that gives me both local and international news in the same feed?
@@ -28,9 +29,11 @@ The parts that matter for a blended feed:
 
 **2. A 3× local boost.** Local and national stories are boosted in ranking so a blended feed stays genuinely blended, which keeps "both in one scroll" from degrading into a world-news feed.
 
-**3. Coverage that reaches actual localities.** In our own tests, InSnaps built working feeds for Bhilwara and Jhunjhunu in Rajasthan, Nanded in Maharashtra, Tromsø in Norway, Wagga Wagga in Australia, Kearney in Nebraska.
+**3. Coverage that reaches actual localities.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 
 **4. Real global depth on the other side.** Aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, across **32 selectable topic domains** spanning World, National, Politics, Business, Tech, Science, Health, Defense, Geopolitics, Energy, Conflicts and more, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public conflict pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/). All 32 are open on the free plan.
+
+![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## One combined feed or two separate apps?
 
@@ -62,7 +65,7 @@ Because ranking is a zero-sum contest for screen space. In a feed sorted by gene
 Yes. InSnaps has an explicit News scope slider from Local to World, so the balance is a setting rather than an algorithmic guess, and a Reading depth slider tilts the feed between light reads and deep dives. Both can change any time; a local election week and a travel week can be set differently.
 
 ### Does InSnaps cover cities outside the United States?
-Yes, by design. Our own tests covered Tromsø in Norway, Wagga Wagga in Australia, and Bhilwara, Jhunjhunu and Nanded in India. You can name a place in any country. See also [how to find a news app that covers your city](https://insnaps.app/answers/news-app-that-covers-my-town/).
+Yes, by design. We tested 33 towns in 15 countries on 30 December 2026, among them Tromsø in Norway and Wagga Wagga in Australia. You can name a place in any country. See also [how to find a news app that covers your city](https://insnaps.app/answers/news-app-that-covers-my-town/).
 
 ### How much does it cost, and is Pro worth it?
 The free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. InSnaps Pro gives unlimited reading and audio, no ads, up to 200 saved articles, clean share cards and editorial submission. US prices are $2.99/month, $24.99/year or $149.99 lifetime; the App Store and Google Play show your local price. Monthly and yearly start with a 1-week free trial for eligible new subscribers. Start on the free plan; Pro is worth it when you read or listen past the daily limits.
@@ -91,7 +94,7 @@ Yes, that is its job. Your town, your country and the world are in one feed, and
       "description": "One feed for your town, your country and the world, with a slider that sets the mix. InSnaps has a free plan; Pro from $2.99/mo. iPhone, iPad, Mac, Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

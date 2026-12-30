@@ -76,12 +76,37 @@ def draw(slug, m):
         focus = sh["c"] == m["country"]
         d.polygon(pts, fill=FOCUS if focus else LAND)
         d.line(pts + pts[:1], fill="#6f6759" if focus else LINE, width=(3 if focus else 1) * S)
+    # "disputed": areas that declared themselves independent. Same fill as the country, dashed line between them.
+    own = {tuple(p) for sh in shapes if sh["c"] == m["country"] for p in sh["r"]}
+    for sh in [q for q in shapes if q["c"] in m.get("disputed", [])]:
+        ring = sh["r"] + sh["r"][:1]
+        d.polygon([xy(*p) for p in ring], fill=FOCUS)
+        inner = []
+        for a, b in zip(ring, ring[1:]):
+            if tuple(a) in own and tuple(b) in own:
+                inner.append((xy(*a), xy(*b)))
+            else:
+                d.line([xy(*a), xy(*b)], fill="#6f6759", width=3 * S)
+        for a, b in inner:
+            d.line([a, b], fill=FOCUS, width=6 * S)
+        run = 0
+        for (ax, ay), (bx, by) in inner:
+            length = math.hypot(bx - ax, by - ay)
+            for q in range(int(length)):
+                if int(run / (12 * S)) % 2 == 0:
+                    x, y = ax + (bx - ax) * q / length, ay + (by - ay) * q / length
+                    d.ellipse([x - 1.5 * S, y - 1.5 * S, x + 1.5 * S, y + 1.5 * S], fill="#6f6759")
+                run += 1
     for text, x, y in m.get("labels", []):
         d.text(xy(x, y), text, font=font(23), fill=MUTED, anchor="mm")
     for p in m["places"]:
         x, y = xy(p["lon"], p["lat"])
         r = 14 * S
-        d.ellipse([x - r, y - r, x + r, y + r], fill=m["legend"][p["k"]][0], outline="#ffffff", width=3 * S)
+        key = m["legend"][p["k"]]
+        if "ring" in key[2:]:
+            d.ellipse([x - r, y - r, x + r, y + r], fill="#ffffff", outline=key[0], width=5 * S)
+        else:
+            d.ellipse([x - r, y - r, x + r, y + r], fill=key[0], outline="#ffffff", width=3 * S)
         dx, dy, a = {"r": (22, 0, "lm"), "l": (-22, 0, "rm"), "t": (0, -20, "mb"), "b": (0, 20, "mt")}[p.get("at", "r")]
         d.text((x + dx * S, y + dy * S), p["n"], font=font(31, True), fill=INK, anchor=a,
                stroke_width=3 * S, stroke_fill="#fffdf8")
@@ -90,8 +115,8 @@ def draw(slug, m):
     d.text((28 * S, 36 * S), m["title"], font=font(36, True), fill=INK, anchor="lm")
     d.text((28 * S, 78 * S), m["note"], font=font(22), fill=MUTED, anchor="lm")
     y = head + mh + 34
-    for colour, label in m["legend"].values():
-        d.ellipse([28 * S, (y - 10) * S, 48 * S, (y + 10) * S], fill=colour)
+    for colour, label, *style in m["legend"].values():
+        d.ellipse([28 * S, (y - 10) * S, 48 * S, (y + 10) * S], fill="#ffffff" if style else colour, outline=colour, width=4 * S)
         d.text((62 * S, y * S), label, font=font(25), fill=INK, anchor="lm")
         y += 38
     d.text(((W - 28) * S, (H - 22) * S), "insnaps.app  |  outlines: Natural Earth", font=font(19), fill=MUTED, anchor="rm")

@@ -4,6 +4,7 @@ description: InSnaps shows the news as short cards you swipe: a photo, a headlin
 target: short news app in English
 slug: short-news-app
 date: 2026-12-30
+related: /answers/best-news-app-for-gen-z/, /blog/world-news-in-10-minutes-a-day/
 ---
 
 # What is a good short news app in English?
@@ -56,7 +57,7 @@ This helps if the news feels like too much. In 2026, **42% of people in 48 marke
 InSnaps does. Each story is a card with a photo, a headline and a few lines of text, and you swipe to the next one. In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English.
 
 ### Is there a short news app for the USA?
-Yes. InSnaps works in the US with local news for the town that you name, next to national and world news. In our own tests it built a working feed for a town as small as Kearney, Nebraska.
+Yes. InSnaps works in the US with local news for the town that you name, next to national and world news. In our test on 30 December 2026, Kearney, Nebraska returned 25 stories from the last 7 days.
 
 ### Is there a free short news app?
 The InSnaps free plan is $0, with ads. You can swipe through the whole feed. Each day you can also open 10 full articles on a phone and hear 10 narrated stories.

@@ -225,6 +225,17 @@ def make_cover(slug, section, taken=None):
 
 # ───────────────────────── page ─────────────────────────
 
+def more_stories(slug, stories, n=3):
+    """Links to other company stories. Each story had one link from the rest of the site. The deSal story stays as it is."""
+    if slug == "desal-hard-water-hair-care":
+        return ""
+    pool = [s for s in stories if s[0] != "desal-hard-water-hair-care"]
+    at = [s[0] for s in pool].index(slug)
+    rows = [pool[(at + k) % len(pool)] for k in range(1, min(n, len(pool) - 1) + 1)]
+    return ('\n      <nav class="ans-related" aria-label="More company stories"><h2>More company stories</h2><ul>%s</ul></nav>'
+            % "".join('<li><a href="/news/%s/">%s</a></li>' % (s, html.escape(t, quote=False)) for s, t in rows))
+
+
 def article_page(meta, body_html, ld_json, updated_iso):
     e = lambda s: html.escape(str(s), quote=True)
     slug = meta["slug"]
@@ -335,7 +346,7 @@ def article_page(meta, body_html, ld_json, updated_iso):
           <a class="btn-secondary" href="{app_store_url('news', 'cta')}" target="_blank" rel="noopener" data-slot="cta">App Store</a>
           <a class="btn-secondary" href="{play_url('news', 'cta')}" target="_blank" rel="noopener" data-slot="cta">Google Play</a>
         </div>
-      </aside>
+      </aside>{meta.get('more_html', '')}
     </article>
   </main>
   <footer class="ans-footer">
@@ -684,6 +695,10 @@ def main():
         print("  no news markdown — nothing to render")
         return 0
 
+    all_titles = []
+    for name in files:
+        front, _ = parse_front_matter(open(os.path.join(SRC_DIR, name), encoding="utf-8").read())
+        all_titles.append((front.get("slug") or re.sub(r"^news-", "", name[:-3]), front.get("search_title") or front.get("title") or name))
     stories = []
     used = set()
     for name in files:
@@ -748,6 +763,7 @@ def main():
         else:
             meta["image"] = make_cover(slug, section, used)
 
+        meta["more_html"] = more_stories(slug, all_titles)
         out_dir = os.path.join(OUT_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:

@@ -297,3 +297,10 @@
   .ans-page { padding-top: 88px; }
   .ans-lead { padding: 15px 16px; }
 }
+
+/* App pictures in the text, and links to related pages. */
+.ans-shot { margin: 26px 0 30px; text-align: center; }
+.ans-shot img { display: block; margin: 0 auto; width: 100%; max-width: 260px; height: auto; border-radius: 22px; border: 1px solid var(--border); }
+.ans-shot figcaption { margin-top: 10px; font-size: 0.86rem; color: var(--fg-muted); }
+.ans-related { margin: 40px 0 0; padding-top: 26px; border-top: 1px solid var(--border); }
+.ans-article .ans-related h2 { margin: 0 0 14px; }

@@ -4,6 +4,7 @@ description: InSnaps puts your town and the world in one feed, shows many outlet
 target: cheaper Ground News alternative
 slug: ground-news-alternative-cheaper
 date: 2026-07-31
+related: /blog/compare-how-outlets-cover-a-story/, /blog/follow-a-news-story-across-outlets/
 ---
 
 # Is there a cheaper alternative to Ground News?
@@ -20,11 +21,13 @@ If you want a cheaper Ground News, first ask what you open every day.
 
 ## What you get with InSnaps
 
-- **Your town by name.** In our own tests InSnaps built working feeds for Bhilwara and Jhunjhunu in Rajasthan, Nanded in Maharashtra, Tromsø in Norway, Wagga Wagga in Australia and Kearney in Nebraska.
+- **Your town by name.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 - **A mix that you control.** The **News scope** slider goes from Local to World. The **Reading depth** slider goes from light reads to deep dives.
 - **Pulse mode.** The app plays news cards with an image, a typed caption and a spoken summary, one after another. The free plan has 10 narrated stories a day; Pro has no limit.
 - **Topics that you can share.** Send a whole topic as a link that keeps updating.
 - **World news in depth.** Many publishers, including Reuters, BBC, Al Jazeera and NPR, **32 topic domains**, and a conflict map that starts from the CFR Global Conflict Tracker.
+
+![A topic page in InSnaps with articles from several outlets](/assets/ios-shot-2.webp "One topic, reports from several outlets." 400x794)
 
 ## InSnaps and Ground News side by side
 
@@ -89,7 +92,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "InSnaps puts your town and the world in one feed, shows many outlets on each topic, and reads the news aloud. Free plan $0; Pro $2.99 a month in the US.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

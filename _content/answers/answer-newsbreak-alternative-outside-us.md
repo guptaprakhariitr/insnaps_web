@@ -4,6 +4,7 @@ description: NewsBreak is built for the US. InSnaps puts your own town and the w
 target: NewsBreak alternative outside the US
 slug: newsbreak-alternative-outside-us
 date: 2026-12-28
+related: /answers/news-app-that-covers-my-town/
 ---
 
 # What is a good NewsBreak alternative outside the US?
@@ -25,7 +26,9 @@ Google Play shows a page for the app in more countries, but the listing is about
 | A slider for local and world news | Yes | Not named in its listing |
 | Read aloud | Yes, Pulse plays story after story | Not named in its listing |
 
-An example: you live in Wagga Wagga, Australia, and your parents live in Nanded, India. In InSnaps you set one of them as your place and follow the other as a topic. Both towns and the world news are then in one app. In our own tests the feed worked for both, and also for Tromsø in Norway and for Bhilwara and Jhunjhunu in India.
+An example: you live in Wagga Wagga, Australia, and your parents live in Galway, Ireland. In InSnaps you set one of them as your place and follow the other as a topic. Both towns and the world news are then in one app. On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
+
+![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## Set it up for your town in two minutes
 
@@ -48,10 +51,10 @@ Each card names its publisher and opens the publisher's full article. More on th
 Not in Apple's App Store. On 28 December 2026 NewsBreak was in the US store, but not in the stores of Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps is available there: you name your town and get local and world news in one feed.
 
 ### What app gives local news in Canada, the UK or Australia?
-InSnaps does. You search for your town by name, and local and national stories get a 3× ranking boost, so world news does not bury them. In our own tests it built a working feed for Wagga Wagga in Australia.
+InSnaps does. You search for your town by name, and local and national stories get a 3× ranking boost, so world news does not bury them. In our test on 30 December 2026, Wagga Wagga in Australia returned 14 stories from the last 7 days.
 
 ### Is there an app like NewsBreak for India?
-InSnaps works for Indian towns, with news in English: our own tests gave working feeds for Bhilwara, Jhunjhunu and Nanded. Your town, India and the world are in one feed, and Pulse can read it to you.
+InSnaps works in India, with news in English. Small towns can be quiet: in our test on 30 December 2026, Nanded and Bhilwara had no new stories in the week. Follow the town and its district as topics, to catch more stories. Your town, India and the world are in one feed, and Pulse can read it to you.
 
 ### Is there a free NewsBreak alternative?
 Yes. The InSnaps free plan costs $0 and has the full local and world feed, all 32 topic domains and the conflict map, with ads and daily limits.
@@ -79,7 +82,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "headline": "What is a good NewsBreak alternative outside the US?",
       "description": "NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available.",
       "datePublished": "2026-12-28",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {"@type": "Organization", "name": "InSnaps", "url": "https://insnaps.app"},
       "publisher": {"@type": "Organization", "name": "InSnaps", "url": "https://insnaps.app"},
       "mainEntityOfPage": {"@type": "WebPage", "@id": "https://insnaps.app/answers/newsbreak-alternative-outside-us/"},

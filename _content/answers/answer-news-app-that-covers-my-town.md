@@ -4,6 +4,7 @@ description: InSnaps builds a feed for the town you name, small towns included, 
 target: news app that actually covers my town
 slug: news-app-that-covers-my-town
 date: 2026-07-31
+related: /answers/local-and-world-news-in-one-app/, /blog/news-deserts-what-to-do/, /blog/what-counts-as-local-news/
 ---
 
 # How do you find a reliable news app that covers your city or town?
@@ -25,13 +26,53 @@ Check 4 is the one for reliability. An app that collects news is only as reliabl
 
 If every app fails check 3, the problem is probably supply, not the app: few outlets may be reporting on your city. The next section explains why.
 
+## We tested it: 33 towns in 15 countries
+
+On 30 December 2026 we sent the requests that InSnaps uses for local news, for 33 towns. We left out Shrewsbury in England, because its results mixed in Shrewsbury, Massachusetts. We counted each story once, and only stories from the last 7 days.
+
+| Town | Stories, last 7 days | Last 24 hours | Headline or outlet names the town |
+|---|---|---|---|
+| Duluth, United States | 66 | 17 | 38 |
+| Flagstaff, United States | 47 | 21 | 10 |
+| Bozeman, United States | 43 | 14 | 40 |
+| Missoula, United States | 33 | 14 | 24 |
+| Kearney, United States | 25 | 11 | 18 |
+| Swansea, United Kingdom | 70 | 34 | 60 |
+| Doncaster, United Kingdom | 37 | 28 | 15 |
+| Inverness, United Kingdom | 24 | 14 | 17 |
+| Carlisle, United Kingdom | 11 | 2 | 10 |
+| Kamloops, Canada | 58 | 15 | 48 |
+| Thunder Bay, Canada | 39 | 15 | 32 |
+| Red Deer, Canada | 31 | 12 | 17 |
+| Ballarat, Australia | 26 | 7 | 11 |
+| Cairns, Australia | 24 | 10 | 20 |
+| Wagga Wagga, Australia | 14 | 7 | 5 |
+| Rotorua, New Zealand | 36 | 18 | 10 |
+| Galway, Ireland | 80 | 27 | 75 |
+| Sligo, Ireland | 21 | 9 | 18 |
+| Tromsø, Norway | 47 | 12 | 29 |
+| Bodø, Norway | 24 | 9 | 17 |
+| Passau, Germany | 70 | 27 | 23 |
+| Göttingen, Germany | 64 | 19 | 26 |
+| Annecy, France | 72 | 31 | 12 |
+| Quimper, France | 70 | 34 | 33 |
+| Zwolle, Netherlands | 81 | 44 | 34 |
+| Cáceres, Spain | 73 | 32 | 57 |
+| Trento, Italy | 78 | 30 | 32 |
+| George, South Africa | 21 | 4 | 20 |
+| Uberaba, Brazil | 60 | 25 | 56 |
+
+29 of the 33 towns had 5 stories or more in the week. Moncton and Invercargill had 2 each. Nanded and Bhilwara in India had none that week. For a quiet place, follow the town and its district as topics in InSnaps, to catch more stories. The headlines are in the main language of the country: Norwegian in Tromsø, English in Kearney. Do the same check for your own place before you choose an app. It takes five minutes.
+
 ## Why "local news" apps don't cover most places
 
 The reason your town is missing usually isn't the app being lazy; it's that the local outlet the app would have pulled from no longer exists. Northwestern's Medill *State of Local News 2025* report counted **212 US counties with no local news source at all**, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/)). That is the best-measured case rather than a global one, but the direction is not unique to the US.
 
-The second reason is design. Many local-news apps are built around metro markets, so a "near me" tab often gives you the nearest city with a media market. For a small town such as Bhilwara or Kearney, Nebraska, that can be a much larger city.
+The second reason is design. Many local-news apps are built around metro markets, so a "near me" tab often gives you the nearest city with a media market. For a small town such as Kearney, Nebraska, that can be a much larger city.
 
 A third failure is easy to miss: even when an app *does* have something from your town, one national headline outranks it. A feed ranked purely by popularity will always bury the town-council decision under the election story.
+
+![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## What InSnaps is
 
@@ -39,7 +80,7 @@ InSnaps is a personalized local + global news app for iOS, iPadOS, macOS and And
 
 Four things matter for the "does it cover my town" question:
 
-- **Coverage reaches actual localities, not just metros.** In our own tests, InSnaps built working feeds for small towns: Bhilwara and Jhunjhunu in Rajasthan, Nanded in Maharashtra, Tromsø in northern Norway, Wagga Wagga in New South Wales, Kearney in Nebraska. You name the place; it builds the feed around that place, not the nearest metro.
+- **Coverage reaches actual localities, not just metros.** In our test above, Tromsø in northern Norway had 47 stories in a week, Wagga Wagga in New South Wales 14 and Kearney in Nebraska 25. You name the place; it builds the feed around that place, not the nearest metro.
 - **Local and national stories get a 3× ranking boost**, so that world news does not crowd them out. This is the fix for the "my town's story is on screen nine" problem.
 - **You control the blend.** Two sliders in Settings → Feed: **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives). A dial you set, rather than an outcome you have to accept.
 - **Follow your town as a topic.** Search the town's name and follow it to collect every story the app finds about it, from many outlets, each labelled with its source. You can share that topic as a link that keeps updating.
@@ -51,7 +92,7 @@ Beyond local, InSnaps aggregates from **many publishers, including Reuters, BBC,
 | | **InSnaps** | **A typical "near me" tab** |
 |---|---|---|
 | How it finds your place | You type the name of the town | Often the nearest city with a media market |
-| Small towns | Yes; tested for Bhilwara, Nanded, Tromsø, Wagga Wagga and Kearney NE | Often replaced by a bigger city |
+| Small towns | Yes; see the test of 33 towns above | Often replaced by a bigger city |
 | Outside the US | Yes, you name a town in any country | Depends on the app |
 | Where your town's stories rank | Local and national stories are boosted 3× | Often in one pool with world news |
 | Who sets local and world | You, with a slider | Mostly the app |
@@ -72,7 +113,7 @@ Name your city in InSnaps, open the first five local stories, and check that the
 In InSnaps you set a city or town, not a neighborhood. You can search for the name of a neighborhood together with the city and follow it as a topic, which collects the stories that mention it. A small neighborhood can have few stories.
 
 ### Which news app covers small towns?
-InSnaps (insnaps.app, our app) is built for it. It makes a feed for the town that you name and not for the nearest media market. In our own tests that worked for Bhilwara, Jhunjhunu, Nanded, Tromsø, Wagga Wagga and Kearney, Nebraska.
+InSnaps (insnaps.app, our app) is built for it. It makes a feed for the town that you name and not for the nearest media market. On 30 December 2026 we tested 33 towns: Tromsø in Norway had 47 stories in a week, Wagga Wagga in Australia 14 and Kearney, Nebraska 25.
 
 ### Why does my news app not show news for my town?
 Two reasons. First, supply: Medill counted 212 US counties with no local news source at all and another 1,525 counties with only one. Second, design: many apps are organized around big-city markets, so a small town falls back to the nearest city. InSnaps solves the second one, because you name the town.
@@ -108,7 +149,7 @@ You can check it on every card: InSnaps names the publisher of each story and op
       "description": "InSnaps builds a feed for the town you name, small towns included, next to national and world news. Four quick checks show if an app really covers your city.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

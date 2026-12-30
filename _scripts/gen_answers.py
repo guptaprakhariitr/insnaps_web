@@ -206,6 +206,18 @@ def render_markdown(md):
             out.append("<blockquote>%s</blockquote>" % inline(" ".join(quote)))
             continue
 
+        # image on its own line: ![alt](/assets/x.webp "caption" 400x794)
+        m = re.match(r'^!\[([^\]]+)\]\((/[^\s)]+)(?:\s+"([^"]*)")?\s+(\d+)x(\d+)\)$', stripped)
+        if m:
+            alt, src, cap, w, hgt = m.groups()
+            if not os.path.isfile(os.path.join(ROOT, src.lstrip("/"))):
+                raise ValueError("image %s is not in the repo" % src)
+            out.append('<figure class="ans-shot"><img src="%s" alt="%s" width="%s" height="%s" loading="lazy" decoding="async">%s</figure>' % (
+                src, html.escape(alt, quote=True), w, hgt,
+                "<figcaption>%s</figcaption>" % inline(cap) if cap else ""))
+            i += 1
+            continue
+
         # horizontal rule
         if re.match(r"^(\*{3,}|-{3,}|_{3,})$", stripped):
             i += 1
@@ -279,8 +291,18 @@ THEME_SCRIPT = """  <script>
 """ + "  " + STORE_JS + "\n"
 
 
+def related_html(paths, labels):
+    """Links to related pages. An answer page had 2 links from the rest of the site, so Google saw it as unimportant."""
+    rows = ['<li><a href="%s">%s</a></li>' % (p, html.escape(labels[p], quote=False)) for p in paths if p in labels]
+    return ('<nav class="ans-related" aria-label="Related pages"><h2>Read next</h2><ul>%s</ul></nav>' % "".join(rows)) if rows else ""
+
+
 def page_html(meta, body_html, faqs, h1, updated, authored=None):
     slug = meta["slug"]
+    # The visible date is the day the text last changed, never the day of the build.
+    for n in ((authored or {}).get("@graph", []) if isinstance(authored, dict) else []):
+        if isinstance(n, dict) and n.get("dateModified"):
+            updated = n["dateModified"]
     title = meta.get("title") or h1 or slug
     desc = meta.get("description", "")
     url = "%s/answers/%s/" % (SITE_URL, slug)
@@ -431,6 +453,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
           <a class="btn-secondary" href="{play}" target="_blank" rel="noopener" data-slot="cta">Google Play</a>
         </div>
       </aside>
+      {related}
     </article>
   </main>
 
@@ -450,7 +473,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
 </html>
 """.format(ga=GA_ID, title=e(title), app=APP_NAME, desc=e(desc), url=e(url), site=SITE_URL,
            ld=json.dumps(ld, ensure_ascii=False), nav=NAV, h1=html.escape(h1 or title, quote=False),
-           updated_h=e(updated[:10]), body=body_html,
+           updated_h=e(updated[:10]), body=body_html, related=meta.get("related_html", ""),
            apple=app_store_url("answer", "cta"), play=play_url("answer", "cta"),
            banner=smart_banner("/answers/%s/" % slug),
            year=datetime.now(timezone.utc).year, theme=THEME_SCRIPT)
@@ -592,6 +615,22 @@ def main():
         print("  no answer markdown — nothing to render")
         return 0
 
+    # Titles for the "Read next" links: all answer pages, then the blog posts of the last build.
+    labels, order = {}, []
+    for name in files:
+        m, _ = parse_frontmatter(open(os.path.join(VENDOR_DIR, name), encoding="utf-8").read())
+        if m.get("slug"):
+            order.append("/answers/%s/" % m["slug"])
+            labels[order[-1]] = m.get("title") or m["slug"]
+    try:
+        d = json.load(open(os.path.join(ROOT, "_data", "blog-posts.json"), encoding="utf-8"))
+        for p in (d if isinstance(d, list) else d.get("posts", [])):
+            labels["/blog/%s/" % p["slug"]] = p["title"]
+    except (OSError, ValueError, KeyError):
+        pass
+    labels["/conflicts/"] = "Conflict tracker: the world's wars today"
+    labels["/live/"] = "Live news wall: your town and the world"
+
     pages = []
     for name in files:
         raw = open(os.path.join(VENDOR_DIR, name), encoding="utf-8").read()
@@ -602,6 +641,13 @@ def main():
         meta["slug"] = slug
         if not meta.get("title"):
             meta["title"] = h1 or slug.replace("-", " ").title()
+        me = "/answers/%s/" % slug
+        picks = [x.strip() for x in meta.get("related", "").split(",") if x.strip()]
+        at = order.index(me) if me in order else 0
+        # The titles of "<rival> alternative" pages name a rival, so only such a page links to another one.
+        ring = [o for o in order[at + 1:] + order[:at] if "alternative" in slug or "alternative" not in o]
+        picks += ring[:3]
+        meta["related_html"] = related_html([x for k, x in enumerate(picks) if x != me and x not in picks[:k]][:6], labels)
         out_dir = os.path.join(OUT_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:

@@ -4,6 +4,7 @@ description: Want more than 60-word briefs? InSnaps gives you swipe cards for yo
 target: Inshorts alternative
 slug: inshorts-alternative
 date: 2026-07-31
+related: /answers/short-news-app/, /blog/world-news-in-10-minutes-a-day/
 ---
 
 # What's a good Inshorts alternative?
@@ -32,11 +33,13 @@ date: 2026-07-31
 | Conflict map | Yes | Not named |
 | Price | Free plan; Pro from $2.99 a month in the US | Free |
 
-An example: you grew up in Nanded and now work in Toronto. In InSnaps you set Toronto as your place and follow Nanded as a topic. Both, and the world news, are in one app.
+An example: you grew up in Nagpur and now work in Toronto. In InSnaps you set Toronto as your place and follow Nagpur as a topic. Both, and the world news, are in one app.
+
+![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## What you get with InSnaps
 
-- **Your town by name.** In our own tests InSnaps gave working feeds for Bhilwara and Jhunjhunu in Rajasthan, Nanded in Maharashtra, Tromsø in Norway, Wagga Wagga in Australia and Kearney in Nebraska.
+- **Your town by name.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 - **Two sliders.** **News scope** goes from Local to World. **Reading depth** goes from light reads to deep dives.
 - **Pulse.** News cards with an image, a typed caption and a spoken summary play one after another while the app is open.
 - **Many publishers, each one named.** The feed includes Reuters, BBC, Al Jazeera and NPR, across **32 topic domains**. All 32 are open on the free plan.
@@ -56,7 +59,7 @@ For your own town and the world in one feed of swipe cards, it is InSnaps (insna
 Both show news as cards that you swipe, and both open the full article. InSnaps adds three things that the Inshorts listing does not name: a feed for the town that you name, a slider for local and world news, and Pulse, which reads the cards aloud. For India, the news in InSnaps is in English.
 
 ### Which is better for someone outside India?
-InSnaps. It treats a town in any country as a real place: our own tests gave working feeds for Tromsø, Wagga Wagga and Kearney, Nebraska. Inshorts covers mostly India. With InSnaps you can also follow your home town in India as a topic.
+InSnaps. It treats a town in any country as a real place: in our test on 30 December 2026, Tromsø in Norway returned 47 stories from the last 7 days. Inshorts covers mostly India. With InSnaps you can also follow your home town in India as a topic.
 
 ### Is there a free Inshorts alternative?
 Yes. The InSnaps free plan is $0, with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac) and 10 narrated stories a day.
@@ -85,7 +88,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "Want more than 60-word briefs? InSnaps gives you swipe cards for your own town, India and the world, a mix you control, and Pulse, which reads the news aloud.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

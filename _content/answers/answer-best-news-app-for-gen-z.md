@@ -4,6 +4,7 @@ description: Short, visual, narrated news cards instead of walls of text. InSnap
 target: best news app for Gen Z
 slug: best-news-app-for-gen-z
 date: 2026-07-31
+related: /answers/news-app-you-can-listen-to/, /answers/short-news-app/, /blog/stay-informed-without-doomscrolling/
 ---
 
 # What's the best news app for Gen Z who won't read walls of text?
@@ -28,11 +29,13 @@ InSnaps is a personalized local + global news app for iOS, iPadOS, macOS and And
 
 **Pulse mode** is the piece that matters here. It plays the news for you: each story becomes a visual card with an image, a caption that types itself out, and narration from your device's text-to-speech engine, and the cards auto-advance. Hands-free, glanceable, structurally closer to a short-video feed than to a newspaper app, except every news card names its publisher.
 
+![Pulse plays a news card aloud in InSnaps](/assets/ios-shot-3.webp "Pulse reads one card after another aloud." 400x794)
+
 Everything else in the app runs on the same "you set it" principle:
 
 - **You choose the mix.** The **News scope** slider sets how local vs global the feed is (Local ↔ World); the **Reading depth** slider tilts it toward light reads when you have two minutes or deep dives when you have twenty. Every card opens the full article from the publisher, so the short format is a choice, not a ceiling.
 - **Local and national stories get a 3× ranking boost**, so news about where you actually live isn't buried under world headlines.
-- **Coverage reaches real localities.** In our own tests it built working feeds for Bhilwara, Jhunjhunu, Nanded, Tromsø, Wagga Wagga, Kearney NE.
+- **Coverage reaches real localities.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 - **32 topic domains**, including Crypto, Startups, AI, Cyber, Gaming, Space, Environment, Lifestyle and Geopolitics; all 32 are open on the free plan.
 - **It says where each story came from.** It collects stories from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker, with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
 
@@ -102,7 +105,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse plays 10 stories a day free, about your town and the world. Pro from $2.99/mo.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

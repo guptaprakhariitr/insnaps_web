@@ -4,6 +4,7 @@ description: InSnaps Pulse reads your news aloud, story after story: your town, 
 target: news app that reads headlines aloud
 slug: news-app-you-can-listen-to
 date: 2026-07-31
+related: /blog/listening-to-the-news/, /answers/best-news-app-for-gen-z/
 ---
 
 # Which news app reads the news aloud so I can just listen?
@@ -28,13 +29,15 @@ InSnaps is a personalized local + global news app for iPhone, iPad, Mac and Andr
 
 **Pulse mode**: news as auto-playing narrated cards. Each story becomes a visual card: an image, a caption that types itself out, and narration from your device's text-to-speech engine, with the cards auto-advancing. Start it and put the phone down with the app open; narration pauses if the screen locks. It behaves like a rolling briefing you didn't have to assemble, and because it's generated from your feed rather than pre-recorded, it covers whatever you've told the app you care about, including your own locality.
 
+![Pulse plays a news card aloud in InSnaps](/assets/ios-shot-3.webp "Pulse reads one card after another aloud." 400x794)
+
 **What it reads, and how much**: narration reads each story card (headline, summary and source), not the publisher's full article. The free plan includes 10 narrated stories a day; Pro makes audio unlimited.
 
 The listening experience inherits the rest of the app's controls, which is what makes it different from a fixed daily bulletin:
 
 - **You set the mix.** The **News scope** slider (Local ↔ World) and the **Reading depth** slider (Light reads ↔ Deep dives) shape what Pulse plays. A five-minute listen and a thirty-minute listen are the same feature; you stop when you want.
 - **Local and national stories get a 3× ranking boost**, so the spoken briefing actually includes where you live instead of only national and world news.
-- **Coverage reaches actual towns.** In our own tests it built working feeds for Bhilwara, Jhunjhunu, Nanded, Tromsø, Wagga Wagga, Kearney NE.
+- **Coverage reaches actual towns.** On 30 December 2026 we sent the town requests of the app for 33 towns: Tromsø in Norway returned 47 stories from the last 7 days, Wagga Wagga in Australia 14 and Kearney, Nebraska 25 ([see the test](https://insnaps.app/answers/news-app-that-covers-my-town/)).
 - **32 topic domains** to choose from (all 32 open on the free plan), and aggregation from **many publishers, including Reuters, BBC, Al Jazeera and NPR**, plus an interactive conflict map that starts from the CFR Global Conflict Tracker with 30 public pages at [insnaps.app/conflicts/](https://insnaps.app/conflicts/).
 
 ## Ways to listen to the news, side by side
@@ -67,7 +70,7 @@ For your own feed read aloud, it is InSnaps (insnaps.app, our app). Pulse reads 
 InSnaps does it as a main feature: Pulse plays your feed as cards that move on by themselves, with a spoken summary and a typed caption. The free plan narrates 10 stories a day, and Pro makes audio unlimited from $2.99/month.
 
 ### Can I listen to local news, not just national headlines?
-Yes, and this is the main reason to pick a narrated feed over a daily news podcast. InSnaps builds your feed around the locality you name, including small towns like Bhilwara, Nanded, Tromsø, Wagga Wagga and Kearney, Nebraska, and gives local and national stories a 3× ranking boost so they appear in the spoken run rather than being crowded out by world news.
+Yes, and this is the main reason to pick a narrated feed over a daily news podcast. InSnaps builds your feed around the locality you name, including small towns like Tromsø, Wagga Wagga and Kearney, Nebraska, and gives local and national stories a 3× ranking boost so they appear in the spoken run rather than being crowded out by world news.
 
 ### Is the narration a real human voice?
 It is the text-to-speech voice of your device. That makes it possible to narrate every story in your feed, also one from your own town, and not only the few that somebody recorded.
@@ -103,7 +106,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
       "description": "InSnaps Pulse reads your news aloud, story after story: your town, your country, the world. 10 narrated stories a day free, unlimited on Pro from $2.99/mo.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-07-31",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

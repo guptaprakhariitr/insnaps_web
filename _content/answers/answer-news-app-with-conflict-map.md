@@ -4,6 +4,7 @@ description: InSnaps shows the world's conflicts on a map and opens the news on 
 target: news app with a map of current wars and conflicts
 slug: news-app-with-conflict-map
 date: 2026-12-29
+related: /conflicts/, /blog/track-a-war-or-conflict-reliably/
 ---
 
 # Which news app shows a map of current wars and conflicts?

@@ -310,44 +310,162 @@
   {
     "slug": "somalia",
     "title": "Somalia Conflict",
-    "seoTitle": "Somalia Conflict — Al-Shabaab Updates & Security Tracker | InSnaps : Swipe & Share Global News",
-    "h1": "Somalia Conflict Monitor",
+    "seoTitle": "Somalia War 2026: Conflict Map and Who Controls What | InSnaps",
+    "h1": "Somalia War: Who Is Fighting and Who Controls What",
     "region": "Africa",
     "status": "Active War",
     "severity": "significant",
-    "keywords": "somalia conflict al shabaab, somalia war, al shabaab attacks, somalia security",
+    "keywords": "somalia war, somalia conflict, is there a war in somalia, somalia conflict map, who controls somalia, al shabaab, baidoa fighting, somaliland",
     "parties": [
       "Somali Federal Government",
       "Al-Shabaab",
-      "African Union mission (AUSSOM)"
+      "African Union mission (AUSSOM)",
+      "Forces of Abdiaziz Laftagareen"
     ],
-    "summary": "Al-Shabaab continued to advance in Somalia's Hiraan region in November 2026. At the same time, the federal government is in a dispute with the Supreme Court and the opposition over a one-year extension of the president's term.",
+    "summary": "Yes, Somalia is at war with al-Shabaab. The December 2026 Baidoa fighting, the fight over the president's term, a conflict map and a dated timeline.",
     "startYear": 2006,
     "deepLink": "insnaps://conflict/somalia",
-    "reviewed": "25 December 2026",
+    "reviewed": "30 December 2026",
+    "detail": "somalia.html",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "The Somali Digest, UN experts report and Baidoa (27 December 2026)",
+        "https://thesomalidigest.com/panel-of-experts-al-shabaab-south-west-state/"
+      ],
+      [
+        "DNE Africa, al-Shabaab explained (24 December 2026)",
+        "https://africa.dailynewsegypt.com/somalia-al-shabaab-explained/"
+      ],
+      [
+        "Al Jazeera, remittance threat and refugees (27 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers"
+      ],
+      [
+        "Garowe Online, Somalia year in review (December 2026)",
+        "https://garoweonline.com/en/news/somalia/politics/somalia-year-in-review-2026"
+      ],
+      [
+        "UN News, US plan to deport Somali refugees (24 December 2026)",
+        "https://news.un.org/en/story/2026/12/1169073"
+      ],
+      [
+        "US-Somalia, Supreme Court annuls earlier ruling (December 2026)",
+        "https://us-somalia.com/news/somalia-supreme-court-annuls-november-term-ruling-sharif-case/"
+      ],
+      [
+        "Somalia Today, AU mission renewed (24 December 2026)",
+        "https://somaliatoday.com/security/un-extends-au-mission-in-somalia-seeks-base-handover-plan-2026-12-24/"
+      ],
+      [
+        "UN News, humanitarian funding falls (8 December 2026)",
+        "https://news.un.org/en/story/2026/12/1168963"
+      ],
+      [
+        "Al Jazeera, clashes in Baidoa (7 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+      ],
+      [
+        "UN News, famine risk update (25 November 2026)",
+        "https://news.un.org/en/story/2026/11/1168874"
+      ],
+      [
+        "EU Agency for Asylum, Somalia security situation (May 2026)",
+        "https://www.euaa.europa.eu/sites/default/files/publications/2026-05/2026_05_EUAA_COI_Report_Somalia_Security_Situation.pdf"
+      ],
+      [
+        "Kaab TV, Somaliland recognition one year on (December 2026)",
+        "https://en.kaabtv.com/one-year-on-israel-remains-somalilands-only-recognizer/"
+      ],
+      [
+        "UK government travel advice, Somalia (updated 24 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/somalia"
       ]
     ]
   },
   {
     "slug": "libya",
     "title": "Libya Conflict",
-    "seoTitle": "Libya Conflict — Political Crisis & Security Updates | InSnaps : Swipe & Share Global News",
-    "h1": "Libya Conflict Monitor",
+    "seoTitle": "Libya War 2026: Map and Who Controls What Now | InSnaps",
+    "h1": "Libya War and Conflict: Who Controls What Now",
     "region": "Middle East & North Africa",
     "status": "Political Crisis",
     "severity": "limited",
-    "keywords": "libya conflict update, libya war, libya political crisis, libya 2026",
+    "keywords": "libya war, libya conflict, is there a war in libya, libya conflict map, who controls libya, libya civil war 2026, saddam haftar",
     "parties": [
       "Government of National Unity (Tripoli)",
       "Libyan National Army (East)"
     ],
-    "summary": "Libya remains divided between competing governments and armed groups since the 2011 overthrow of Gaddafi. The country's oil wealth, strategic Mediterranean position, and role as a migration transit point make it a persistent source of regional instability.",
+    "summary": "No full-scale war, but Libya is still split. Who controls the west and east, Saddam Haftar's new command, the UN election deal, a map and a timeline.",
     "startYear": 2011,
-    "deepLink": "insnaps://conflict/libya"
+    "deepLink": "insnaps://conflict/libya",
+    "reviewed": "30 December 2026",
+    "detail": "libya.html",
+    "sources": [
+      [
+        "UN mission in Libya, envoy's Security Council briefing (15 December 2026)",
+        "https://unsmil.unmissions.org/en/speeches-and-statements/remarks-of-the-special-representative-of-the-secretary-general-for-libya-hanna-s-tetteh-to-the-security-council-on-the-situation-in-libya"
+      ],
+      [
+        "Al Jazeera, unity talks falter (29 December 2026)",
+        "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter"
+      ],
+      [
+        "Al Jazeera, military unification plan (25 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army"
+      ],
+      [
+        "Al Jazeera, Tripoli airport reopens (25 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure"
+      ],
+      [
+        "Reuters via Arab News, Tripoli body rejects appointment (23 December 2026)",
+        "https://www.arabnews.com/middle-east/libyas-tripoli-parliament-rejects-rival-chambers-appointment-of-army-chief-3017457"
+      ],
+      [
+        "Al Jazeera, who is Saddam Haftar (21 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya"
+      ],
+      [
+        "Al Jazeera, boat sinks off Lampedusa (18 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants"
+      ],
+      [
+        "Security Council Report, Libya forecast (1 December 2026)",
+        "https://www.securitycouncilreport.org/monthly-forecast/2026-12/libya-72.php"
+      ],
+      [
+        "Al Jazeera, two soldiers die after port attack (25 November 2026)",
+        "https://www.aljazeera.com/news/2026/11/25/two-libyan-soldiers-die-after-ukraine-attack-on-russian-vessel"
+      ],
+      [
+        "UN News, Benghazi port attacks (23 November 2026)",
+        "https://news.un.org/en/story/2026/11/1168857"
+      ],
+      [
+        "The National, drone strikes at Zawiya (12 August 2026)",
+        "https://www.thenationalnews.com/news/mena/2026/08/12/drone-strike-cuts-power-near-libyas-zawiya-after-electricity-station-destroyed/"
+      ],
+      [
+        "Human Rights Watch, World Report 2026: Libya",
+        "https://www.hrw.org/world-report/2026/country-chapters/libya"
+      ],
+      [
+        "Council on Foreign Relations, instability in Libya (updated 3 August 2026)",
+        "https://www.cfr.org/global-conflict-tracker/conflict/civil-war-libya"
+      ],
+      [
+        "IOM migrant dataset, round 62 (March to April 2026)",
+        "https://data.humdata.org/dataset/libya-migration-data-migrants-baseline-assessment-iom-dtm"
+      ],
+      [
+        "UNHCR data portal, Libya (data of 1 December 2026)",
+        "https://data.unhcr.org/en/country/lby"
+      ],
+      [
+        "UK government travel advice, Libya (current 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/libya"
+      ]
+    ]
   },
   {
     "slug": "iraq",
@@ -698,47 +816,212 @@
   {
     "slug": "colombia",
     "title": "Colombia Conflict",
-    "seoTitle": "Colombia Conflict: ELN, FARC Dissidents, December 2026 | InSnaps : Swipe & Share Global News",
-    "h1": "Colombia Conflict Monitor",
+    "seoTitle": "Colombia Conflict Map 2026: Is There a War in Colombia? | InSnaps",
+    "h1": "Colombia Conflict: Is There a War, and Who Controls What?",
     "region": "Americas",
     "status": "Active Conflict",
     "severity": "significant",
-    "keywords": "colombia peace process, colombia conflict, eln colombia, farc, colombia violence",
+    "keywords": "colombia conflict, is there a war in colombia, colombia conflict map, who controls colombia, colombia war 2026, eln colombia, farc dissidents, gulf clan",
     "parties": [
       "Colombian Government",
       "ELN",
       "FARC Dissidents",
-      "Criminal Groups"
+      "Gulf Clan"
     ],
-    "summary": "Colombia's military stepped up its campaign against armed groups in 2026. The ELN and other armed groups answer with drones and explosives, and two regional capitals were attacked in November. A new law signed that month ended the earlier 'total peace' policy of talks.",
+    "summary": "Yes, Colombia has armed conflict in several regions. Map of recent attacks, who is fighting, a 2026 timeline, displacement figures and travel advice.",
     "startYear": 1964,
     "deepLink": "insnaps://conflict/colombia",
-    "reviewed": "25 December 2026",
+    "reviewed": "30 December 2026",
+    "detail": "colombia.html",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "OCHA, humanitarian impact January to November 2026 (23 December 2026)",
+        "https://www.unocha.org/publications/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026-23-de-diciembre-de-2026"
+      ],
+      [
+        "OCHA Colombia country page (read 30 December 2026)",
+        "https://www.unocha.org/colombia"
+      ],
+      [
+        "ColombiaOne, UN figures for 2026 (24 December 2026)",
+        "https://colombiaone.com/2026/12/24/colombias-armed-conflict-affected-2-6-million-people-in-2026-un-says/"
+      ],
+      [
+        "Human Rights Watch, abuses in Catatumbo (23 November 2026)",
+        "https://www.hrw.org/news/2026/11/23/armed-groups-abuses-continue-in-border-areas"
+      ],
+      [
+        "Al Jazeera, six soldiers killed (13 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+      ],
+      [
+        "Hurriyet Daily News (AFP), Ábrego drone attack (14 December 2026)",
+        "https://www.hurriyetdailynews.com/six-soldiers-killed-in-drone-attack-in-colombia-230539"
+      ],
+      [
+        "Al Jazeera, air strike in Antioquia (11 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike"
+      ],
+      [
+        "Xinhua, governor of Antioquia on the strike (10 December 2026)",
+        "https://english.news.cn/20261210/10cd6bb91b4f49419e8294164da9779e/c.html"
+      ],
+      [
+        "Al Jazeera, killings in Cauca (14 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+      ],
+      [
+        "Al Jazeera, festival explosion in Inzá (15 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia"
+      ],
+      [
+        "Türkiye Today, Quinchía shooting (21 December 2026)",
+        "https://www.turkiyetoday.com/world/8-killed-7-injured-in-armed-attack-in-western-colombia-3234935"
+      ],
+      [
+        "ColombiaOne, attack near the presidential palace (18 December 2026)",
+        "https://colombiaone.com/2026/12/18/attack-near-presidential-palace/"
+      ],
+      [
+        "ColombiaOne, Villavicencio car bomb (24 November 2026)",
+        "https://colombiaone.com/2026/11/24/colombia-violence-villavicencio-car-bomb/"
+      ],
+      [
+        "Boyacá 7 Días (EFE), ELN warning for Christmas (19 December 2026)",
+        "https://boyaca7dias.com.co/2026/12/19/eln-alerta-de-posibles-ataques-de-disidencias-farc-durante-navidad-en-noreste-de-colombia/"
+      ],
+      [
+        "Asuntos Legales, end of talks and Law 2640 (30 November 2026)",
+        "https://www.asuntoslegales.com.co/actualidad/de-la-espriella-cerro-las-mesas-de-la-paz-total-y-abrio-la-via-del-sometimiento-4537119"
+      ],
+      [
+        "TimesLIVE (Reuters), surrender law (4 November 2026)",
+        "https://www.timeslive.co.za/news/world/2026-11-04-colombia-toughens-peace-terms-offered-to-illegal-armed-groups/"
+      ],
+      [
+        "InSight Crime, ELN profile (updated November 2026)",
+        "https://insightcrime.org/colombia-organized-crime-news/eln-profile/"
+      ],
+      [
+        "Al Jazeera, arrests after attacks on media (4 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets"
+      ],
+      [
+        "Al Jazeera, security crackdown (26 November 2026)",
+        "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown"
+      ],
+      [
+        "UK government, Colombia travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/colombia"
+      ],
+      [
+        "Government of Canada, Colombia travel advice (read 30 December 2026)",
+        "https://travel.gc.ca/destinations/colombia"
       ]
     ]
   },
   {
     "slug": "mexico-drug-war",
     "title": "Mexico Drug War",
-    "seoTitle": "Mexico Drug War — Cartel Violence & Security Updates | InSnaps : Swipe & Share Global News",
-    "h1": "Mexico Drug War Monitor",
+    "seoTitle": "Mexico Cartel Map 2026: Is Mexico at War? Is It Safe? | InSnaps",
+    "h1": "Mexico Drug War: Cartel Map, Who Is Fighting, and Is It Safe?",
     "region": "Americas",
     "status": "Active Conflict",
     "severity": "significant",
-    "keywords": "mexico cartel violence, mexico drug war, mexico conflict, sinaloa cartel, cjng",
+    "keywords": "mexico cartel map, is mexico at war, is mexico safe, mexico drug war, mexico cartel violence 2026, who controls mexico, sinaloa cartel, cjng",
     "parties": [
       "Mexican Government",
       "Sinaloa Cartel",
       "CJNG",
-      "Various Criminal Organizations"
+      "Other criminal groups"
     ],
-    "summary": "Mexico's drug war continues to claim tens of thousands of lives annually as powerful cartels battle each other and the state for control of drug trafficking routes, territory, and illicit economies. The violence has increasingly impacted civilian populations.",
+    "summary": "Mexico's cartel violence in late 2026: map, which groups are reported in which state, Mazatlán killings, Trump's warning and official travel advice.",
     "startYear": 2006,
-    "deepLink": "insnaps://conflict/mexico-drug-war"
+    "deepLink": "insnaps://conflict/mexico-drug-war",
+    "reviewed": "30 December 2026",
+    "detail": "mexico-drug-war.html",
+    "sources": [
+      [
+        "CFR Global Conflict Tracker, criminal violence in Mexico (read 30 December 2026)",
+        "https://www.cfr.org/global-conflict-tracker/conflict/criminal-violence-mexico"
+      ],
+      [
+        "Human Rights Watch, military-style war on cartels (18 December 2026)",
+        "https://www.hrw.org/news/2026/12/18/a-military-style-war-on-latin-american-cartels-is-doomed-from-the-start"
+      ],
+      [
+        "InSight Crime, Sinaloa Cartel profile (updated 27 November 2026)",
+        "https://insightcrime.org/mexico-organized-crime-news/sinaloa-cartel-profile/"
+      ],
+      [
+        "InSight Crime, CJNG profile (updated 8 October 2026)",
+        "https://insightcrime.org/mexico-organized-crime-news/jalisco-cartel-new-generation/"
+      ],
+      [
+        "InSight Crime, Northeast Cartel profile (updated 15 October 2026)",
+        "https://insightcrime.org/mexico-organized-crime-news/northeast-cartel/"
+      ],
+      [
+        "InSight Crime, Gulf Cartel profile (updated 7 August 2026)",
+        "https://insightcrime.org/mexico-organized-crime-news/gulf-cartel-profile/"
+      ],
+      [
+        "InSight Crime, Familia Michoacana profile (updated 23 November 2026)",
+        "https://insightcrime.org/mexico-organized-crime-news/familia-michoacana-mexico-profile/"
+      ],
+      [
+        "Infobae, killings in Sinaloa (29 December 2026)",
+        "https://www.infobae.com/mexico/2026/12/29/fin-de-ano-sangriento-en-sinaloa-asesinan-a-18-personas-en-un-dia-12-de-ellas-en-mazatlan/"
+      ],
+      [
+        "Infobae, Sheinbaum answers Trump (29 December 2026)",
+        "https://infobae.com/mexico/2026/12/29/claudia-sheinbaum-responde-a-trump-tras-posicionamiento-sobre-cuba-nos-estamos-encargando-del-narcotrafico-en-mexico"
+      ],
+      [
+        "The Defense Post, Trump on Mexico (29 December 2026)",
+        "https://thedefensepost.com/2026/12/29/trump-mexico-cartels-land/"
+      ],
+      [
+        "ABC News (AP), Valle de Bravo (23 December 2026)",
+        "https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704"
+      ],
+      [
+        "ABC News (AP), attacks on influencers (18 December 2026)",
+        "https://abcnews.com/Technology/wireStory/cartels-gunning-social-media-influencers-mexico-139031195"
+      ],
+      [
+        "Al Jazeera, bombs in Zacatecas (2 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war"
+      ],
+      [
+        "PBS News (AP), capture of El Chapo Isidro (21 November 2026)",
+        "https://www.pbs.org/newshour/world/mexico-detains-top-cartel-boss-el-chapo-isidro-setting-off-a-burst-of-violence-in-sinaloa"
+      ],
+      [
+        "Publimetro, government homicide figures (9 December 2026)",
+        "https://www.publimetro.com.mx/nacional/2026/12/09/homicidios-mexico-reduccion-noviembre-2026/"
+      ],
+      [
+        "CP24 (CNN), new cartel leaders (25 December 2026)",
+        "https://www.cp24.com/news/world/2026/12/25/meet-the-new-generation-of-mexicos-criminal-underworld/"
+      ],
+      [
+        "KJZZ / AZPM, missing people (2 October 2026)",
+        "https://www.azpm.org/news/2026-10-02/231440-mexico-says-murders-are-down-these-mothers-are-still-searching-for-their-missing-children"
+      ],
+      [
+        "PBS News (AP), INEGI displacement figures (25 September 2026)",
+        "https://www.pbs.org/newshour/world/violence-has-displaced-more-than-half-a-million-mexican-households-in-past-5-years"
+      ],
+      [
+        "UK government, Mexico travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/mexico"
+      ],
+      [
+        "Government of Canada, Mexico travel advice (updated 3 December 2026)",
+        "https://travel.gc.ca/destinations/mexico"
+      ]
+    ]
   },
   {
     "slug": "kashmir",
