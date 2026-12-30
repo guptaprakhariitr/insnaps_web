@@ -36,7 +36,8 @@ def text(s):
     s = re.sub(r"<(script|style)\b.*?</\1>", " ", s, flags=re.S)
     s = re.sub(r"</(li|p|td|th|tr|h\d)>", " ", s)
     s = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
-    return re.sub(r"^The short answer:\s*", "", s)
+    s = re.sub(r"^(The )?[Ss]hort answer:\s*", "", s)
+    return s[:1].upper() + s[1:]
 
 
 def body(page):

@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insnaps.app/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insnaps.app/live/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,13 +25,13 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/news/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -72,14 +72,17 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/ukraine-russia/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/ukraine-russia-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/israel-palestine/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/israel-palestine-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/sudan-civil-war/</loc>
@@ -103,9 +106,10 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/ethiopia-tigray/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/ethiopia-tigray-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/dr-congo/</loc>
@@ -123,13 +127,16 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/india-pakistan/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/taiwan-strait/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/taiwan-strait-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/south-china-sea/</loc>
@@ -140,8 +147,10 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/north-korea/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/north-korea-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/somalia/</loc>
@@ -159,8 +168,10 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/iraq/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/iraq-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/armenia-azerbaijan/</loc>
@@ -178,13 +189,17 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/central-african-republic/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/central-african-republic-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/south-sudan/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/south-sudan-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/afghanistan/</loc>
@@ -194,9 +209,10 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/lebanon/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/lebanon-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/iran-tensions/</loc>
@@ -214,8 +230,10 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/cameroon-anglophone/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://insnaps.app/conflicts/assets/cameroon-anglophone-conflict-map-december-2026.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/mozambique-cabo-delgado/</loc>
@@ -240,6 +258,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/kashmir/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -522,37 +541,37 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/africa-conflicts/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/geopolitics-sanctions/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/global-conflicts/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/middle-east-conflict/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/military-defense-news/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://insnaps.app/blog/ukraine-russia-war/</loc>
-    <lastmod>2026-12-30T10:57:13+00:00</lastmod>
+    <lastmod>2026-12-30T11:13:09+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
