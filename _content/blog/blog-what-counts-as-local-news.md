@@ -1,88 +1,106 @@
-# What Actually Counts as "Local News" in a News App? Named Localities vs Metro Markets
+# What is local news? Definition, examples and how to find it
 
-_Published 1 August 2026 · Updated 29 December 2026_
+_Published 1 August 2026 · Updated 30 December 2026_
 
-**The short answer:** In most news apps, "local" does not mean *your town*; it means the nearest **media market**, a metro-sized region the app already has indexed publishers for. So if you live thirty or ninety kilometres from a big city, "news near me" quietly resolves to that city's traffic, that city's council, that city's crime blotter, and your own town never appears. The fix is an app that treats a **named locality** as a first-class place rather than rounding it up to a market. InSnaps is built that way: you search for your town by name, a **News scope** slider sets how far your headlines travel (local to global), and local and national stories get a **3×** ranking boost so they don't get buried under world news. It is free to start. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** Local news is reporting about events and decisions that mainly affect people in one area, such as a town, city or county. Typical examples are council votes, school changes, road closures, crime, local weather and local elections. National news covers matters that affect the whole country.
 
-## What "near me" actually resolves to
+## Local news definition
 
-Move to a new country and the same thing tends to happen on day one. You open a news app, it asks for your location, you allow it, and the feed fills with the capital. Not your district. The capital, ninety minutes away, whose ring-road closures you will never drive.
+A story is local when the place is the point. Ask one question: who has to act or adjust because of it? If the answer is mostly the people of one town or district, it is local news.
 
-Here is what is actually happening. When an app says "news near me," it almost never runs a query for *your coordinates*. It runs a query for the nearest **entity it already knows about**, and those entities are markets, not towns. In the US the vocabulary is borrowed from television: a **designated market area**, a metro-shaped region built for selling ad inventory, not for telling you what happened on your street. Everywhere else the shape is fuzzier but the logic is identical: a handful of big-city hubs, and everyone within a wide radius assigned to the nearest one.
+A 2012 literature review prepared for the US Federal Communications Commission listed eight information needs that communities share. They make a practical checklist of what good local coverage should include:
 
-So the app isn't lying exactly. It's answering a different question. You asked "what happened here." It answered "what happened in the largest place near here that we have publishers for."
+1. Emergencies and public safety
+2. Health
+3. Education
+4. Transport
+5. Environment and planning
+6. Economic opportunities, such as jobs
+7. Civic life, such as local institutions and groups
+8. Politics, including local candidates and policies
 
-## Named locality vs metro market — the distinction that explains everything
+## Local news examples
 
-Two mental models. Once you see them, every news app on your phone sorts into one within ninety seconds.
+These events usually count as local news:
 
-**Metro market.** The unit of coverage is a region, and you're placed into it by proximity. Your feed is the feed everyone else in that region gets. There is no version of the product where "Setúbal" and "Lisbon" are different answers: same bucket, different pin. This is why the coverage feels *plausible but useless*: real journalism about real events, just not yours.
+- The council approves a new housing site next to your road.
+- A water company tells one district to boil its water.
+- The school board changes start times.
+- A major employer in town announces job cuts.
+- A bridge closes for six weeks.
+- Candidates for mayor set out their plans.
+- A storm warning covers your county.
 
-**Named locality.** The unit of coverage is the place you typed, stored as a place rather than a radius. Two people forty kilometres apart get genuinely different feeds. When something happens in your town it surfaces *as a local story*, at local priority, rather than competing with an election on the other side of the planet.
+In the UK, [Ofcom's 2026 news consumption report](https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/adult-and-childrens-news-consumption-survey-2026/news-consumption-in-the-uk-2026_research-findings.pdf) found that 95% of adults access local news and information. Local weather was the most valued type.
 
-Many mainstream aggregators are model one. The tell is the settings screen: if the only local control is a GPS permission toggle, you're in a market. If you can *type a place name and have it stick*, you're at least near model two.
+## Local vs national news
 
-The consequence for anyone who has moved abroad is brutal and specific: apps built around US markets often cover no towns abroad, and apps built around your new country's markets often cover only its biggest cities. Land somewhere that is neither a capital nor a suburb of one and you fall through the gap entirely.
+The difference is who is affected, not where the reporter sits.
 
-## Why smaller places quietly disappear
+- **Local:** your hospital closes its night clinic.
+- **National:** the government changes how all hospitals are funded.
+- **World:** a health agency declares an emergency across several countries.
 
-There's a second layer under the market problem, and it's not the apps' fault: in a lot of places there is genuinely less to index than there used to be. Northwestern's Medill *State of Local News 2025* report counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. That's the US, which is the best-measured case; the pattern is not unique to it.
+One subject can move between levels. A national school funding law becomes local news when your district says which classes it will cut. A town fire becomes national news if it raises a safety question for the whole country.
 
-Put those together and you get the experience most people actually have. The supply of small-place reporting thinned out, and the apps' default behaviour (round up to the nearest market) hides the thinning instead of showing it. You don't get an empty local section that sends you looking elsewhere. You get a *full* local section about somewhere else, which is much worse, because it feels like coverage.
+A story from a big city 50 miles away is not automatically your local news. It may be regional news. That is useful, but it does not replace a report about your own town. When you read a "near you" section, check which place each story names.
 
-## What "good local" looks like in an app, concretely
+## What is a local news app?
 
-Forget marketing copy. Here is what to check, in order:
+A local news app shows stories for a chosen place. Some belong to one publisher. Others are aggregators, which gather headlines from many outlets and link to the originals.
 
-1. **Can you type a place name?** Not "allow location", type it. If the field only accepts big cities from a dropdown of twenty, that's a market list wearing a search box.
-2. **Does the name stick after a restart?** A location that resets to metro-default is a market lookup with extra steps.
-3. **Is local *weighted*, or just *present*?** Nobody checks this one. An app can include your town's story and still rank it 340th behind wire copy. InSnaps gives local and national stories a **3×** ranking boost so they clear the noise floor of world news.
-4. **Can you change the mix?** InSnaps has two sliders: **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives). A single "personalise" switch you cannot tune is not a control, it's a mood.
-5. **Can you follow the place itself?** In InSnaps you can search your town's name and follow it as a topic. That pulls every story the app finds that names your town, from many publishers, each labelled with its source.
-6. **Do you get world news in the same place?** The reason people tolerate market-rounding is that they don't want two apps. Your town *and* the world in one scroll is the only version that survives a real morning.
+InSnaps, our app, is an aggregator for local and world news. You name your town, and each card shows the publisher. A News scope slider moves the mix between local and world, and local and national stories get a 3× ranking boost. We ran a [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026. Counting the last seven days, Swansea in Wales returned 70 stories, Kearney in Nebraska 25 and Wagga Wagga in Australia 14.
 
-## Market-first vs locality-first, side by side
+## How to find local news online for your town
 
-| | Locality-first app (InSnaps) | Metro-market app |
+1. **Set up one feed.** Name your town in InSnaps, or follow the town as a topic.
+2. **Search the town name with the word "news".** Note which outlets report from the town itself.
+3. **Check your local public broadcaster.** Look for its regional page or local radio station.
+4. **Visit official sites.** Councils, school districts and police publish notices there.
+5. **Check dates and places.** Make sure the story is recent and concerns your town, not another with the same name.
+
+| Way | Good for | Watch for |
 |---|---|---|
-| How your place is decided | The place name you set, stored as a place | Nearest indexed metro, by radius |
-| Two readers 40 km apart | Genuinely different feeds | Identical feed |
-| Local control | City search + local↔world and depth sliders | GPS permission toggle |
-| Where your town's story ranks | Boosted (InSnaps: local and national 3×) | Same pool as world news |
-| Outside the big metros | Covered when an outlet reports on it | Silently substituted |
-| Outside the US | Works for a named town in any country | Usually unsupported |
-| On a quiet day | A short local section, all about your town | Plausible coverage of the wrong place |
+| **InSnaps (our app)** | One feed for your town and the world, with named publishers | Shows what outlets publish about your town |
+| A local outlet's website or newsletter | Reporting from people who know the area | One newsroom's choice of stories |
+| Public broadcaster regional pages and radio | Headlines, weather and emergencies | Regions can cover many towns |
+| Official council and school pages | Exact notices, dates and documents | They announce rather than investigate |
+| Social media groups | Quick tips from neighbours | Claims may be unchecked |
 
-## Good to know
+Sometimes a search turns up very little because no one is reporting there. Our post on [what a news desert is](/blog/news-deserts-what-to-do/) explains how to check and what to do next.
 
-Some days your local section is short. That is information: nothing filled the space with news from another city.
+## How to judge a local story
 
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Free plan.** Full feed with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads.
-- **Price.** Pro is $2.99/month or $24.99/year in the US, and your app store shows your local price.
-- **Sources.** InSnaps links to the original publishers, and each story names its outlet.
+- **Who reported it?** Look for a named publisher or writer.
+- **What is the evidence?** Good reports name documents, officials or witnesses.
+- **When was it published?** Old stories often circulate again.
+- **Is it an advert?** Sponsored content should carry a label.
+- **Does a second source agree?** Check before you share a serious claim.
+
+Apply these questions to any outlet, large or small. A short report that names its evidence is more useful than a long one that does not say where its facts came from.
 
 ## FAQ
 
-**What does "local news" actually mean in a news app?** In most apps it means the nearest media market, a metro-sized region the app has indexed publishers for, rather than your specific town. Your location is resolved to that market by proximity, so everyone within a wide radius receives the same "local" feed.
+**What is considered local news?** Any report whose main effect is on one community. Council decisions, schools, policing, traffic, weather, businesses and local sport usually qualify.
 
-**Why does my news app show a big city instead of my town?** Because it rounded your position up to the nearest market. This is a design default, not a bug: the app's unit of coverage is a region, so the closest large hub is the best answer it can give. Apps that let you set a named locality avoid this by storing the place you chose rather than a radius.
+**What is the difference between local and national news?** Scale of effect. A change that touches one town belongs to local coverage, while a change that applies across a whole country is national.
 
-**What's the difference between a named locality and a metro market?** A metro market is a region you're assigned to by distance, shared by everyone nearby. A named locality is a specific place you set by name, so two readers forty kilometres apart get different feeds. InSnaps uses the named-locality model and gives local and national stories a 3× ranking boost so they aren't buried by world news.
+**What is a local news app?** It is an app that shows stories tied to a place you choose. It may carry one publisher's work or gather headlines from many.
 
-**Does this affect people outside the US?** Yes, often more severely. Market-based apps built for one country often cover no towns in another, and country-specific apps often cover only the largest cities. Anyone living outside a capital or its suburbs tends to fall through the gap entirely.
+**How do I find local news online for my town?** Start with a feed set to your town. Then search its name with "news" and confirm important items on a local outlet or official page.
 
-**Can any app cover a town where the local paper closed?** Not fully. Medill's *State of Local News 2025* counted 212 US counties with no local news source at all and another 1,525 counties with only one. An app can surface whatever exists and stop substituting a distant city for your town, but it cannot create reporting that nobody is doing.
+**Why can I find so little news about my town?** There may be few reporters covering it. In the US, Medill's 2026 report counted 234 counties with no locally based news source.
 
 ## Sources
-- 212 US counties with no local news source at all, another 1,525 with only one, close to 3,500 newspapers lost since 2005 (almost 40%), a little more than 5,400 left: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
-- Media market / designated market area as the standard unit of "local" media geography: https://en.wikipedia.org/wiki/Media_market
-- InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
-- InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
+
+- Friedland and others, Review of the Literature Regarding Critical Information Needs of the American Public, 2012: https://annenberg.usc.edu/sites/default/files/wp-content/uploads/2012/06/FCCLitFinal.pdf
+- Ofcom, News Consumption in the UK 2026: https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/online-research/adult-and-childrens-news-consumption-survey-2026/news-consumption-in-the-uk-2026_research-findings.pdf
+- Medill, The State of Local News 2026: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/
+- InSnaps, our test of 33 towns: https://insnaps.app/answers/news-app-that-covers-my-town/
 
 ## Related reading
-- [Your town has no local paper. Now what?](/blog/news-deserts-what-to-do/)
-- [What is the best way to get local and world news in one place?](/blog/local-and-world-news-in-one-place/)
+
+- [Local and world news in one app](/answers/local-and-world-news-in-one-app/)
 
 ## Structured Data (JSON-LD)
 
@@ -92,19 +110,54 @@ Some days your local section is short. That is information: nothing filled the s
   "@graph": [
     {
       "@type": "Article",
-      "headline": "What Actually Counts as \"Local News\" in a News App? Named Localities vs Metro Markets",
-      "description": "Why most news apps resolve 'near me' to the nearest media market instead of your town, how to tell a market-first app from a locality-first one, and how InSnaps handles local news.",
+      "headline": "What is local news? Definition, examples and how to find it",
+      "description": "Local news is reporting about events and decisions that mainly affect people in one area, such as a town, city or county. Typical examples are council…",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "What does \"local news\" actually mean in a news app?", "acceptedAnswer": {"@type": "Answer", "text": "In most apps it means the nearest media market, a metro-sized region the app has indexed publishers for, rather than your specific town. Your location is resolved to that market by proximity, so everyone within a wide radius receives the same local feed."}},
-        {"@type": "Question", "name": "Why does my news app show a big city instead of my town?", "acceptedAnswer": {"@type": "Answer", "text": "Because it rounded your position up to the nearest market. This is a design default, not a bug: the app's unit of coverage is a region, so the closest large hub is the best answer it can give. Apps that let you set a named locality avoid this by storing the place you chose rather than a radius."}},
-        {"@type": "Question", "name": "What's the difference between a named locality and a metro market?", "acceptedAnswer": {"@type": "Answer", "text": "A metro market is a region you're assigned to by distance, shared by everyone nearby. A named locality is a specific place you set by name, so two readers forty kilometres apart get different feeds. InSnaps uses the named-locality model and gives local and national stories a 3x ranking boost so they aren't buried by world news."}},
-        {"@type": "Question", "name": "Does this affect people outside the US?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, often more severely. Market-based apps built for one country often cover no towns in another, and country-specific apps often cover only the largest cities. Anyone living outside a capital or its suburbs tends to fall through the gap entirely."}},
-        {"@type": "Question", "name": "Can any app cover a town where the local paper closed?", "acceptedAnswer": {"@type": "Answer", "text": "Not fully. Medill's State of Local News 2025 counted 212 US counties with no local news source at all and another 1,525 counties with only one. An app can surface whatever exists and stop substituting a distant city for your town, but it cannot create reporting that nobody is doing."}}
+        {
+          "@type": "Question",
+          "name": "What is considered local news?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any report whose main effect is on one community. Council decisions, schools, policing, traffic, weather, businesses and local sport usually qualify."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between local and national news?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Scale of effect. A change that touches one town belongs to local coverage, while a change that applies across a whole country is national."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a local news app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is an app that shows stories tied to a place you choose. It may carry one publisher's work or gather headlines from many."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I find local news online for my town?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with a feed set to your town. Then search its name with \"news\" and confirm important items on a local outlet or official page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can I find so little news about my town?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There may be few reporters covering it. In the US, Medill's 2026 report counted 234 counties with no locally based news source."
+          }
+        }
       ]
     }
   ]

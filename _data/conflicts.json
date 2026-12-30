@@ -45,37 +45,210 @@
   {
     "slug": "sudan-civil-war",
     "title": "Sudan Civil War",
-    "seoTitle": "Sudan Civil War — Crisis Updates & Humanitarian Tracker | InSnaps : Swipe & Share Global News",
-    "h1": "Sudan Civil War Monitor",
+    "seoTitle": "Sudan War Map 2026: Who Controls Sudan Now? | InSnaps",
+    "h1": "Sudan War: What Is Happening Now, and Who Controls What",
     "region": "Africa",
     "status": "Active War",
     "severity": "critical",
-    "keywords": "sudan war 2026, sudan crisis, sudan civil war, rsf sudan, sudan conflict update",
+    "keywords": "sudan war, sudan civil war, sudan conflict map, who controls sudan, is there a war in sudan, rsf, darfur, gallabat december 2026",
     "parties": [
       "Sudanese Armed Forces (SAF)",
       "Rapid Support Forces (RSF)"
     ],
-    "summary": "Sudan's civil war, which erupted in April 2023 between the Sudanese Armed Forces and the Rapid Support Forces, has created one of the world's worst humanitarian crises. Millions have been displaced and the conflict has destabilized the broader Sahel region.",
+    "summary": "Yes, Sudan is at war. In December 2026 the army and the RSF also clashed near Ethiopia. Who controls what, a map, a dated timeline and the human toll.",
     "startYear": 2023,
-    "deepLink": "insnaps://conflict/sudan-civil-war"
+    "deepLink": "insnaps://conflict/sudan-civil-war",
+    "reviewed": "30 December 2026",
+    "detail": "sudan-civil-war.html",
+    "sources": [
+      [
+        "Al Jazeera, the year in numbers (30 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger"
+      ],
+      [
+        "Al Jazeera, border fighting (29 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+      ],
+      [
+        "Middle East Monitor, Burhan’s vow (29 December 2026)",
+        "https://www.middleeastmonitor.com/20261229-sudans-burhan-vows-to-defeat-rsf-in-kordofan-darfur-and-eastern-sudan-within-days/"
+      ],
+      [
+        "The Defense Post, Egypt’s warning (29 December 2026)",
+        "https://thedefensepost.com/2026/12/29/egypt-warns-attack-sudan/"
+      ],
+      [
+        "Al Jazeera, Gallabat and Ethiopia (27 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+      ],
+      [
+        "Daily News Egypt, both sides claim Gallabat (December 2026)",
+        "https://africa.dailynewsegypt.com/gallabat-rsf-militia-claim/"
+      ],
+      [
+        "UN News, Blue Nile displacement (23 December 2026)",
+        "https://news.un.org/en/story/2026/12/1169061"
+      ],
+      [
+        "The Defense Post, strikes on Nyala (21 December 2026)",
+        "https://thedefensepost.com/2026/12/21/un-drone-strikes-darfur-camp/"
+      ],
+      [
+        "Security Council Report, Sudan briefing (December 2026)",
+        "https://www.securitycouncilreport.org/whatsinblue/2026/12/sudan-briefing-9.php"
+      ],
+      [
+        "The Defense Post, truce rejected (11 December 2026)",
+        "https://thedefensepost.com/2026/12/11/sudan-truce-imposed-outside/"
+      ],
+      [
+        "Anadolu Agency, North Kordofan (9 December 2026)",
+        "https://www.aa.com.tr/en/africa/sudanese-army-retakes-area-in-north-kordofan-from-rsf-military-sources/4152541"
+      ],
+      [
+        "Sudans Post, map of control (17 November 2026)",
+        "https://www.sudanspost.com/territorial-control-map-sudan-conflict-as-of-november-17-2026/"
+      ],
+      [
+        "Al Jazeera, UN genocide finding (9 July 2026)",
+        "https://www.aljazeera.com/news/2026/7/9/un-probe-finds-mass-killings-gang-rapes-by-sudans-rsf-amount-to-genocide"
+      ],
+      [
+        "Xinhua, government returns to Khartoum (11 January 2026)",
+        "https://english.news.cn/20260111/30da22597dfd4ca78d8e756598b03b65/c.html"
+      ],
+      [
+        "Council on Foreign Relations, conflict tracker",
+        "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan"
+      ],
+      [
+        "EU Agency for Asylum, West Kordofan and Abyei",
+        "https://www.euaa.europa.eu/coi/29-west-kordofan-including-disputed-abyei-area/291-actors-involved-and-territorial-control"
+      ],
+      [
+        "EU Agency for Asylum, Red Sea state and Halaib",
+        "https://www.euaa.europa.eu/coi/218-red-sea/2181-actors-involved-and-territorial-control"
+      ],
+      [
+        "UK government travel advice",
+        "https://www.gov.uk/foreign-travel-advice/sudan"
+      ]
+    ]
   },
   {
     "slug": "myanmar-civil-war",
     "title": "Myanmar Civil War",
-    "seoTitle": "Myanmar Civil War — Resistance Updates & Conflict Tracker | InSnaps : Swipe & Share Global News",
-    "h1": "Myanmar Civil War Monitor",
+    "seoTitle": "Myanmar War 2026: Who Controls Myanmar Now? | InSnaps",
+    "h1": "Myanmar Civil War: Who Controls What, and What Is Happening Now",
     "region": "Asia",
     "status": "Active War",
     "severity": "critical",
-    "keywords": "myanmar conflict, myanmar war, myanmar civil war 2026, myanmar resistance, myanmar military junta",
+    "keywords": "myanmar war, is there a war in myanmar, myanmar civil war, who controls myanmar, myanmar conflict, myanmar civil war timeline, burma war",
     "parties": [
-      "Military Junta (Tatmadaw)",
-      "People's Defense Forces (PDF)",
-      "Ethnic Armed Organizations"
+      "Military and military-backed government",
+      "People's Defence Forces (PDF)",
+      "Ethnic armed organisations",
+      "National Unity Government (NUG)"
     ],
-    "summary": "Myanmar has been engulfed in civil war since the military coup of February 2021. Resistance forces, including ethnic armed organizations and civilian defense groups, have mounted a sustained insurgency against the junta, with significant territorial shifts occurring across the country.",
+    "summary": "Yes, Myanmar is at war. December 2026: peace talks without major rebel groups, air strikes, who holds which places, a dated timeline and the human cost.",
     "startYear": 2021,
-    "deepLink": "insnaps://conflict/myanmar-civil-war"
+    "reviewed": "30 December 2026",
+    "detail": "myanmar-civil-war.html",
+    "deepLink": "insnaps://conflict/myanmar-civil-war",
+    "sources": [
+      [
+        "Radio Free Asia, peace talks without major groups (30 December 2026)",
+        "https://www.rfa.org/english/myanmar/2026/12/30/myanmar-junta-peace-talk-skepticism/"
+      ],
+      [
+        "Al Jazeera, Christmas pause (23 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"
+      ],
+      [
+        "Burma News International, Arakan Army near Sittwe (23 December 2026)",
+        "https://www.bnionline.net/en/news/arakan-army-steps-offensive-near-sittwe-junta-relies-air-support"
+      ],
+      [
+        "Burma News International, Demoso air strike (December 2026)",
+        "https://www.bnionline.net/en/news/demoso-airstrike-kills-five-women-leaves-8-month-old-baby-critical-condition"
+      ],
+      [
+        "Burma News International, Kawkareik villagers flee (December 2026)",
+        "https://www.bnionline.net/en/news/residents-flee-kawtbein-and-kawk-paok-amid-fears-artillery-and-drone-attacks"
+      ],
+      [
+        "Burma News International, fighting in Lawksawk (December 2026)",
+        "https://www.bnionline.net/en/news/fighting-intensifies-between-rcssssa-and-myanmar-junta"
+      ],
+      [
+        "Burma News International, Arakan Army answers disarmament call (21 December 2026)",
+        "https://www.bnionline.net/en/news/aa-tells-myanmar-junta-halt-airstrikes-and-offensives-calling-disarmament"
+      ],
+      [
+        "Burma News International, peace conference plan (19 December 2026)",
+        "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited"
+      ],
+      [
+        "Burma News International, Indaw travel ban (December 2026)",
+        "https://www.bnionline.net/en/news/indaw-town-and-two-mile-radius-declared-operational-zone-travel-banned"
+      ],
+      [
+        "Asia News Network, military says it retook Kanpetlet (17 December 2026)",
+        "https://asianews.network/myanmars-kanpetlet-town-fully-recaptured-by-military-forces/"
+      ],
+      [
+        "Burma News International, Bhamo fighting (15 December 2026)",
+        "https://www.bnionline.net/en/news/fighting-continues-bhamo-junta-pushes-toward-mansi-kia-says"
+      ],
+      [
+        "Reuters via The Kathmandu Post, new peace plan (14 December 2026)",
+        "https://kathmandupost.com/world/2026/12/14/myanmar-s-military-backed-government-prepares-new-peace-plan-to-engage-rebels"
+      ],
+      [
+        "UN OCHA, 2027 humanitarian appeal (9 December 2026)",
+        "https://www.unocha.org/publications/report/myanmar/un-and-humanitarian-partners-appeal-us2-billion-assist-111-million-people-myanmar-2027"
+      ],
+      [
+        "UN News, Security Council and air strikes (7 December 2026)",
+        "https://news.un.org/en/story/2026/12/1168947"
+      ],
+      [
+        "Al Jazeera, protests against genocide ruling (4 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+      ],
+      [
+        "UN News, UNICEF on children (2 December 2026)",
+        "https://news.un.org/en/story/2026/12/1168915"
+      ],
+      [
+        "AP via Anchorage Daily News, air strikes (29 November 2026)",
+        "https://www.adn.com/nation-world/2026/11/29/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/"
+      ],
+      [
+        "Council on Foreign Relations, Myanmar (updated 23 November 2026)",
+        "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar"
+      ],
+      [
+        "Human Rights Watch, genocide ruling (19 November 2026)",
+        "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
+      ],
+      [
+        "Al Jazeera, how the military is regaining ground (30 August 2026)",
+        "https://www.aljazeera.com/amp/news/2026/8/30/air-raids-conscripts-and-china-how-myanmars-military-is-regaining-ground"
+      ],
+      [
+        "AP via WTOP, two border towns (May 2026)",
+        "https://wtop.com/news/2026/05/myanmar-military-recaptures-2-strategic-border-towns-from-ethnic-militias/"
+      ],
+      [
+        "Al Jazeera, Aung San Suu Kyi moved to house arrest (30 April 2026)",
+        "https://www.aljazeera.com/amp/news/2026/4/30/myanmars-former-leader-aung-san-suu-kyi-moved-from-prison-to-house-arrest"
+      ],
+      [
+        "UK government, Myanmar travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/myanmar"
+      ]
+    ]
   },
   {
     "slug": "yemen-war",
@@ -166,26 +339,91 @@
   {
     "slug": "dr-congo",
     "title": "DR Congo Conflict",
-    "seoTitle": "DR Congo War — M23 Updates & Eastern Congo Crisis | InSnaps : Swipe & Share Global News",
-    "h1": "DR Congo Conflict Monitor",
+    "seoTitle": "DR Congo War Map: Who Controls Eastern Congo? | InSnaps",
+    "h1": "DR Congo War: What Is Happening in Eastern Congo, and Why",
     "region": "Africa",
     "status": "Active War",
     "severity": "critical",
-    "keywords": "congo war, drc conflict, m23 congo, eastern congo, dr congo war 2026",
+    "keywords": "dr congo war, congo conflict map, is there a war in congo, who controls goma, m23 rebels, uvira december 2026",
     "parties": [
       "Congolese Armed Forces (FARDC)",
       "FRN coalition, including M23",
-      "Rwanda (backs M23)",
+      "Rwanda (backs M23, which it denies)",
       "Allied Democratic Forces (ADF)"
     ],
-    "summary": "Rebels led by former president Joseph Kabila, in a coalition that includes the Rwanda-backed M23, advanced toward the city of Uvira in eastern DR Congo in November 2026. The Islamic State-linked ADF also killed dozens of civilians in Ituri and North Kivu.",
+    "summary": "Yes, there is war in eastern DR Congo. Rebels who hold Goma and Bukavu advanced towards Uvira in December 2026. Map, sides, timeline and toll.",
     "startYear": 1996,
     "deepLink": "insnaps://conflict/dr-congo",
-    "reviewed": "25 December 2026",
+    "reviewed": "30 December 2026",
+    "detail": "dr-congo.html",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "Council on Foreign Relations, conflict tracker (December 2026)",
+        "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo"
+      ],
+      [
+        "The Defense Post, rebels near Uvira and talks offer (30 December 2026)",
+        "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/"
+      ],
+      [
+        "Al Jazeera, Ebola cases (27 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+      ],
+      [
+        "The Congo Report, daily brief (23 December 2026)",
+        "https://the-congo-report.com/2026/12/23/daily-brief-23-december-2026/"
+      ],
+      [
+        "Al Jazeera, Sange (22 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
+      ],
+      [
+        "The Defense Post, Sange denial (21 December 2026)",
+        "https://thedefensepost.com/2026/12/21/congo-rebels-town-uvira/"
+      ],
+      [
+        "UN News, WHO chief on violence and Ebola (20 December 2026)",
+        "https://news.un.org/en/story/2026/12/1169037"
+      ],
+      [
+        "Al Jazeera, UN mission renewed (19 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year"
+      ],
+      [
+        "UN News, drone attacks and Ebola response (December 2026)",
+        "https://news.un.org/en/story/2026/12/1169058"
+      ],
+      [
+        "UN News, humanitarian truce call (December 2026)",
+        "https://news.un.org/en/story/2026/12/1168970"
+      ],
+      [
+        "National Herald, UN displacement figures (December 2026)",
+        "https://www.nationalheraldindia.com/international/fighting-and-displacement-affect-around-860000-in-eastern-dr-congo-un-says"
+      ],
+      [
+        "Al Jazeera, foreign contractors and Uvira (10 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/10/who-are-the-foreign-military-contractors-operating-in-eastern-drc"
+      ],
+      [
+        "Security Council Report, monthly forecast (December 2026)",
+        "https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php"
+      ],
+      [
+        "Human Rights Watch, ADF killings (2 December 2026)",
+        "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings"
+      ],
+      [
+        "UN News, fighting in Djugu (November 2026)",
+        "https://news.un.org/en/story/2026/11/1168883"
+      ],
+      [
+        "UN News, hunger alert (October 2026)",
+        "https://news.un.org/en/story/2026/10/1168708"
+      ],
+      [
+        "UK government travel advice",
+        "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
       ]
     ]
   },
@@ -270,12 +508,12 @@
   {
     "slug": "south-china-sea",
     "title": "South China Sea Dispute",
-    "seoTitle": "South China Sea Dispute — Territorial Claims & Naval Updates | InSnaps : Swipe & Share Global News",
-    "h1": "South China Sea Dispute Monitor",
+    "seoTitle": "South China Sea Conflict Map 2026: Is There a War? | InSnaps",
+    "h1": "South China Sea Conflict: Is There a War, and Who Holds What?",
     "region": "Asia",
     "status": "Territorial Dispute",
     "severity": "significant",
-    "keywords": "south china sea dispute, south china sea conflict, spratly islands, nine dash line",
+    "keywords": "south china sea conflict, south china sea dispute, is there a war in the south china sea, south china sea map, who controls the south china sea, scarborough shoal, spratly islands, paracel islands",
     "parties": [
       "China",
       "Philippines",
@@ -284,8 +522,76 @@
       "Taiwan",
       "Brunei"
     ],
-    "summary": "The South China Sea remains a hotbed of territorial disputes, with competing claims over islands, reefs, and maritime boundaries. China's assertive stance, including island militarization and coast guard confrontations with Philippine vessels, keeps tensions elevated.",
+    "summary": "No war, but dangerous clashes at sea. Who holds which islands and reefs, China and the Philippines in December 2026, a map, a timeline and what comes next.",
     "startYear": 1947,
+    "reviewed": "30 December 2026",
+    "detail": "south-china-sea.html",
+    "sources": [
+      [
+        "Associated Press via NBC News, water cannon protest (7 December 2026)",
+        "https://www.nbcnews.com/world/china/south-china-sea-clash-us-backs-philippines-china-fires-water-cannon-pa-rcna613243"
+      ],
+      [
+        "The Defense Post, water cannon incident and both accounts (5 December 2026)",
+        "https://thedefensepost.com/2026/12/05/china-fires-water-cannon-at-philippine-coast-guard-ship/"
+      ],
+      [
+        "The Maritime Executive, water cannon off Luzon (6 December 2026)",
+        "https://maritime-executive.com/article/china-coast-guard-water-cannons-a-philippine-cutter-off-luzon"
+      ],
+      [
+        "The Defense Post, Chinese vessels at four features (17 December 2026)",
+        "https://thedefensepost.com/2026/12/17/chinese-forces-philippines-pacific-side/"
+      ],
+      [
+        "Reuters via Asharq Al-Awsat, patrols around Scarborough Shoal (30 December 2026)",
+        "https://english.aawsat.com/world/5358408-china-holds-naval-air-patrols-around-disputed-scarborough-shoal"
+      ],
+      [
+        "News Dive, runway on Antelope Reef (30 December 2026)",
+        "https://newsdive.net/2026/12/30/china-nears-completion-of-new-military-airstrip-in-contested-south-china-sea/"
+      ],
+      [
+        "AFP via China-Global South Project, Antelope Reef (18 November 2026)",
+        "https://chinaglobalsouth.com/analysis/china-south-china-sea-runway-antelope-reef-military/"
+      ],
+      [
+        "Al Jazeera, code of conduct talks (16 November 2026)",
+        "https://www.aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code"
+      ],
+      [
+        "Reuters via Internazionale, China-Philippines timeline (15 November 2026)",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/11/14/rift-deepens-between-the-philippines-china-over-south-china-sea"
+      ],
+      [
+        "Inquirer, Chinese ship numbers in September (9 October 2026)",
+        "https://www.inquirer.net/492302/ph-flags-near-doubling-of-sino-vessels-in-disputed-waters/"
+      ],
+      [
+        "Eurasia Review, blocked supply mission (12 October 2026)",
+        "https://www.eurasiareview.com/12102026-philippines-u-s-condemn-chinas-dangerous-tactics-at-second-thomas-shoal/"
+      ],
+      [
+        "Al Jazeera, collision off Palawan (18 September 2026)",
+        "https://www.aljazeera.com/news/2026/9/18/chinese-ship-rams-philippines-govt-vessel-in-south-china-sea-coastguard"
+      ],
+      [
+        "Al Jazeera, clash near Second Thomas Shoal (21 July 2026)",
+        "https://www.aljazeera.com/news/2026/7/21/china-and-philippines-trade-accusations-after-sailor-injured-at-sea"
+      ],
+      [
+        "Council on Foreign Relations, Global Conflict Tracker",
+        "https://www.cfr.org/global-conflict-tracker/conflict/territorial-disputes-south-china-sea"
+      ],
+      [
+        "Asia Maritime Transparency Initiative, China island tracker",
+        "https://amti.csis.org/island-tracker/china/"
+      ],
+      [
+        "CSIS ChinaPower, trade through the South China Sea",
+        "https://chinapower.csis.org/much-trade-transits-south-china-sea/"
+      ]
+    ],
     "deepLink": "insnaps://conflict/south-china-sea"
   },
   {
@@ -488,51 +794,193 @@
   {
     "slug": "armenia-azerbaijan",
     "title": "Armenia-Azerbaijan Peace Process",
-    "seoTitle": "Armenia–Azerbaijan Peace Process, December 2026 | InSnaps : Swipe & Share Global News",
-    "h1": "Armenia and Azerbaijan: The Peace Process",
+    "seoTitle": "Armenia Azerbaijan Conflict Map 2026: Is There a War? | InSnaps",
+    "h1": "Armenia and Azerbaijan: Is There a War, and Where Is the Peace Deal?",
     "region": "Europe / Caucasus",
     "status": "Peace Process",
     "severity": "limited",
-    "keywords": "nagorno karabakh, armenia war, armenia azerbaijan, karabakh conflict",
+    "keywords": "armenia azerbaijan war, armenia azerbaijan conflict, is there a war in armenia, is there a war in azerbaijan, armenia azerbaijan map, who controls nagorno karabakh, armenia azerbaijan peace deal 2026",
     "parties": [
       "Armenia",
       "Azerbaijan"
     ],
-    "summary": "Armenia and Azerbaijan are moving toward a peace deal. Their leaders met again in November 2026 to discuss borders, trade and transport links. Armenia has drafted a new constitution, a key condition set by Azerbaijan, but opposition parties reject it.",
+    "summary": "No war now, but no signed treaty. Armenia's constitution fight in December 2026, who controls Karabakh, a map of the key places and a dated timeline.",
     "startYear": 1988,
     "escalationYear": 2020,
-    "deepLink": "insnaps://conflict/armenia-azerbaijan",
-    "reviewed": "25 December 2026",
+    "reviewed": "30 December 2026",
+    "detail": "armenia-azerbaijan.html",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "OC Media, family visits for prisoners (29 December 2026)",
+        "https://oc-media.org/families-of-armenian-prisoners-in-azerbaijan-are-allowed-to-visit-for-first-time-since-2020/"
+      ],
+      [
+        "Reuters via Devdiscourse, opposition pledge (17 December 2026)",
+        "https://www.devdiscourse.com/article/international/4022592-armenian-opposition-vows-to-block-draft-constitution-key-to-azerbaijan-peace-deal"
+      ],
+      [
+        "Al Jazeera, TRIPP and the Miami signing (15 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20"
+      ],
+      [
+        "OC Media, poll on the Trump Route (14 December 2026)",
+        "https://oc-media.org/armenian-opposition-to-trump-route-has-increased-poll-finds/"
+      ],
+      [
+        "OC Media, Aliyev on Western Azerbaijanis (5 December 2026)",
+        "https://oc-media.org/aliyev-ties-lasting-peace-to-return-of-hundreds-of-thousands-of-western-azerbaijanis-to-armenia/"
+      ],
+      [
+        "WJLA, US restrictions on Azerbaijan (1 December 2026)",
+        "https://wjla.com/news/nation-world/trump-moves-to-lift-us-restrictions-azerbaijan-white-house-meeting-aliyev-defense-security-trade-assistance-armenia-war-conflict-peace"
+      ],
+      [
+        "Associated Press via CP24, draft constitution (23 November 2026)",
+        "https://www.cp24.com/news/world/2026/11/23/armenian-prime-minister-proposes-new-constitution-in-bid-for-peace-with-azerbaijan/"
+      ],
+      [
+        "Asbarez, TRIPP work begins in Meghri (23 November 2026)",
+        "https://asbarez.com/construction-on-trump-route-begins-in-meghri/"
+      ],
+      [
+        "Anadolu via A News, Aliyev and Pashinyan in Dublin (12 November 2026)",
+        "https://www.anews.com.tr/world/2026/11/12/aliyev-pashinyan-discuss-advancing-azerbaijan-armenia-peace-process-in-dublin"
+      ],
+      [
+        "JAMnews, returns to Karabakh and land mines (3 November 2026)",
+        "https://jam-news.net/return-of-azerbaijanis-to-karabakh-3/"
+      ],
+      [
+        "AnewZ, the peace process one year after Washington (7 August 2026)",
+        "https://anewz.tv/region/south-caucasus/23043/armenia-and-azerbaijan-peace/news"
+      ],
+      [
+        "RFE/RL Armenian Service, opposition on the constitution (12 August 2026)",
+        "https://www.azatutyun.am/a/33829062.html"
+      ],
+      [
+        "Human Rights Watch, World Report 2026: Armenia",
+        "https://www.hrw.org/world-report/2026/country-chapters/armenia"
+      ],
+      [
+        "Council on Foreign Relations, Global Conflict Tracker",
+        "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict"
+      ],
+      [
+        "News.az, Pashinyan on border casualties (1 January 2026)",
+        "https://news.az/news/pashinyan-2025-marks-armenias-first-full-calendar-year-of-a-peaceful-future"
+      ],
+      [
+        "Al Jazeera, border clashes (15 September 2022)",
+        "https://www.aljazeera.com/news/2022/9/15/azerbaijan-says-71-soldiers-killed-in-armenia-border-clashes"
       ]
-    ]
+    ],
+    "deepLink": "insnaps://conflict/armenia-azerbaijan"
   },
   {
     "slug": "haiti",
     "title": "Haiti Crisis",
-    "seoTitle": "Haiti Crisis — Gang Violence & Humanitarian Updates | InSnaps : Swipe & Share Global News",
-    "h1": "Haiti Crisis Monitor",
+    "seoTitle": "Haiti Conflict Map 2026: Who Controls Haiti Now? | InSnaps",
+    "h1": "Haiti Conflict: Who Is Fighting, and What Is Happening Now",
     "region": "Americas",
     "status": "Gang Violence Crisis",
     "severity": "critical",
-    "keywords": "haiti crisis, haiti gangs, haiti violence, haiti 2026, haiti security",
+    "keywords": "haiti conflict, is there a war in haiti, haiti conflict map, who controls haiti, haiti gangs, haiti crisis 2026, port-au-prince violence, haiti elections 2027",
     "parties": [
-      "Haitian Government",
-      "Armed Gangs",
+      "Haitian police and army",
+      "Armed gangs",
       "UN-backed Gang Suppression Force",
       "El Salvador"
     ],
-    "summary": "Haitian police, a UN-backed Gang Suppression Force and about 2,500 troops from El Salvador fought armed gangs in November 2026. Gangs answered with reprisals against residents. The terms of El Salvador's deployment are unclear.",
+    "summary": "Haiti, December 2026: police and Salvadoran troops push into gang areas. A map of places in the news, who is fighting, a timeline and the human cost.",
     "startYear": 2021,
+    "reviewed": "30 December 2026",
+    "detail": "haiti.html",
     "deepLink": "insnaps://conflict/haiti",
-    "reviewed": "25 December 2026",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "UN News, Deputy Secretary-General visit (December 2026)",
+        "https://news.un.org/en/story/2026/12/1169084"
+      ],
+      [
+        "ABC News (AP), Ivory Coast sends troops (29 December 2026)",
+        "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313"
+      ],
+      [
+        "The Haitian Times, candidate list (27 December 2026)",
+        "https://haitiantimes.com/2026/12/27/haiti-14-presidential-candidates-excluded-presidential-race/"
+      ],
+      [
+        "The Haitian Times, bus kidnapping (26 December 2026)",
+        "https://haitiantimes.com/2026/12/26/27-passengers-remain-captive-days-after-bus-kidnapping-on-haiti-highway/"
+      ],
+      [
+        "The Haitian Times, southern road (21 December 2026)",
+        "https://haitiantimes.com/2026/12/21/haitian-transporters-await-security-guarantees-southern-route/"
+      ],
+      [
+        "The Haitian Times (AP), police and retaken areas (18 December 2026)",
+        "https://haitiantimes.com/2026/12/18/haiti-police-tout-gains-against-gangs/"
+      ],
+      [
+        "International Rescue Committee, Carrefour and Gros-Morne (18 December 2026)",
+        "https://www.rescue.org/press-release/haiti-30000-flee-homes-2-days-violence-spreads-beyond-port-au-prince"
+      ],
+      [
+        "UN News, over 30,000 displaced (16 December 2026)",
+        "https://news.un.org/en/story/2026/12/1169018"
+      ],
+      [
+        "Al Jazeera, Salvadoran soldiers killed (16 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+      ],
+      [
+        "ABC News (AP), UN rights chief on Carrefour (15 December 2026)",
+        "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099"
+      ],
+      [
+        "The Defense Post, Bangladesh contingent (14 December 2026)",
+        "https://thedefensepost.com/2026/12/14/bangladesh-troops-haiti/"
+      ],
+      [
+        "UN News, hunger and displaced families in Hinche (13 December 2026)",
+        "https://news.un.org/en/story/2026/12/1168986"
+      ],
+      [
+        "The Haitian Times (AP), forces push back gangs (7 December 2026)",
+        "https://haitiantimes.com/2026/12/07/haitians-dream-of-returning-home-as-forces-push-back-gangs/"
+      ],
+      [
+        "Al Jazeera, Salvadoran troops in Carrefour (4 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+      ],
+      [
+        "UN News, record displacement (1 December 2026)",
+        "https://news.un.org/en/story/2026/12/1168907"
+      ],
+      [
+        "UN News, human rights office on abuses (17 November 2026)",
+        "https://news.un.org/en/story/2026/11/1168823"
+      ],
+      [
+        "The Haitian Times, elections moved to 2027 (29 October 2026)",
+        "https://haitiantimes.com/2026/10/29/haiti-postpones-elections-july-2027-decade-without-vote/"
+      ],
+      [
+        "Al Jazeera, first Gang Suppression Force troops (2 April 2026)",
+        "https://www.aljazeera.com/news/2026/4/2/first-troops-from-un-backed-gang-suppression-force-arrive-in-haiti"
+      ],
+      [
+        "Council on Foreign Relations, Haiti (updated 17 November 2026)",
+        "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+      ],
+      [
+        "UK government, Haiti travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/haiti"
+      ],
+      [
+        "Government of Canada, Haiti travel advice (read 30 December 2026)",
+        "https://travel.gc.ca/destinations/haiti"
       ]
     ]
   },
@@ -763,20 +1211,121 @@
   {
     "slug": "sahel-crisis",
     "title": "Sahel Crisis",
-    "seoTitle": "Sahel Crisis — Mali, Burkina Faso & Niger Conflict Updates | InSnaps : Swipe & Share Global News",
-    "h1": "Sahel Crisis Monitor",
+    "seoTitle": "Is There a War in Mali? Sahel Conflict Map 2026 | InSnaps",
+    "h1": "War in Mali, Burkina Faso and Niger: What Is Happening",
     "region": "Africa",
     "status": "Active Conflict",
     "severity": "critical",
-    "keywords": "sahel conflict, mali burkina, sahel crisis, west africa conflict, sahel terrorism",
+    "keywords": "is there a war in mali, who controls mali, burkina faso war, mali conflict map, niger conflict, sahel conflict, jnim",
     "parties": [
-      "Military Juntas (Mali, Burkina Faso, Niger)",
+      "Military governments (Mali, Burkina Faso, Niger)",
       "JNIM",
-      "ISIS Sahel"
+      "Islamic State Sahel Province",
+      "Azawad Liberation Front"
     ],
-    "summary": "The Sahel region faces an expanding insurgency by jihadist groups, military coups, and the withdrawal of French and UN peacekeeping forces. The crisis has displaced millions and destabilized the broader West African region.",
+    "summary": "Yes, there is a war in Mali, and in Burkina Faso and Niger. Who controls what, a map, the December 2026 attacks, the numbers and a dated timeline.",
     "startYear": 2012,
-    "deepLink": "insnaps://conflict/sahel-crisis"
+    "deepLink": "insnaps://conflict/sahel-crisis",
+    "reviewed": "30 December 2026",
+    "detail": "sahel-crisis.html",
+    "sources": [
+      [
+        "Al Jazeera, Mahamid Arabs leaving Niger (30 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border"
+      ],
+      [
+        "Al Jazeera, after France (28 December 2026)",
+        "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel"
+      ],
+      [
+        "WTOP (AP), Sahel summit (23 December 2026)",
+        "https://wtop.com/national/2026/12/sahel-junta-leaders-vow-to-fight-attempts-to-undermine-their-alliance-as-security-worsens/"
+      ],
+      [
+        "DNE Africa, the Sahel alliance explained (23 December 2026)",
+        "https://africa.dailynewsegypt.com/sahel-alliance-explained/"
+      ],
+      [
+        "Arab News (AFP), killings in eastern Burkina Faso (24 December 2026)",
+        "https://www.arabnews.com/world/armed-men-kill-at-least-30-civilians-in-eastern-burkina-faso-local-sources-3017692"
+      ],
+      [
+        "Yahoo News, independence from France (28 December 2026)",
+        "https://www.yahoo.com/news/world/articles/burkina-faso-mali-niger-independence-152118872.html"
+      ],
+      [
+        "Human Rights Watch, Mahamid expulsion (22 December 2026)",
+        "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion"
+      ],
+      [
+        "Citizen Digital (AFP), Mali drone strike (20 December 2026)",
+        "https://citizen.digital/article/mali-military-strike-kills-10-civilians-relatives-local-officials-n395928"
+      ],
+      [
+        "Horn Observer, JNIM claim in Gao (17 December 2026)",
+        "https://hornobserver.com/articles/3831/Russian-Linked-Military-Base-Attacked-in-Malis-Gao"
+      ],
+      [
+        "Sahel Watch, December 2026 overview",
+        "https://sahel.watch/en/west-africa-geopolitical-economic-security-overview-december-2026/"
+      ],
+      [
+        "Human Rights Watch, EU and the Sahel juntas (10 December 2026)",
+        "https://www.hrw.org/news/2026/12/10/eus-engagement-with-sahel-juntas-should-prioritize-human-rights"
+      ],
+      [
+        "Human Rights Watch, killings at Daba (8 December 2026)",
+        "https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis"
+      ],
+      [
+        "Al Jazeera, Sanam attack (27 November 2026)",
+        "https://www.aljazeera.com/news/2026/11/27/at-least-13-niger-soldiers-killed-in-sanam-armed-attack"
+      ],
+      [
+        "Al Jazeera, Burkina Faso’s armed groups (13 November 2026)",
+        "https://www.aljazeera.com/news/2026/11/13/burkina-fasos-rival-armed-groups-turn-on-each-other-as-state-loses-ground"
+      ],
+      [
+        "Human Rights Watch, attacks in Yatenga (4 November 2026)",
+        "https://www.hrw.org/news/2026/11/04/burkina-faso-islamist-armed-group-targets-civilians"
+      ],
+      [
+        "Al Jazeera, Algeria’s deployment to Niger (26 October 2026)",
+        "https://www.aljazeera.com/news/2026/10/26/algerias-military-deployment-to-niger-whats-behind-the-move"
+      ],
+      [
+        "Human Rights Watch, abuses in Mali (19 October 2026)",
+        "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses"
+      ],
+      [
+        "UNHCR briefing on ecoi.net (9 October 2026)",
+        "https://www.ecoi.net/de/dokument/2146176.html"
+      ],
+      [
+        "Al Jazeera, Kidal (6 October 2026)",
+        "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali"
+      ],
+      [
+        "Al Jazeera, the Niamey mutiny (3 October 2026)",
+        "https://www.aljazeera.com/news/2026/10/3/algeria-sent-fighter-jets-to-niger-to-thwart-coup-attempt-president-says"
+      ],
+      [
+        "Al Jazeera, checkpoints around Bamako (1 May 2026)",
+        "https://www.aljazeera.com/news/2026/5/1/rebel-checkpoints-reported-mali-capital-town-seized"
+      ],
+      [
+        "GOV.UK, Mali travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/mali"
+      ],
+      [
+        "GOV.UK, Burkina Faso travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/burkina-faso"
+      ],
+      [
+        "GOV.UK, Niger travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/niger"
+      ]
+    ]
   },
   {
     "slug": "cameroon-anglophone",
@@ -798,20 +1347,96 @@
   {
     "slug": "mozambique-cabo-delgado",
     "title": "Mozambique Insurgency",
-    "seoTitle": "Mozambique Cabo Delgado Insurgency — Updates & Tracker | InSnaps : Swipe & Share Global News",
-    "h1": "Mozambique Insurgency Monitor",
+    "seoTitle": "Mozambique War 2026: Cabo Delgado Conflict Map | InSnaps",
+    "h1": "Mozambique Conflict: What Is Happening in Cabo Delgado",
     "region": "Africa",
     "status": "Active Insurgency",
     "severity": "limited",
-    "keywords": "mozambique insurgency, cabo delgado, mozambique conflict, isis mozambique",
+    "keywords": "mozambique war, mozambique conflict, is there a war in mozambique, mozambique conflict map, cabo delgado insurgency, who controls cabo delgado, isis mozambique",
     "parties": [
       "Mozambique Government",
-      "ISIS-linked Insurgents (ASWJ)",
-      "SADC Forces"
+      "Islamic State Mozambique",
+      "Rwanda"
     ],
-    "summary": "An ISIS-linked insurgency in Mozambique's northern Cabo Delgado province has displaced nearly a million people since 2017. The conflict threatens major natural gas projects and regional stability in southern Africa.",
+    "summary": "Yes, northern Mozambique is at war with an Islamic State-linked group. Tens of thousands fled in late 2026. Map, timeline and the December Niassa attack.",
     "startYear": 2017,
-    "deepLink": "insnaps://conflict/mozambique-cabo-delgado"
+    "deepLink": "insnaps://conflict/mozambique-cabo-delgado",
+    "reviewed": "30 December 2026",
+    "detail": "mozambique-cabo-delgado.html",
+    "sources": [
+      [
+        "OCHA, Niassa flash update (28 December 2026)",
+        "https://www.unocha.org/publications/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026-engpt"
+      ],
+      [
+        "The Defense Post, bishops and police on the Niassa attack (29 December 2026)",
+        "https://thedefensepost.com/2026/12/29/mozambique-worshippers-beheaded-niassa/"
+      ],
+      [
+        "News24 (Reuters), Niassa church attack (30 December 2026)",
+        "https://news24.com/world/africa/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says-20261230"
+      ],
+      [
+        "The Defense Post (AP), Christmas market attack (28 December 2026)",
+        "https://thedefensepost.com/2026/12/28/mozambique-police-gunmen-cabo-delgado-market/"
+      ],
+      [
+        "Latin Times, disputed Niassa death toll (27 December 2026)",
+        "https://www.latintimes.com/mozambique-chapel-raid-death-toll-dispute-603493"
+      ],
+      [
+        "DNE Africa, Cabo Delgado insurgency explained (26 December 2026)",
+        "https://africa.dailynewsegypt.com/cabo-delgado-insurgency-explained/"
+      ],
+      [
+        "The Rio Times, Islamic State claim on a base in Macomia (24 December 2026)",
+        "https://www.riotimesonline.com/islamic-state-claims-ten-soldiers-killed-macomia-mozambique/"
+      ],
+      [
+        "Ghana Eye Report, President Chapo’s address (22 December 2026)",
+        "https://www.ghanaeyereport.com/we-will-dismantle-criminal-networks-mozambiques-chapo-vows-war-on-organised-crime-warns-terror-has-not-yet-been-eradicated/"
+      ],
+      [
+        "allAfrica (AIM), State of the Nation address (December 2026)",
+        "https://allafrica.com/stories/202612220224.html"
+      ],
+      [
+        "The Defense Post, UN displacement figures (9 December 2026)",
+        "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/"
+      ],
+      [
+        "OCHA, Cabo Delgado flash update (8 December 2026)",
+        "https://www.unocha.org/publications/report/mozambique/mozambique-escalating-violence-and-new-displacement-cabo-delgado-flash-update-no-2-08-december-2026"
+      ],
+      [
+        "ACLED, Mozambique Conflict Monitor (December 2026)",
+        "https://acleddata.com/update/mozambique-conflict-monitor-update-december-2026"
+      ],
+      [
+        "OCHA, humanitarian snapshot (November 2026)",
+        "https://www.unocha.org/publications/report/mozambique/mozambique-humanitarian-snapshot-november-2026-enpt"
+      ],
+      [
+        "Al Jazeera, violence and displacement (26 August 2026)",
+        "https://aljazeera.com/news/2026/8/26/why-northern-mozambiques-surging-violence-is-worsening-displacement-crisis"
+      ],
+      [
+        "TimesLIVE (Reuters), funding for Rwandan troops (20 May 2026)",
+        "https://www.timeslive.co.za/news/world/2026-05-20-mozambique-finds-funds-for-rwandan-security-troops-says-foreign-minister/"
+      ],
+      [
+        "EUobserver, end of EU funding (28 May 2026)",
+        "https://euobserver.com/218981/france-and-fossil-fuel-giant-total-seek-to-keep-rwandan-troops-in-mozambique-as-eu-pulls-funding/"
+      ],
+      [
+        "ISS Africa, the military strategy (7 October 2025)",
+        "https://issafrica.org/iss-today/cabo-delgado-insurgency-persists-amid-failed-military-strategy"
+      ],
+      [
+        "GOV.UK, Mozambique travel advice (read 30 December 2026)",
+        "https://www.gov.uk/foreign-travel-advice/mozambique"
+      ]
+    ]
   },
   {
     "slug": "colombia",

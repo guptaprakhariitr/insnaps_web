@@ -127,7 +127,8 @@ def main():
         for name in sorted(os.listdir(blog_dir)):
             if name in post_slugs or name.startswith((".", "_")):
                 continue
-            if os.path.isfile(os.path.join(blog_dir, name, "index.html")):
+            page = os.path.join(blog_dir, name, "index.html")
+            if os.path.isfile(page) and 'http-equiv="refresh"' not in open(page, encoding="utf-8").read():   # a merged post forwards
                 add(f"/blog/{name}/", "0.6", "daily")
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',

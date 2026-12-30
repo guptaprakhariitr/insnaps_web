@@ -1,0 +1,235 @@
+{
+ "tested": "2026-12-30",
+ "towns": [
+  {
+   "town": "Wrexham",
+   "cc": "GB",
+   "week": 40,
+   "day": 20,
+   "geo": 11,
+   "named": 31,
+   "publishers": 14,
+   "sample": [
+    "Wrexham vs Blackburn - Stats - Football - Sporting Life",
+    "Wrexham - Bolton | Football - The Guardian",
+    "Met Office Wrexham New Year forecast: Showers, sleet and p... - Wrexham.com",
+    "Wrexham Labour leader calls for land testing before decisi... - Wrexham.com"
+   ],
+   "who": [
+    "BBC",
+    "Dave.Sport",
+    "Herald.Wales",
+    "Leader Live",
+    "Sky Sports",
+    "Sporting Life",
+    "Sports Mole",
+    "The Guardian",
+    "The Sentinel",
+    "VAVEL.com",
+    "Wrexham AFC",
+    "Wrexham.com"
+   ]
+  },
+  {
+   "town": "Inverness",
+   "cc": "GB",
+   "week": 23,
+   "day": 13,
+   "geo": 21,
+   "named": 17,
+   "publishers": 4,
+   "sample": [
+    "Pair in court accused of serious Inverness attack that two men injured - Press and Journal",
+    "The 4 BIG developments we expect to be completed in Inverness in 2027 - Press and Journal",
+    "ScotRail cancels morning Caithness to Inverness service - Northern Times",
+    "The 5 Inverness landmarks you had NO IDEA were protected as listed buildings - Press and Journal"
+   ],
+   "who": [
+    "Chelmsford Weekly News",
+    "Northern Times",
+    "Press and Journal",
+    "chronicleonline.com"
+   ]
+  },
+  {
+   "town": "Swansea",
+   "cc": "GB",
+   "week": 69,
+   "day": 32,
+   "geo": 7,
+   "named": 61,
+   "publishers": 14,
+   "sample": [
+    "Step into the New Year with Swansea Ramblers’ free taster walks - InYourArea",
+    "Man, 38, charged after stabbing in Swansea city centre - BBC",
+    "Tides for Swansea, Wales - BBC Weather - BBC",
+    "Man stabbed on Swansea's Wind Street as two arrested - BBC"
+   ],
+   "who": [
+    "BBC",
+    "Compare.bet",
+    "Dave.Sport",
+    "Goal.com",
+    "InYourArea",
+    "Nation.Cymru",
+    "Sky Sports",
+    "Steady",
+    "Swansea Bay News",
+    "Swansea City",
+    "Wales Online",
+    "Wolverhampton Wanderers FC"
+   ]
+  },
+  {
+   "town": "Doncaster",
+   "cc": "GB",
+   "week": 38,
+   "day": 29,
+   "geo": 29,
+   "named": 15,
+   "publishers": 10,
+   "sample": [
+    "15:11 Doncaster | Races Wednesday 30 December | Greyhounds Racecard - Timeform",
+    "Beau Greaves’ record-breaking run at WDC comes to an end - Doncaster Free Press",
+    "Missing man is found safe by police - Doncaster Free Press",
+    "Police confirm helicopter deployed in search for missing person - Doncaster Free Press"
+   ],
+   "who": [
+    "BBC",
+    "Betfair",
+    "Chelmsford Weekly News",
+    "Doncaster Free Press",
+    "Sky Sports",
+    "Squawka",
+    "Timeform",
+    "Yorkshire Post",
+    "chelmsfordcitynews.co.uk",
+    "fish4news.co.uk"
+   ]
+  },
+  {
+   "town": "Huddersfield",
+   "cc": "GB",
+   "week": 59,
+   "day": 33,
+   "geo": 24,
+   "named": 28,
+   "publishers": 21,
+   "sample": [
+    "Huddersfield railway station to close for more than five weeks as major rail upgrades continue - Kirklees Local TV",
+    "Christmas death notices and funeral notices from Huddersfield Examiner - Yorkshire Live",
+    "YappApp . . Driver hits barrier on Leeds Road, Huddersfield\n\nA male driver has crashed into a barrier on Leeds Road in Huddersfield this evening. Police are at the scene.\n\nSome traffic is building and major delays are possible as this has only just happened.\n\nAnyone else caught up in it or got more details? Let us know below.\n\n📲 Yapp, the app for hyper-local community updates with push notifications in real-time. Link in comments to download, see or add content to the app (anonymously) on iPhone/ Android. Yapp - Shaping local news together!\n\n🎬 This is a teaser. Watch the full video in the Yapp app, link in the comments - Facebook",
+    "Stockport County 1-1 Huddersfield Town: Joe Taylor earns Terriers point - BBC"
+   ],
+   "who": [
+    "AOL.com",
+    "BBC",
+    "Bescot Banter",
+    "Blackpool FC",
+    "Facebook",
+    "Football Insider",
+    "Huddersfield Town",
+    "Kirklees Local TV",
+    "Sky Sports",
+    "Sports & Betting News - bet365",
+    "Sports Mole",
+    "Squawka"
+   ]
+  },
+  {
+   "town": "Grimsby",
+   "cc": "GB",
+   "week": 26,
+   "day": 12,
+   "geo": 2,
+   "named": 25,
+   "publishers": 10,
+   "sample": [
+    "David Artell says Grimsby made ‘hard work’ of victory over Oldham - Kilburn Times",
+    "Police appeal after reports of robbery at petrol station in Cleethorpes - Grimsby Live",
+    "Police officer rammed off road and into ditch during pursuit near Beesby - Grimsby Live",
+    "Scunthorpe United among local sport teams to encourage men to be aware of prostate cancer symptoms - Grimsby Live"
+   ],
+   "who": [
+    "Chelmsford Weekly News",
+    "Grimsby Live",
+    "Kilburn Times",
+    "Oldham Athletic Football Club",
+    "Oldham Times",
+    "Salford City FC",
+    "Salford City Football Club",
+    "Sky Sports",
+    "The League Paper",
+    "cwibc.co.id"
+   ]
+  },
+  {
+   "town": "Llandudno",
+   "cc": "GB",
+   "week": 6,
+   "day": 4,
+   "geo": 5,
+   "named": 1,
+   "publishers": 1,
+   "sample": [
+    "Swimmers take the plunge for Llandudno Boxing Day dip - North Wales Live"
+   ],
+   "who": [
+    "North Wales Live"
+   ]
+  },
+  {
+   "town": "Kirkcaldy",
+   "cc": "GB",
+   "week": 14,
+   "day": 13,
+   "geo": 12,
+   "named": 3,
+   "publishers": 2,
+   "sample": [
+    "Volunteers sought for Kirkcaldy Parks Running Festival 2027 - Fife Today",
+    "Kirkcaldy in 2026: our community gets a lot done together - Fife Today",
+    "Fife Free Press launches bid to help Kirkcaldy Foodbank - Journalism News from HoldtheFrontPage - HoldtheFrontPage"
+   ],
+   "who": [
+    "Fife Today",
+    "HoldtheFrontPage"
+   ]
+  },
+  {
+   "town": "Milton Keynes",
+   "cc": "GB",
+   "week": 36,
+   "day": 20,
+   "geo": 26,
+   "named": 12,
+   "publishers": 2,
+   "sample": [
+    "Milton Keynes Hospital announces free parking spaces - Milton Keynes Citizen",
+    "Drayton Parslow farmer reflects on ‘incredible year’ with choir - Milton Keynes Citizen",
+    "Friendly companion robot launched at Milton Keynes care homes - Milton Keynes Citizen",
+    "Milton Keynes 2026 in review - May - MKFM"
+   ],
+   "who": [
+    "MKFM",
+    "Milton Keynes Citizen"
+   ]
+  },
+  {
+   "town": "Enniskillen",
+   "cc": "GB",
+   "week": 7,
+   "day": 3,
+   "geo": 4,
+   "named": 2,
+   "publishers": 1,
+   "sample": [
+    "Enniskillen Scouts bring Peace Light to two churches in unity service - The Impartial Reporter",
+    "Billy McCutcheon reflects on 61 years at Enniskillen Mart - The Impartial Reporter"
+   ],
+   "who": [
+    "The Impartial Reporter"
+   ]
+  }
+ ]
+}

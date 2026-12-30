@@ -56,6 +56,23 @@ RSS_ROUNDUP_SLUGS = {
 }
 
 
+# Posts merged into another post: old slug -> new slug. The old address forwards (GitHub Pages has no server redirects;
+# Google treats an instant meta refresh as a permanent redirect).
+MERGED = {"how-much-local-vs-world": "local-and-world-news-in-one-place"}
+MERGED_PAGE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This page has moved | InSnaps</title>
+  <link rel="canonical" href="{url}">
+  <meta name="apple-itunes-app" content="app-id=6762338049, app-argument={url}">
+  <meta http-equiv="refresh" content="0; url={url}">
+</head>
+<body><p>This page has moved: <a href="{url}">{url}</a></p></body>
+</html>
+"""
+
 # ───────────────────────── parsing ─────────────────────────
 
 def split_sections(md):
@@ -311,6 +328,15 @@ def site_relative(url):
     return url[len(SITE_URL):] if isinstance(url, str) and url.startswith(SITE_URL) else url
 
 
+def shown_date(meta):
+    """The date line of a post: the authored update date too, when it differs from the first date."""
+    pub, iso = meta.get("published", ""), meta.get("updated_iso", "")
+    if not iso or iso == meta.get("published_iso"):
+        return pub
+    d = datetime.strptime(iso, "%Y-%m-%d")
+    return f"{pub} · Updated {d.day} {d.strftime('%B %Y')}"
+
+
 def page_html(meta, body_html, ld_json, updated_iso):
     e = lambda s: html.escape(str(s), quote=True)
     slug = meta["slug"]
@@ -361,7 +387,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
         <a href="/">Home</a> <span aria-hidden="true">›</span> <a href="/blog/">Blog</a>
       </nav>
       <h1>{html.escape(meta['h1'], quote=False)}</h1>
-      <p class="post-meta">{e(meta.get('published', ''))} · {meta['read_min']} min read</p>
+      <p class="post-meta">{e(shown_date(meta))} · {meta['read_min']} min read</p>
     </header>
     <figure class="post-hero">
       <img src="{e(site_relative(img))}" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
@@ -754,7 +780,11 @@ def main():
     # RSS roundup directories are owned by generate_blog.py, so leave them be.
     # "assets" holds the generated covers, not a post — pruning it deleted every
     # cover immediately after drawing it.
-    keep = {p["slug"] for p in posts} | set(RSS_ROUNDUP_SLUGS) | {"assets"}
+    for old, new in MERGED.items():
+        os.makedirs(os.path.join(OUT_DIR, old), exist_ok=True)
+        with open(os.path.join(OUT_DIR, old, "index.html"), "w", encoding="utf-8") as f:
+            f.write(MERGED_PAGE.format(url=f"{SITE_URL}/blog/{new}/"))
+    keep = {p["slug"] for p in posts} | set(RSS_ROUNDUP_SLUGS) | {"assets"} | set(MERGED)
     for name in sorted(os.listdir(OUT_DIR)):
         d = os.path.join(OUT_DIR, name)
         if not os.path.isdir(d) or name in keep:

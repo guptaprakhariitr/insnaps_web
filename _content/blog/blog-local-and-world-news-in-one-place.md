@@ -1,6 +1,6 @@
 # What Is the Best Way to Get Local and World News in One Place?
 
-_Published 24 December 2026 · Updated 29 December 2026_
+_Published 24 December 2026 · Updated 30 December 2026_
 
 **The short answer:** Use one source that lets you name your own town and also covers the world, then choose the balance yourself. InSnaps does exactly that: your city, your country and the world are in one card feed, with a slider for how local it is. Most people end up with two or three apps because global news apps miss the local level and local apps miss the world picture.
 
@@ -45,7 +45,17 @@ One habit is easier to keep than two. InSnaps gives you both levels in one feed,
 - **Follow two or three specific stories** that matter to you: a local election, a big world story, your industry.
 - **Check where stories come from.** If one outlet dominates, show less from it, or add others.
 
-There is more detail on choosing the balance in [how much of your feed should be local vs world news](/blog/how-much-local-vs-world/).
+## How much local news and how much world news?
+
+There is no correct number. Choose the mix that fits your life, keep it for two weeks, then change it once.
+
+| Mix | Good for | What you may miss |
+|---|---|---|
+| About 60% local, 40% world | You vote locally, own a home or have children in a local school | Some world stories reach you a day late |
+| About half and half | Most readers; start here | Little, if you look every day |
+| About 25% local, 75% world | You work or study across borders | Small changes near home, so keep a part of it local |
+
+In InSnaps this is the News scope slider in Settings → Feed. Change the mix again when you move, before a local election, or when a big world story begins.
 
 ## Where InSnaps fits
 
@@ -88,7 +98,6 @@ You can try it in a browser first: the [live headline wall](/live/) shows curren
 - InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
 
 ## Related reading
-- [How much of your feed should be local vs world news?](/blog/how-much-local-vs-world/)
 - [What actually counts as "local news" in a news app?](/blog/what-counts-as-local-news/)
 
 ## Structured Data (JSON-LD)
@@ -102,7 +111,7 @@ You can try it in a browser first: the [live headline wall](/live/) shows curren
       "headline": "What Is the Best Way to Get Local and World News in One Place?",
       "description": "Why most people need several apps to cover local and world news, what a good combined setup should do, a comparison of options from RSS to combined apps, and how InSnaps puts your city, country and the world in one feed.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",

@@ -7,7 +7,7 @@ For each town it counts: stories of the last 7 days (week), of the last 24 hours
 publisher names the town (named), and how many different publishers those have. These counts are the source of the tables on the answer pages: write the test date next to them.
 Run it again before you change a number on a page. Never write a count that is not in the json.
 """
-import datetime as dt, email.utils as eu, json, os, time, unicodedata, urllib.parse, urllib.request
+import datetime as dt, email.utils as eu, json, os, sys, time, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 PAUSE = 5.0
@@ -20,6 +20,11 @@ TOWNS = {
     "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay"], "AU": ["Wagga Wagga", "Ballarat", "Cairns"], "NZ": ["Invercargill", "Rotorua"],
     "IE": ["Sligo", "Galway"], "NO": ["Tromsø", "Bodø"], "DE": ["Göttingen", "Passau"], "FR": ["Quimper", "Annecy"], "NL": ["Zwolle"],
     "SE": ["Kalmar"], "ES": ["Cáceres"], "IT": ["Trento"], "ZA": ["George"], "BR": ["Uberaba"], "IN": ["Nanded", "Bhilwara", "Jhunjhunu"]}
+# One country with more towns, for a country page: town_test.py GB  ->  _data/town-test-gb.json
+# Only names that mean one place: "Norwich", "Truro", "Hereford" or "Sudbury" also bring stories from towns with the same name elsewhere.
+MORE = {
+    "GB": ["Wrexham", "Inverness", "Swansea", "Doncaster", "Huddersfield", "Grimsby", "Llandudno", "Kirkcaldy", "Milton Keynes", "Enniskillen"],
+    "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay", "Lethbridge", "Kelowna", "Fredericton", "Saskatoon", "Whitehorse", "Medicine Hat"]}
 fold = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower().replace("ø", "o")) if not unicodedata.combining(c))
 
 
@@ -52,16 +57,18 @@ def one(cc, town):
                 named += 1
                 pubs.add(src)
                 sample.append(title)
-    return dict(town=town, cc=cc, week=week, day=day, geo=geo, named=named, publishers=len(pubs), sample=sample[:4])
+    return dict(town=town, cc=cc, week=week, day=day, geo=geo, named=named, publishers=len(pubs), sample=sample[:4], who=sorted(pubs)[:12])
 
 
 def main():
-    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_data", "town-test.json")
+    cc_only = sys.argv[1].upper() if len(sys.argv) > 1 else ""
+    towns_by_cc = {cc_only: MORE[cc_only]} if cc_only else TOWNS
+    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_data", "town-test%s.json" % ("-" + cc_only.lower() if cc_only else ""))
     today = dt.date.today().isoformat()
     old = json.load(open(out)) if os.path.exists(out) else {}
     rows = old.get("towns", []) if old.get("tested") == today else []   # a second run on one day goes on where it stopped
     have, bad = {(r["cc"], r["town"]) for r in rows}, 0
-    for cc, towns in TOWNS.items():
+    for cc, towns in towns_by_cc.items():
         for town in towns:
             if (cc, town) in have:
                 continue

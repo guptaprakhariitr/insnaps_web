@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:40:15.781335+00:00",
+  "generatedAt": "2026-12-30T10:10:54.606352+00:00",
   "pages": [
     {
       "slug": "best-news-app-for-gen-z",
@@ -32,10 +32,28 @@
       "description": "InSnaps builds a feed for the town you name, small towns included, next to national and world news. Four quick checks show if an app really covers your city."
     },
     {
+      "slug": "news-app-uk",
+      "title": "News App for the UK: Your Town and the World",
+      "target": "news app uk",
+      "description": "A UK news app for your town, the country and the world in one feed. See our test for 10 places, from Swansea to Inverness. Free plan on iPhone and Android."
+    },
+    {
       "slug": "news-app-with-conflict-map",
       "title": "War News App With a Conflict Map",
       "target": "news app with a map of current wars and conflicts",
       "description": "InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android."
+    },
+    {
+      "slug": "news-app-without-ads",
+      "title": "News App Without Ads: Your Options and Costs",
+      "target": "news app without ads",
+      "description": "InSnaps Pro is an ad-free news app for local and world news: $2.99 a month, $24.99 a year or once $149.99. The first week is free on monthly and yearly."
+    },
+    {
+      "slug": "news-app-without-subscription",
+      "title": "News App Without a Subscription: What Is Free",
+      "target": "news app without subscription",
+      "description": "You can use InSnaps without a subscription: the full feed, local and world, costs $0 with ads. What is free each day, and what to do at a paywall."
     },
     {
       "slug": "news-app-you-can-listen-to",
@@ -54,6 +72,12 @@
       "title": "Short News App in English: World and Local",
       "target": "short news app in English",
       "description": "InSnaps shows the news as short cards you swipe: a photo, a headline and a few lines, for the world and your own town. Free plan. iPhone, iPad, Mac, Android."
+    },
+    {
+      "slug": "world-news-app",
+      "title": "World News App, Free: Every Country, Plus Your Town",
+      "target": "world news app free",
+      "description": "A world news app with a free plan. Swipe cards from many publishers, follow any country or story, see conflicts on a map. iPhone, iPad, Mac, Android."
     }
   ]
 }

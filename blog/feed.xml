@@ -5,7 +5,7 @@
     <link>https://insnaps.app/blog/</link>
     <description>How local and world news actually reaches you.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:40:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:12:03 +0000</lastBuildDate>
     <atom:link href="https://insnaps.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing</title>
@@ -64,38 +64,31 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How Much of Your Feed Should Be Local vs World News? Picking a Mix and Sticking to It</title>
-      <link>https://insnaps.app/blog/how-much-local-vs-world/</link>
-      <guid isPermaLink="true">https://insnaps.app/blog/how-much-local-vs-world/</guid>
-      <description>The short answer: There is no universally correct ratio, and anyone who tells you “70/30” made it up. What matters is that the mix is a decision you made…</description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to Tell If a News App Is Actually Personalised (Or Just Showing You What’s Popular)</title>
+      <title>What is a personalized news app? How to check yours</title>
       <link>https://insnaps.app/blog/is-your-news-app-personalised/</link>
       <guid isPermaLink="true">https://insnaps.app/blog/is-your-news-app-personalised/</guid>
-      <description>The short answer: Run four tests. Can you set your city by name and have it stick? Can you change the local↔global mix? Does the app re-rank for you, or…</description>
+      <description>The short answer: A personalized news app changes which stories you see, or their order, to suit you. It can use choices you make, such as your town and…</description>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Can You Just Listen to the News Instead of Reading It?</title>
+      <title>How to listen to the news online for free: 5 ways</title>
       <link>https://insnaps.app/blog/listening-to-the-news/</link>
       <guid isPermaLink="true">https://insnaps.app/blog/listening-to-the-news/</guid>
-      <description>The short answer: Yes, and a lot of people already do. The Reuters Institute’s Digital News Report 2025 puts weekly news-podcast use in the US at about…</description>
+      <description>The short answer: You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin…</description>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert</title>
+      <title>What is a news desert? Meaning, causes and what to do</title>
       <link>https://insnaps.app/blog/news-deserts-what-to-do/</link>
       <guid isPermaLink="true">https://insnaps.app/blog/news-deserts-what-to-do/</guid>
-      <description>The short answer: You are not imagining it. Northwestern’s Medill State of Local News 2025 counted 212 US counties with no local news source at all…</description>
+      <description>The short answer: A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University’s Medill…</description>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What Actually Counts as “Local News” in a News App? Named Localities vs Metro Markets</title>
+      <title>What is local news? Definition, examples and how to find it</title>
       <link>https://insnaps.app/blog/what-counts-as-local-news/</link>
       <guid isPermaLink="true">https://insnaps.app/blog/what-counts-as-local-news/</guid>
-      <description>The short answer: In most news apps, “local” does not mean your town; it means the nearest media market, a metro-sized region the app already has indexed…</description>
+      <description>The short answer: Local news is reporting about events and decisions that mainly affect people in one area, such as a town, city or county. Typical…</description>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>

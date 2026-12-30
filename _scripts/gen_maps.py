@@ -71,13 +71,14 @@ def draw(slug, m):
     d = ImageDraw.Draw(mapim)
     xy = lambda x, y: ((x - w) / (e - w) * W * S, (n - y) / (n - s) * mh * S)
     shapes = load(os.path.join(GEO, slug + ".json"))
-    for sh in sorted(shapes, key=lambda q: q["c"] == m["country"]):
+    focus_on = m["country"] if isinstance(m["country"], list) else [m["country"]]   # one country or a list
+    for sh in sorted(shapes, key=lambda q: q["c"] in focus_on):
         pts = [xy(*p) for p in sh["r"]]
-        focus = sh["c"] == m["country"]
+        focus = sh["c"] in focus_on
         d.polygon(pts, fill=FOCUS if focus else LAND)
         d.line(pts + pts[:1], fill="#6f6759" if focus else LINE, width=(3 if focus else 1) * S)
     # "disputed": areas that declared themselves independent. Same fill as the country, dashed line between them.
-    own = {tuple(p) for sh in shapes if sh["c"] == m["country"] for p in sh["r"]}
+    own = {tuple(p) for sh in shapes if sh["c"] in focus_on for p in sh["r"]}
     for sh in [q for q in shapes if q["c"] in m.get("disputed", [])]:
         ring = sh["r"] + sh["r"][:1]
         d.polygon([xy(*p) for p in ring], fill=FOCUS)

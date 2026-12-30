@@ -1,89 +1,96 @@
-# Can You Just Listen to the News Instead of Reading It?
+# How to listen to the news online for free: 5 ways
 
-_Published 1 August 2026 · Updated 29 December 2026_
+_Published 1 August 2026 · Updated 30 December 2026_
 
-**The short answer:** Yes, and a lot of people already do. The Reuters Institute's *Digital News Report 2025* puts weekly news-podcast use in the US at about **15%**, while news consumption via social video climbed from **52% in 2020 to 65% in 2025** and **44% of 18–24s** now name social media and video networks as their main source of news. Listening works well for context and badly for scanning. InSnaps' **Pulse** mode sits in between: it plays your news feed as auto-advancing cards and **reads each story aloud, one after another**, using your device's text-to-speech voice. That is why it can read every story in your feed, your own town included. The free plan narrates **10 stories a day**; Pro makes audio unlimited.
+**The short answer:** You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin, a podcast or your phone's read-aloud tool. For your own feed, InSnaps, our app, narrates 10 stories a day on its free plan.
 
-## Listening is a different activity, not a lazier one
+## The five ways compared
 
-People frame audio news as reading-for-people-who-can't-be-bothered. That's wrong in an interesting way. Listening and reading fail at opposite things.
+| Way | What you hear | Your own town | Best moment |
+|---|---|---|---|
+| **InSnaps Pulse (our app)** | Your feed, one story after another | Yes, you name it | Cooking or getting ready |
+| Live radio stream | Presenters, news and weather in real time | If a station serves your area | Background at home or work |
+| Short news bulletin | A few minutes of main headlines | Usually national or world | A quick catch-up |
+| News podcast | One show's choice of stories | Only if a show covers it | A commute or walk |
+| Phone read-aloud | Text on your screen | If you open a local article | One long article |
 
-Reading is **random-access**. Your eye skips, skims, backtracks, jumps to the number in the third paragraph, and abandons the piece in two seconds if the first line is filler. That's enormously efficient for triage.
+## Listen to the news today: radio from public broadcasters
 
-Listening is **serial**. You can't skim a voice. You get it in the order it was written, at a fixed pace, and skipping is clumsy. Terrible for triage; genuinely good at the thing reading is worst at: staying with a story long enough to absorb the context. In the Reuters Institute's research, most podcast listeners say audio helps them understand issues in more depth. Not faster. Deeper.
+For what is happening today, start with live radio or a short bulletin. Public broadcasters put both on their own websites. Some may ask you to sign in.
 
-So the practical rule is not to replace reading with listening. Use audio for the parts of your day where reading is impossible (commuting, cooking, walking the dog, the gym) and accept that you'll cover fewer stories more thoroughly. That's the trade, and it's a good one if you take it deliberately.
+- **World:** the BBC World Service publishes a [five-minute news bulletin](https://www.bbc.co.uk/programmes/p002vsmz).
+- **UK:** BBC stations are at [bbc.co.uk/sounds](https://www.bbc.co.uk/sounds/stations). Outside the UK, use bbc.com for Radio 4 and the World Service.
+- **US:** public radio stations stream on their own sites; [WNYC in New York](https://www.wnyc.org/) is one example.
+- **Canada:** CBC has [live radio by city](https://www.cbc.ca/listen/live-radio).
+- **Australia:** the [ABC's listening page](https://www.abc.net.au/listen) carries local radio stations and ABC NewsRadio.
+- **Ireland:** [RTÉ Radio](https://www.rte.ie/radio/) has live listening.
+- **New Zealand:** [RNZ](https://www.rnz.co.nz/listen) streams RNZ National.
 
-## What the numbers actually say about how people consume news now
+To hear local news, choose the station for your city or region, not the national channel. Check the station schedule for the time of the next news bulletin, so you do not sit through a programme you did not want.
 
-Worth grounding this, because the argument is usually made without numbers.
+## News podcasts
 
-From the Reuters Institute's *Digital News Report 2025*: in the US, about **15%** of people listen to a news podcast in a given week. Real, but nowhere near dominant, so anyone announcing that audio has replaced text is overselling. Meanwhile news consumption via **social video rose from 52% in 2020 to 65% in 2025**, and **44% of 18–24-year-olds** name social media and video networks as their main source of news.
+A podcast is recorded, so you can start it when you like. The BBC's [Global News Podcast](https://www.bbc.co.uk/programmes/p02nq0gn) is published twice a day on weekdays and daily at weekends. In the US, [PBS News](https://www.pbs.org/newshour/podcasts) offers its full News Hour programme as a podcast.
 
-Read together, the picture isn't "audio is winning." It's that the **card-and-clip format** is winning: short, visual, autoplaying, narrated. Pure text is losing ground fastest among the youngest readers. Audio-only podcasts are a strong but niche slice; audio *attached to a visual card* is the format that captured the last five years. That's the gap products like Pulse aim at: the social-video format applied to news, without the rage-bait attached.
+Podcasts suit background and explanation more than local detail. Check the date of an episode before you treat it as today's news. The [Reuters Institute Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary) found news podcast use unchanged at 11% across the markets it covers.
 
-## How Pulse works
+## An app that reads news articles aloud
 
-InSnaps' Pulse mode plays your news feed as a sequence of auto-advancing cards and reads the stories aloud, one after another. Each card has an image, a caption typed onto the screen as it plays, and narration produced by your **device's text-to-speech engine**: the same system-level speech synthesiser that reads your phone's accessibility content. You can watch it, or put the phone down and listen. Keep InSnaps open on screen: narration pauses when the screen locks or you leave the app.
+InSnaps has a mode called Pulse. It plays your news feed as cards that move on by themselves. For each story it reads the headline, the summary and the source. To read the publisher's full article, tap the card.
 
-What that means in practice:
+To start:
 
-- **It uses the voice of your device.** The narration is text-to-speech, not a recorded presenter.
-- **It's fast, because there's no production step.** Everything in your feed can be narrated, not just the handful of stories someone had time to record.
-- **Nothing is pre-recorded.** Your device's text-to-speech engine produces the speech; some voices need a network connection.
-- **It works hands-free.** The cards advance themselves. It's designed for the phone-down part of your day, which is where audio news is genuinely useful.
-- **Free has a daily audio limit.** The free plan narrates **10 stories a day**, alongside **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 saved articles and ads. [InSnaps Pro](/pro/) makes audio and reading unlimited, removes ads and raises saves to 200. The US price is $2.99/month or $24.99/year; your app store shows your local price. Platforms: iPhone, iPad, Mac, Android.
+1. Install InSnaps on iPhone, iPad, Mac or Android.
+2. Name your town.
+3. Set the News scope slider between Local and World.
+4. Start Pulse and keep the app open on the screen.
 
-And the mix still applies here. Pulse plays whatever your feed is. If you've set your city and moved the **News scope** slider toward Local, you'll hear your area (local and national stories get a **3×** ranking boost in InSnaps) rather than a wall of world news read aloud.
+Pulse uses the English text-to-speech voice of your device. It pauses if the screen locks, so it is not a background player. The free plan narrates 10 stories a day and shows ads. InSnaps Pro removes the narration limit and costs $2.99 a month, $24.99 a year or $149.99 once in the US.
 
-## The four ways to listen to news, compared
+For a full comparison of what Pulse plays, see [a news app you can listen to](/answers/news-app-you-can-listen-to/).
 
-| | InSnaps Pulse | News podcasts | Radio / live audio | Screen reader on a website |
-|---|---|---|---|---|
-| Voice | Device text-to-speech | Human presenters, produced | Human, live | Device synthetic |
-| Coverage breadth | Your whole feed | A few stories per episode | Whatever's on now | Whatever page you opened |
-| Local to your town | Yes, if you set your city | Rarely | Sometimes, if a local station exists | Depends on the site |
-| Hands-free | Yes, cards auto-advance | Yes | Yes | Partly — you navigate |
-| Timeliness | Immediate | Episode schedule | Live | Immediate |
-| Depth | Card-length; Reading depth slider sets the mix | Highest | Medium | As deep as the article |
-| Cost | Free plan: 10 narrated stories a day; unlimited on Pro | Free / subscription | Free | Free |
+## Hear any article with tools on your phone
 
-## When audio news works best
+Your phone can read a publisher's page to you at no extra cost.
 
-**Use it if** your reading time is genuinely constrained by your hands and eyes being busy; if you retain spoken information well; if you'd otherwise read nothing on a commute; or if reading on a screen is difficult for you for accessibility reasons. Synthetic narration was built for exactly that and it's the least-discussed reason it's valuable.
+- **iPhone:** open Settings, then Accessibility, then Read & Speak, and turn on Speak Screen. Open the article and swipe down with two fingers from the top. [Apple's guide](https://support.apple.com/guide/iphone/hear-whats-on-the-screen-or-typed-iph96b214f0/ios) lists the controls.
+- **Android:** turn on Select to Speak under Settings, then Accessibility. [Google's guide](https://support.google.com/accessibility/android/answer/7349565) shows the steps.
+- **Chrome on Android:** open the menu and tap [Listen to this page](https://support.google.com/chrome/answer/14768725), when the page offers it.
 
-**Read instead** when you want to scan twenty headlines and pick two: the InSnaps card feed is made for that. Many people do both, cards in the morning and Pulse while their hands are busy.
+These tools read one page at a time, so you choose each article yourself. They suit a long feature or explainer that you want to finish while your eyes rest. Menu names can differ between phone models and software versions. If you cannot find a setting, type its name into the search box in Settings.
 
-## Good to know
+## Which way should you use?
 
-- **The voice.** Pulse uses the English text-to-speech voice of your device.
-- **Screen on.** Pulse plays while InSnaps is open; it pauses when the screen locks.
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Free plan.** Full feed with ads, 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [Pro](/pro/) removes the limits and the ads.
-- **Sources.** InSnaps reads the headline, the summary and the source of each story and links to the original publisher.
+Match the tool to the moment. In a ten-minute breakfast, play one world bulletin, then let Pulse read local stories. On a long drive, set up a radio stream or podcast before you leave and do not touch the phone while driving.
+
+A simple daily plan uses two sources: one for the wider world and one for home. Stop when you have heard what you need.
+
+If something you hear sounds dramatic, look for the written report. Names and numbers are easier to check on a page. You can also read [today's headlines in short](/live/) on our website.
 
 ## FAQ
 
-**Can you listen to the news instead of reading it?** Yes. Audio works well for depth and context and badly for triage, since you can't skim a voice. Most people are best served using it for commutes, chores and other eyes-busy time rather than replacing reading entirely.
+**How can I listen to the news for free?** Use the free plan of InSnaps, our app: it narrates 10 stories a day. You can also stream a public broadcaster's radio, play a news podcast or use your phone's read-aloud feature.
 
-**What is InSnaps Pulse?** Pulse is InSnaps' hands-free mode. Your news feed plays as auto-advancing cards, each with an image and a caption typed on screen, and the app reads the stories aloud one after another using your device's text-to-speech voice. You can watch it or put the phone down and listen while the app stays open on screen.
+**Is there an app that reads news articles to me?** InSnaps, our app, reads each story card aloud: headline, summary and source. It does not narrate the publisher's full article, so use your phone's screen reader for that.
 
-**Is InSnaps' narration a human voice?** It is device text-to-speech: the built-in voice of your phone reads the text. That makes it possible to narrate every story in your feed, not only the few that somebody recorded.
+**Where can I listen to the news today?** Start Pulse in InSnaps to hear your own feed. For world headlines you can also play a public broadcaster's short bulletin, or the live stream of a public radio station near you.
 
-**How many people get their news from audio and video now?** Per the Reuters Institute's *Digital News Report 2025*, news consumption via social video rose from 52% in 2020 to 65% in 2025, and 44% of 18–24-year-olds name social media and video networks as their main source of news. In the US, about 15% listen to a news podcast weekly. Short, visual, narrated formats have grown much faster than audio-only ones.
+**Can InSnaps play with the screen locked?** No. Pulse needs the app open on screen, and narration stops when the phone locks.
 
-**Does listening cost extra in InSnaps?** The free plan narrates 10 stories a day and shows ads. InSnaps Pro makes audio and reading unlimited and removes the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. It runs on iPhone, iPad, Mac and Android.
+**Can I hear news about my own town?** Yes. Pick a local radio station, or name your town in InSnaps so that Pulse includes stories published about it.
 
 ## Sources
-- Social video news 52% (2020) → 65% (2025); 44% of 18–24s name social media and video networks as main news source; US weekly news-podcast use ~15%: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025
-- Device text-to-speech on iOS/macOS (AVSpeechSynthesizer): https://developer.apple.com/documentation/avfaudio/avspeechsynthesizer
-- Device text-to-speech on Android (TextToSpeech): https://developer.android.com/reference/android/speech/tts/TextToSpeech
-- InSnaps Pulse, free plan and Pro (first-party): https://insnaps.app/pro/
-- InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 
-## Related reading
-- [How do you get a daily news briefing that isn't overwhelming?](/blog/daily-news-briefing-that-is-not-overwhelming/)
-- [How can you keep up with world news in 10 minutes a day?](/blog/world-news-in-10-minutes-a-day/)
+- BBC stations and access outside the UK: https://www.bbc.co.uk/sounds/stations
+- BBC World Service news bulletin: https://www.bbc.co.uk/programmes/p002vsmz
+- BBC Global News Podcast: https://www.bbc.co.uk/programmes/p02nq0gn
+- PBS News podcasts: https://www.pbs.org/newshour/podcasts
+- Public radio streams: https://www.wnyc.org/ , https://www.cbc.ca/listen/live-radio , https://www.abc.net.au/listen , https://www.rte.ie/radio/ , https://www.rnz.co.nz/listen
+- Reuters Institute, Digital News Report 2026: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary
+- Apple, hear iPhone speak the screen: https://support.apple.com/guide/iphone/hear-whats-on-the-screen-or-typed-iph96b214f0/ios
+- Google, Select to Speak: https://support.google.com/accessibility/android/answer/7349565
+- Google, Listen to this page in Chrome: https://support.google.com/chrome/answer/14768725
+- InSnaps free plan and Pro: https://insnaps.app/pro/
 
 ## Structured Data (JSON-LD)
 
@@ -93,19 +100,54 @@ And the mix still applies here. Pulse plays whatever your feed is. If you've set
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Can You Just Listen to the News Instead of Reading It?",
-      "description": "When audio news beats reading and when it does not, what the Reuters Institute data says about audio and video news, and how InSnaps Pulse works: your feed read aloud by device text-to-speech, 10 stories a day free, unlimited on Pro.",
+      "headline": "How to listen to the news online for free: 5 ways",
+      "description": "You can listen to the news online for free in five ways. Use a news app that reads stories aloud, a live radio stream, a news bulletin, a podcast or your…",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Can you listen to the news instead of reading it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Audio works well for depth and context and badly for triage, since you cannot skim a voice. Most people are best served using it for commutes, chores and other eyes-busy time rather than replacing reading entirely."}},
-        {"@type": "Question", "name": "What is InSnaps Pulse?", "acceptedAnswer": {"@type": "Answer", "text": "Pulse is InSnaps' hands-free mode. Your news feed plays as auto-advancing cards, each with an image and a caption typed on screen, and the app reads the stories aloud one after another using your device's text-to-speech voice. You can watch it or put the phone down and listen while the app stays open on screen."}},
-        {"@type": "Question", "name": "Is InSnaps' narration a human voice?", "acceptedAnswer": {"@type": "Answer", "text": "It is device text-to-speech: the built-in voice of your phone reads the text. That makes it possible to narrate every story in your feed, not only the few that somebody recorded."}},
-        {"@type": "Question", "name": "How many people get their news from audio and video now?", "acceptedAnswer": {"@type": "Answer", "text": "Per the Reuters Institute's Digital News Report 2025, news consumption via social video rose from 52% in 2020 to 65% in 2025, and 44% of 18 to 24 year olds name social media and video networks as their main source of news. In the US, about 15% listen to a news podcast weekly."}},
-        {"@type": "Question", "name": "Does listening cost extra in InSnaps?", "acceptedAnswer": {"@type": "Answer", "text": "The free plan narrates 10 stories a day and shows ads. InSnaps Pro makes audio and reading unlimited and removes the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price."}}
+        {
+          "@type": "Question",
+          "name": "How can I listen to the news for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the free plan of InSnaps, our app: it narrates 10 stories a day. You can also stream a public broadcaster's radio, play a news podcast or use your phone's read-aloud feature."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an app that reads news articles to me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "InSnaps, our app, reads each story card aloud: headline, summary and source. It does not narrate the publisher's full article, so use your phone's screen reader for that."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I listen to the news today?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start Pulse in InSnaps to hear your own feed. For world headlines you can also play a public broadcaster's short bulletin, or the live stream of a public radio station near you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can InSnaps play with the screen locked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Pulse needs the app open on screen, and narration stops when the phone locks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hear news about my own town?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Pick a local radio station, or name your town in InSnaps so that Pulse includes stories published about it."
+          }
+        }
       ]
     }
   ]

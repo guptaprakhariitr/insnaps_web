@@ -4,7 +4,7 @@ description: One feed for your town, your country and the world, with a slider t
 target: app for both local and international news in one feed
 slug: local-and-world-news-in-one-app
 date: 2026-07-31
-related: /answers/news-app-that-covers-my-town/, /blog/how-much-local-vs-world/
+related: /answers/news-app-that-covers-my-town/, /blog/local-and-world-news-in-one-place/
 ---
 
 # Is there one app that gives me both local and international news in the same feed?

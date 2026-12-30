@@ -1,80 +1,96 @@
-# Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert
+# What is a news desert? Meaning, causes and what to do
 
-_Published 1 August 2026 · Updated 29 December 2026_
+_Published 1 August 2026 · Updated 30 December 2026_
 
-**The short answer:** You are not imagining it. Northwestern's Medill *State of Local News 2025* counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to **3,500 newspapers lost since 2005** (almost 40%), with a little more than 5,400 left. Those are US figures, the best-measured case rather than a global one. If your paper folded, the practical move is a three-layer setup: subscribe directly to whatever independent outlet still covers your area, subscribe to the primary sources themselves (council agendas, court dockets, utility and school-board notices), and run a news app that treats your town as a *named place* instead of rounding you up to the nearest big city. InSnaps does that third layer: you search for your town by name, local and national stories get a **3×** ranking boost so they surface, and you can follow your town as a topic. It is free to start.
+**The short answer:** A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University's Medill School counted 234 news desert counties in 2026. In the United Kingdom, the Public Interest News Foundation counted 37 local authority districts without a dedicated local outlet in 2025.
 
-## What actually disappears when the paper closes
+## What "news desert" means
 
-When people say "the local paper closed," it sounds like a nostalgia problem. It isn't. Something concrete stopped happening: nobody sits in the zoning meeting any more. Nobody reads the police log. Nobody notices that the water utility filed for a rate increase in a PDF at 4pm on a Friday.
+The term describes a gap in reporting, not a gap in internet access. People in a news desert can still read national news and social media posts. What they lack is a newsroom that covers their own council, schools, courts and police.
 
-The numbers explain why your feed feels the way it does. Medill's 2025 report puts **212 US counties with no local news source at all**, and another **1,525 counties with only one**: one outlet, one owner, one bad quarter away from zero. Close to **3,500 newspapers** have been lost since 2005, with a little more than **5,400** left: almost 40% of the country's local newspapers, gone in twenty years.
+Two widely cited counts draw the line in slightly different places:
 
-What happened next in your pocket is less obvious: the apps did not report the loss, they *substituted*. Ask a mainstream news app for "news near me" in a county with nothing left and it hands you a metro forty-five minutes away, because most apps resolve "near me" to the nearest **media market** rather than your actual town. You get a full-looking local section about somewhere else, worse than an empty one, because an empty one would have sent you looking.
+- **Medill (US)** counts counties that have no locally based source of professional news.
+- **The Public Interest News Foundation (UK)** counts local authority districts without a dedicated local news outlet. An "absolute" desert has no outlet at all. A "relative" desert is covered only by an outlet that also serves other districts.
 
-## Layer one: find who is actually still covering you
+## News deserts in the US
 
-Before any app, spend one evening on this. It pays for years.
+The [Medill State of Local News 2026 report](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/) gives these figures:
 
-- **Search for the *government*, not the news.** Your county or municipality almost certainly still publishes agendas, minutes and legal notices. Find those pages and bookmark them. Legal notices are where rate hikes, land sales and liquor licences legally have to appear, and they were always the paper's raw material.
-- **Look for the replacement, not the ghost.** In a lot of places the paper died and something small replaced it: a nonprofit newsroom, a two-person newsletter, a public-radio bureau, a Facebook group run by someone retired and relentless. It won't look professional. It's often better than what it replaced.
-- **Check the tier above you.** State-level and regional nonprofit newsrooms increasingly cover counties that lost their papers. They won't do your school board every week, but they'll do it when it matters.
-- **Then pay for it.** Whatever you found, if it takes money, give it money. A newsletter with four hundred paying readers is a newsroom. This is the only step in this article that actually adds reporting to the world; everything else just helps you find what already exists.
+- **234 counties** are news deserts, 22 more than the year before. In 2005 there were just over 150.
+- **More than 1,400 other counties** have only one local news source left.
+- **Nearly 47 million people** live with limited or no access to local news.
+- **More than 170 newspapers** closed or merged in one year, nearly three a week.
+- Residents of news desert counties are, on average, poorer, older and less educated than other Americans.
 
-## Layer two: subscribe to the primary sources
+## News desert map: how to check your area
 
-This is the part people skip and then regret. In a news desert, you become your own assignment editor. It's less work than it sounds; most of it is a one-time setup.
+For the US, the Medill report linked above has a county map titled "How Many News Outlets Are Near You?". Find your county and note the number of outlets.
 
-Sign up for email alerts from the council, the school district, the planning authority and the utility regulator. Get on the agenda-distribution list. If your court system publishes a docket, learn where. These are dull and unfiltered; nobody will tell you which item on page nine matters. But they are *primary*, which is to say they cannot be substituted with a city forty-five minutes away.
+For the UK, open the [Public Interest News Foundation's Local News Map](https://www.publicinterestnews.org.uk/map/) and look at your local authority district. A white district has no outlet dedicated to it.
 
-This layer gives you **completeness without interpretation**. Layer one gives you interpretation without completeness. You want both.
+## News deserts in the UK
 
-## Layer three: stop letting an app round your town up to a city
+The foundation's report of December 2025 found **4.4 million people** living in news deserts. Of its 37 desert districts, 27 are absolute and 10 are relative. That is about one district in ten.
 
-Now the phone. The single most useful change is switching to something that treats your town as a **named locality**: a place you type that sticks, rather than a radius that resolves to a metro market. That's the whole difference between "your town is covered when there's something to cover" and "your town is never the answer."
+The UK pattern differs from the American one. News deserts there are mainly urban, while in the US news desert counties tend to be rural.
 
-This is where InSnaps fits. You search for your town by name when you set up (or later in Settings → Feed). Local and national stories get a **3×** ranking boost so they clear the noise floor instead of ranking behind a summit on another continent. Two sliders set the mix: **News scope** (Local ↔ World) and **Reading depth** (Light reads ↔ Deep dives), so the balance is your decision rather than an engagement model's. You can also search your town's name, or your county's, and **follow it as a topic**: the topic gathers coverage from every publisher the app finds, and each story shows its source, so you can see who is still reporting on you. And it's a local+world app, so you're not running two apps to have both.
+## Ghost papers
 
-InSnaps is an aggregator. It links to the original publishers, so the outlet that did the reporting gets the visit. The **free plan** has the full feed and all 32 topic domains, with ads, **10 full articles a day on phones** (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. [InSnaps Pro](/pro/) removes the limits and the ads; the US price is $2.99/month or $24.99/year, and your app store shows your local price. It runs on iPhone, iPad, Mac and Android.
+A ghost paper, or ghost newspaper, still publishes but no longer covers its community properly. A 2018 University of North Carolina study described papers whose editorial content had shrunk sharply in quality, quantity and scope. One sign is that routine government meetings go unreported.
 
-## The three layers, side by side
+To spot one, open three recent issues. Count the stories that a local reporter clearly gathered in your town. If nearly everything is wire copy, press releases or news from elsewhere, the name has survived and much of the reporting has not.
 
-| Layer | What you set up | What it gives you | Keep in mind |
-|---|---|---|---|
-| 1 · Independent outlets | Find and pay the nonprofit, newsletter or public-radio bureau still covering your area | Actual reporting, with judgement about what matters | Won't be comprehensive; may cover you only when the story is big |
-| 2 · Primary sources | Council/school-board/utility alerts, agendas, legal notices, court dockets | Complete, unfiltered, cannot be substituted away | No interpretation; you do the filtering |
-| 3 · A locality-first news app | Set your town by name; tune the local↔world mix; follow your town as a topic | Your town surfaces alongside world news, in one scroll (InSnaps boosts local and national 3×) | Shows the stories that outlets publish about your town |
-| The thing to stop doing | Relying on a market-based "news near me" feed | — | It substitutes a distant metro and hides the gap |
+## What causes news deserts, and why is local news dying out?
 
-## Good to know
+Several pressures act at once:
 
-A news app shows you what exists; people make it. So keep layer one alive: pay the people who still do the reporting. What InSnaps adds is that their stories reach you. It builds your local feed from the town that you name, and each card links to the outlet that did the work.
+- **Advertising moved.** Cheap internet advertising broke the business model that paid for many newsrooms.
+- **Online readers are falling too.** Traffic to the largest US local news sites has fallen by 50% since 2022, according to Comscore data in the Medill report.
+- **Owners merge and close titles.** Consolidation by large chains has shut outlets, although smaller owners account for most recent closures.
+- **New sites start in other places.** Digital startups cluster in urban and richer areas, so they rarely fill a rural gap.
 
-- **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
-- **Very small places.** For a village, follow the village and its district as topics, so that you catch each story.
+## What to do if you live in a news desert
+
+1. **Find who still reports near you.** Look for a neighbouring town's paper, a public radio station, a nonprofit newsroom or a local newsletter.
+2. **Pay or donate if you can.** Money keeps a reporter at the meeting.
+3. **Go to the primary sources.** Sign up for council agendas, school notices and utility alerts.
+4. **Bring the pieces into one feed.** A news app cannot create reporting, but it can show you what exists.
+
+Start this week with one source from each row below. Then note which of them told you something new.
+
+| Way | What you get | What to watch for |
+|---|---|---|
+| **InSnaps (our app)** | A feed for the town you name, next to national and world news, with the publisher on each card | It shows what outlets publish about your town |
+| A nearby paper or public radio station | Original reporting with local knowledge | Your town may appear only for big stories |
+| Council, school and utility alerts | Direct notices about decisions and disruptions | No one explains what matters |
+| Community social media groups | Fast reports from neighbours | Check a claim before you repeat it |
+
+In InSnaps, type the name of your town, then follow the town and your district as topics. Local and national stories get a 3× ranking boost. In our [test of 33 towns](/answers/news-app-that-covers-my-town/) on 30 December 2026, 29 had five stories or more from the previous week.
 
 ## FAQ
 
-**How many US counties have no local news source?** Northwestern's Medill *State of Local News 2025* report counted **212 US counties with no local news source at all**, another **1,525 counties with only one**, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left.
+**What is the meaning of a news desert?** It is an area where no locally based outlet produces professional news about the community. The exact test varies: US research looks at counties, and UK research looks at local authority districts.
 
-**What is a news desert?** A news desert is a community with no dedicated local news source covering it: no paper, no local broadcaster, no digital outlet doing original reporting on its government, courts and institutions. Counties down to one surviving source are often described as at risk of becoming deserts.
+**How many news deserts are there in the US?** Medill's 2026 report puts the number at 234 counties. Another group of more than 1,400 counties is down to a single source.
 
-**What can I actually do if my town's paper closed?** Three layers. Find and pay whatever independent outlet, nonprofit newsroom or newsletter still covers your area; subscribe directly to primary sources like council agendas, school-board notices, legal notices and court dockets; and use a news app that treats your town as a named locality rather than resolving "near me" to the nearest big city.
+**How many news deserts are there in the UK?** The Public Interest News Foundation reported 37 districts in December 2025, home to 4.4 million people.
 
-**Will a news app replace my local newspaper?** No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem (apps quietly showing you a distant metro's news as your "local" feed) and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3× for that reason.
+**What is a ghost newspaper?** It is a paper that keeps its name and still appears, but has lost so much of its newsroom or content that it covers little of local life.
 
-**Is InSnaps free, and what does Pro add?** There is a free plan with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro gives unlimited reading and audio, no ads and up to 200 saved articles; the US price is $2.99/month or $24.99/year.
+**Can a news app fix a news desert?** No. An app can only collect reporting that someone has published. InSnaps, our app, helps you find that reporting for the town you name and shows which outlet it came from.
 
 ## Sources
-- 212 US counties with no local news source at all, another 1,525 with only one, close to 3,500 newspapers lost since 2005 (almost 40%), a little more than 5,400 left: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
-- Medill State of Local News project (methodology and county-level data): https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/
-- Media market as the standard unit of "local" in media geography: https://en.wikipedia.org/wiki/Media_market
-- InSnaps free plan and Pro (first-party): https://insnaps.app/pro/
-- InSnaps on the App Store (first-party listing): https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
+
+- Medill, The State of Local News 2026: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/
+- Public Interest News Foundation, UK Local News Report, December 2025: https://www.publicinterestnews.org.uk/content/files/2025/12/PINF-Local-News-Report-2025--8-December-.pdf
+- Public Interest News Foundation, Local News Map: https://www.publicinterestnews.org.uk/map/
+- Penelope Muse Abernathy, The Expanding News Desert, University of North Carolina, 2018: https://news.wttw.com/sites/default/files/article/file-attachments/The-Expanding-News-Desert-10_14-Web%20%281%29.pdf
+- InSnaps, our test of 33 towns: https://insnaps.app/answers/news-app-that-covers-my-town/
 
 ## Related reading
-- [What actually counts as "local news" in a news app?](/blog/what-counts-as-local-news/)
-- [How do you follow one news story across many outlets?](/blog/follow-a-news-story-across-outlets/)
+
+- [What is local news?](/blog/what-counts-as-local-news/)
 
 ## Structured Data (JSON-LD)
 
@@ -84,19 +100,54 @@ A news app shows you what exists; people make it. So keep layer one alive: pay t
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Your Town Has No Local Paper. Now What? A Practical Guide to Living in a News Desert",
-      "description": "What disappears when a local paper closes, and a three-layer setup to stay informed anyway: independent outlets, primary sources, and a news app that treats your town as a named place. Includes how InSnaps puts your town back in your feed.",
+      "headline": "What is a news desert? Meaning, causes and what to do",
+      "description": "A news desert is a place with no local source of professional news reporting. In the United States, Northwestern University's Medill School counted 234…",
       "datePublished": "2026-08-01",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "How many US counties have no local news source?", "acceptedAnswer": {"@type": "Answer", "text": "Northwestern's Medill State of Local News 2025 report counted 212 US counties with no local news source at all, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left."}},
-        {"@type": "Question", "name": "What is a news desert?", "acceptedAnswer": {"@type": "Answer", "text": "A news desert is a community with no dedicated local news source covering it: no paper, no local broadcaster, no digital outlet doing original reporting on its government, courts and institutions. Counties down to one surviving source are often described as at risk of becoming deserts."}},
-        {"@type": "Question", "name": "What can I actually do if my town's paper closed?", "acceptedAnswer": {"@type": "Answer", "text": "Three layers. Find and pay whatever independent outlet, nonprofit newsroom or newsletter still covers your area; subscribe directly to primary sources like council agendas, school-board notices, legal notices and court dockets; and use a news app that treats your town as a named locality rather than resolving near me to the nearest big city."}},
-        {"@type": "Question", "name": "Will a news app replace my local newspaper?", "acceptedAnswer": {"@type": "Answer", "text": "No. An aggregator can only surface reporting that someone is already doing. What it can fix is the substitution problem, where apps quietly show a distant metro's news as your local feed, and the ranking problem, where a genuine local story is buried under world news. InSnaps boosts local and national stories 3x for that reason."}},
-        {"@type": "Question", "name": "Is InSnaps free, and what does Pro add?", "acceptedAnswer": {"@type": "Answer", "text": "There is a free plan with ads: the full local and world feed, all 32 topic domains, topics and the conflict map, with 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro gives unlimited reading and audio, no ads and up to 200 saved articles; the US price is $2.99/month or $24.99/year."}}
+        {
+          "@type": "Question",
+          "name": "What is the meaning of a news desert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is an area where no locally based outlet produces professional news about the community. The exact test varies: US research looks at counties, and UK research looks at local authority districts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many news deserts are there in the US?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Medill's 2026 report puts the number at 234 counties. Another group of more than 1,400 counties is down to a single source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many news deserts are there in the UK?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Public Interest News Foundation reported 37 districts in December 2025, home to 4.4 million people."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a ghost newspaper?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a paper that keeps its name and still appears, but has lost so much of its newsroom or content that it covers little of local life."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a news app fix a news desert?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An app can only collect reporting that someone has published. InSnaps, our app, helps you find that reporting for the town you name and shows which outlet it came from."
+          }
+        }
       ]
     }
   ]
