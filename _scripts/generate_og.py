@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """Generate insnaps_og.png — branded Open Graph social card (1200x630)."""
+# Out of date since 2026-12-30: this draws the old card ("Geopolitics & Conflict Monitor", "10 Languages"). The card now comes from _data/og/card.html.
+raise SystemExit("Use _data/og/card.html (see its first line)")
+
 
 from PIL import Image, ImageDraw, ImageFont
 import os

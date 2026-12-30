@@ -101,7 +101,6 @@ This page gives general information. It does not replace advice from a doctor.
       "@type": "Article",
       "headline": "What is news anxiety, and how can you enjoy the news again?",
       "description": "What news anxiety means, why the news can make you anxious, how much news is enough, and seven steps to read it more calmly. With sources.",
-      "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
       "dateModified": "2026-12-30",
       "author": {

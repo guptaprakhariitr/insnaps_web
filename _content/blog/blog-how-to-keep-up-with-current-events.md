@@ -104,7 +104,6 @@ The total is **95 minutes a week**. If she is too tired one day, she skips it an
       "@type": "Article",
       "headline": "How to keep up with current events",
       "description": "A plan for keeping up with current events: which sources to use, when to read them, and one example week that takes 95 minutes in total.",
-      "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
       "dateModified": "2026-12-30",
       "author": {

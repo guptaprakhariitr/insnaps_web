@@ -17,7 +17,7 @@
   <link rel="icon" type="image/png" href="logo.png">
   <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/">
   <meta property="og:title" content="InSnaps — Your City. Your Country. Your World.">
-  <meta property="og:description" content="Personalized local + global news feed. Swipe fast, save articles, and share stories instantly across devices.">
+  <meta property="og:description" content="Personalized local + global news feed. Swipe fast, save articles, and share stories.">
   <meta property="og:image" content="https://insnaps.app/insnaps_og.png">
   <meta property="og:url" content="https://insnaps.app/">
   <meta property="og:type" content="website">
@@ -25,7 +25,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="InSnaps personalized local and global news feed">
+  <meta property="og:image:alt" content="InSnaps: Local &amp; World News">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@BuildWtPrakhar">
   <meta name="twitter:title" content="InSnaps — Your City. Your Country. Your World.">
@@ -65,7 +65,7 @@
         "name": "What is InSnaps?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "InSnaps is a personalized local and global news app that helps you stay informed faster. Set your city, tune your feed mix, swipe through headlines, save articles for later, and share stories instantly."
+          "text": "InSnaps is an app for local and world news. You name your town, and its stories come in one feed with the news of your country and the world, as short cards."
         }
       },
       {
@@ -73,7 +73,7 @@
         "name": "What makes InSnaps different from other news apps?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "InSnaps balances your city, country, and world coverage in one clean feed. You can control your scope, follow 32 topic domains, re-run onboarding anytime, and keep your setup synced across devices."
+          "text": "In InSnaps you set the mix yourself. One slider moves the feed between your town and the world, and you switch 32 topics on or off. Each card names its publisher."
         }
       },
       {
@@ -81,7 +81,7 @@
         "name": "Is InSnaps free?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, InSnaps is free to download and use on iPhone, iPad, Mac, and Android. Core features include personalized onboarding, swipe feed, topic discovery, save for later, and sharing. Pro plans unlock advanced usage and premium features."
+          "text": "Yes, InSnaps has a free plan for $0, with ads and daily limits: 10 full articles a day on a phone and 10 narrated stories a day. InSnaps Pro removes the ads and these limits."
         }
       },
       {
@@ -89,15 +89,23 @@
         "name": "What platforms is InSnaps available on?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "InSnaps is available on iPhone, iPad, Mac (Apple Silicon), and Android. Your feed and preferences sync seamlessly across all your devices."
+          "text": "InSnaps runs on iPhone, iPad, Mac with Apple silicon, and Android."
         }
       },
       {
         "@type": "Question",
-        "name": "What news domains does InSnaps cover?",
+        "name": "What news topics does InSnaps cover?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "InSnaps covers 32 topic domains across geopolitics, business, technology, health, society, culture, and other major areas so you can personalize your mix."
+          "text": "InSnaps covers 32 topics, among them world, local, politics, business, tech, science, space, health, environment and sports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "In which language is the news?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The news in InSnaps follows the country that you set. It is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India, and mainly in the language of the country elsewhere. The menus are in English."
         }
       }
     ]
@@ -214,12 +222,6 @@
     Headlines updated <strong id="lastUpdateTime">recently</strong> &middot; Local, country, and global coverage in one feed
   </div>
 
-  <!-- ======= STICKY APP BANNER ======= -->
-  <div class="app-banner" id="appBanner">
-    <span class="app-banner-text">Build your city-first personalized news feed</span>
-    <a href="#download" class="app-banner-btn dl-btn" data-slot="banner" aria-label="Download InSnaps : Swipe & Share Global News">Download free</a>
-    <button class="app-banner-close" id="appBannerClose" aria-label="Close banner">&times;</button>
-  </div>
 
   <main>
 
@@ -621,6 +623,25 @@
       </div>
     </section>
 
+    <!-- ======= QUESTIONS (same text as the FAQPage data in the head) ======= -->
+    <section class="home-faq" id="questions">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Questions</span>
+          <h2 class="section-title">Good to know before you install.</h2>
+        </div>
+        <div class="home-faq-list">
+          <div class="home-faq-item"><h3>What is InSnaps?</h3><p>InSnaps is an app for local and world news. You name your town, and its stories come in one feed with the news of your country and the world, as short cards.</p></div>
+          <div class="home-faq-item"><h3>What makes InSnaps different from other news apps?</h3><p>In InSnaps you set the mix yourself. One slider moves the feed between your town and the world, and you switch 32 topics on or off. Each card names its publisher.</p></div>
+          <div class="home-faq-item"><h3>Is InSnaps free?</h3><p>Yes, InSnaps has a free plan for $0, with ads and daily limits: 10 full articles a day on a phone and 10 narrated stories a day. InSnaps Pro removes the ads and these limits.</p></div>
+          <div class="home-faq-item"><h3>What platforms is InSnaps available on?</h3><p>InSnaps runs on iPhone, iPad, Mac with Apple silicon, and Android.</p></div>
+          <div class="home-faq-item"><h3>What news topics does InSnaps cover?</h3><p>InSnaps covers 32 topics, among them world, local, politics, business, tech, science, space, health, environment and sports.</p></div>
+          <div class="home-faq-item"><h3>In which language is the news?</h3><p>The news in InSnaps follows the country that you set. It is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India, and mainly in the language of the country elsewhere. The menus are in English.</p></div>
+        </div>
+        <p class="home-faq-more">More answers: <a href="/answers/">all questions</a> and <a href="/blog/">our guides</a>.</p>
+      </div>
+    </section>
+
     <!-- ======= FINAL CTA ======= -->
     <section class="cta-final" id="download">
       <div class="cta-bg">
@@ -709,12 +730,6 @@
     </div>
   </footer>
 
-  <!-- Floating Download Button -->
-  <a href="#download" class="fab-download dl-btn" data-slot="fab" id="fabDownload" aria-label="Download InSnaps : Swipe & Share Global News">
-    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M13 5v6h1.17L12 13.17 9.83 11H11V5h2m2-2H9v6H5l7 7 7-7h-4V3zm4 15H5v2h14v-2z"/></svg>
-    <span class="fab-label">Download</span>
-  </a>
-
   <!-- ======= DOWNLOAD MODAL (Platform Detection) ======= -->
   <div class="dl-modal" id="downloadModal">
     <div class="dl-modal-overlay" id="modalOverlay"></div>
@@ -737,15 +752,6 @@
           </a>
         </div>
       </div>
-    </div>
-  </div>
-
-  <!-- ======= MID-SCROLL CTA ======= -->
-  <div class="mid-scroll-cta" id="midScrollCta">
-    <div class="mid-cta-inner">
-      <span class="mid-cta-text">Tracking 30+ conflicts in real-time</span>
-      <a href="#download" class="mid-cta-btn dl-btn" data-slot="mid_cta">Get the App</a>
-      <button class="mid-cta-close" id="midCtaClose" aria-label="Close">&times;</button>
     </div>
   </div>
 

@@ -177,10 +177,6 @@
 
 /* ── 2. boldHeadline ───────────────────────────────────────────── */
 .live-card[data-layout="bold"] { padding: 1.25rem 1.15rem; }
-.live-card[data-layout="bold"]::before {
-  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
-  background: var(--live-primary);
-}
 .live-card[data-layout="bold"] .live-title {
   font-size: clamp(1.16rem, 3.6vw, 1.42rem);
   line-height: 1.2;

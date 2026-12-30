@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:31:11.537372+00:00",
+  "generatedAt": "2026-12-30T11:39:12.524903+00:00",
   "posts": [
     {
       "slug": "how-to-keep-up-with-current-events",
@@ -10,7 +10,7 @@
       "published": "30 December 2026",
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
-      "image": "https://insnaps.app/insnaps_og.png",
+      "image": "https://insnaps.app/blog/assets/how-to-keep-up-with-current-events-cover.svg",
       "words": 1018
     },
     {
@@ -22,7 +22,7 @@
       "published": "30 December 2026",
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
-      "image": "https://insnaps.app/insnaps_og.png",
+      "image": "https://insnaps.app/blog/assets/interesting-news-every-day-cover.svg",
       "words": 1089
     },
     {
@@ -58,7 +58,7 @@
       "published": "30 December 2026",
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
-      "image": "https://insnaps.app/insnaps_og.png",
+      "image": "https://insnaps.app/blog/assets/news-anxiety-cover.svg",
       "words": 1256
     },
     {

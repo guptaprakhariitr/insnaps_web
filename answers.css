@@ -38,8 +38,8 @@
   color: var(--fg);
   padding: 17px 19px;
   margin: 0 0 30px;
-  border-left: 3px solid var(--accent);
-  border-radius: 0 12px 12px 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
   background: var(--accent-glow);
 }
 .ans-lead strong { color: var(--fg); }

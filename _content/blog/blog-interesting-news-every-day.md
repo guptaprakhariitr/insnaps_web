@@ -98,7 +98,6 @@ Keep one story each day. On Sunday, look at the seven and read the best one in f
       "@type": "Article",
       "headline": "Where can you find interesting news every day?",
       "description": "How to find interesting news every day: science news, good news, weird news and stories from your town. With our count of stories in ten topics.",
-      "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
       "dateModified": "2026-12-30",
       "author": {

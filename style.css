@@ -223,9 +223,18 @@ a:hover { color: var(--accent-light); }
 }
 .navbar.scrolled {
   background: var(--nav-bg);
+  border-bottom: 1px solid var(--border);
+}
+/* The blur sits on its own layer. On .navbar itself it would make the fixed phone menu
+   measure against the bar instead of the screen: the open menu then lay over the page. */
+.navbar.scrolled::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border-bottom: 1px solid var(--border);
 }
 .nav-container {
   max-width: 1200px;

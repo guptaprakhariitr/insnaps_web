@@ -664,3 +664,12 @@ body.has-viewbar { padding-bottom: 68px; }
   }
   .hp-shots-row figure { scroll-snap-align: start; }
 }
+
+/* ── questions: the visible text of the FAQPage data ─────────── */
+.home-faq { padding: 5rem 0; }
+.home-faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem 3.6rem; max-width: 980px; margin: 0 auto; }
+.home-faq-item h3 { font-family: var(--font-display); font-size: 1.14rem; line-height: 1.35; margin: 0 0 0.6rem; color: var(--fg); }
+.home-faq-item p { margin: 0; line-height: 1.7; color: var(--fg-secondary); }
+.home-faq-more { margin: 3rem auto 0; text-align: center; color: var(--fg-secondary); }
+.home-faq-more a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px) { .home-faq { padding: 3.5rem 0; } .home-faq-list { grid-template-columns: 1fr; gap: 2rem; } }

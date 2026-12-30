@@ -342,6 +342,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
     slug = meta["slug"]
     url = f"{SITE_URL}/blog/{slug}/"
     img = meta.get("image") or f"{SITE_URL}/insnaps_og.png"
+    share_img = f"{SITE_URL}/insnaps_og.png" if img.endswith(".svg") else img   # social networks do not show SVG
     body_html = tag_store_links(normalize_app_store_slug(body_html), "blog")
 
     return f"""<!DOCTYPE html>
@@ -360,13 +361,13 @@ def page_html(meta, body_html, ld_json, updated_iso):
   <meta property="og:title" content="{e(meta['title'])}">
   <meta property="og:description" content="{e(meta['description'])}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{e(img)}">
+  <meta property="og:image" content="{e(share_img)}">
   <meta property="article:published_time" content="{meta['published_iso']}">
   <meta property="article:modified_time" content="{updated_iso}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{e(meta['title'])}">
   <meta name="twitter:description" content="{e(meta['description'])}">
-  <meta name="twitter:image" content="{e(img)}">
+  <meta name="twitter:image" content="{e(share_img)}">
   <script type="application/ld+json">{json.dumps(ld_json, ensure_ascii=False)}</script>
   <link rel="alternate" type="application/rss+xml" title="{APP_NAME} blog" href="/blog/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
