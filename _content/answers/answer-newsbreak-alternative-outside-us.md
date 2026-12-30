@@ -1,6 +1,6 @@
 ---
 title: NewsBreak Alternative Outside the US
-description: NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available.
+description: NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, for towns in many countries. Free plan available.
 target: NewsBreak alternative outside the US
 slug: newsbreak-alternative-outside-us
 date: 2026-12-28
@@ -9,7 +9,7 @@ related: /answers/news-app-that-covers-my-town/
 
 # What is a good NewsBreak alternative outside the US?
 
-**The short answer:** InSnaps (insnaps.app, our app) is made for this: you name your town in any country, and its stories share one feed with your country and the world. NewsBreak is built for local news in the United States, and Apple does not list it in Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps runs on iPhone, iPad, Mac and Android, and you can start on the free plan. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** InSnaps (insnaps.app, our app) is made for this: you name your town in any country, and its stories share one feed with your country and the world. NewsBreak is built for local news in the United States, and Apple does not list it in Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps runs on iPhone, iPad, Mac and Android, and you can start on the free plan. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## Can you use NewsBreak in your country?
 
@@ -80,7 +80,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
     {
       "@type": "Article",
       "headline": "What is a good NewsBreak alternative outside the US?",
-      "description": "NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available.",
+      "description": "NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, for towns in many countries. Free plan available.",
       "datePublished": "2026-12-28",
       "dateModified": "2026-12-30",
       "author": {"@type": "Organization", "name": "InSnaps", "url": "https://insnaps.app"},

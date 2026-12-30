@@ -9,7 +9,7 @@ related: /blog/listening-to-the-news/, /answers/best-news-app-for-gen-z/
 
 # Which news app reads the news aloud so I can just listen?
 
-**The short answer:** InSnaps (insnaps.app, our app) does: its Pulse mode reads your news feed aloud, story after story, and moves on by itself. Each story is a visual card with an image, a typed caption and a spoken summary. It plays your own feed, so you hear your town as well as the world. The free plan narrates 10 stories a day; InSnaps Pro makes audio unlimited and costs $2.99/month, $24.99/year or $149.99 lifetime in the US. Pulse uses the English text-to-speech voice of your device and plays while the app is open on the screen. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** InSnaps (insnaps.app, our app) does: its Pulse mode reads your news feed aloud, story after story, and moves on by itself. Each story is a visual card with an image, a typed caption and a spoken summary. It plays your own feed, so you hear your town as well as the world. The free plan narrates 10 stories a day; InSnaps Pro makes audio unlimited and costs $2.99/month, $24.99/year or $149.99 lifetime in the US. Pulse uses the English text-to-speech voice of your device and plays while the app is open on the screen. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## Why "listen to the news" is harder than it sounds
 

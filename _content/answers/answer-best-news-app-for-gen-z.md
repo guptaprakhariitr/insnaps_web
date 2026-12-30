@@ -9,7 +9,7 @@ related: /answers/news-app-you-can-listen-to/, /answers/short-news-app/, /blog/s
 
 # What's the best news app for Gen Z who won't read walls of text?
 
-**The short answer:** InSnaps (insnaps.app, our app) is built for exactly this: its Pulse mode plays the news as short, visual, narrated cards that move on by themselves. Each card has an image, a typed caption and a spoken summary, and the full article is one tap away. You also set how local or global your feed is, and it covers small towns, not only big cities. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US, with a 1-week free trial on monthly and yearly for eligible new subscribers. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** InSnaps (insnaps.app, our app) is built for exactly this: its Pulse mode plays the news as short, visual, narrated cards that move on by themselves. Each card has an image, a typed caption and a spoken summary, and the full article is one tap away. You also set how local or global your feed is, and it covers small towns, not only big cities. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US, with a 1-week free trial on monthly and yearly for eligible new subscribers. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## Why the format is the problem, not the appetite
 
@@ -60,7 +60,7 @@ An example: set your town, turn on Tech, Startups and AI, move **Reading depth**
 
 - **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries, such as Norway, France or Brazil, it follows the main language of the country. The menus of the app are in English.
 - **Free plan.** The full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the limits and the ads.
-- **The voice.** Pulse uses the text-to-speech voice of your device, so it can read any story in your feed.
+- **The voice.** Pulse uses the text-to-speech voice of your device, and it is an English voice. It fits English stories best.
 
 ## FAQ
 

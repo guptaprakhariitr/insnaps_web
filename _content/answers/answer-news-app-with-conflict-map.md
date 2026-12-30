@@ -44,7 +44,7 @@ An example: you hear about the fighting in Sudan. Open the map, tap Sudan and op
 - **What a point means.** Each conflict is one point on the map, and the figures are estimates from public sources. For the events of the day, open the timeline.
 - **Free plan.** The map, all 32 topic domains and the full feed, with ads: 10 full articles a day on phones (15 on iPad, 20 on Mac), 10 narrated stories a day and 10 saved articles. Pro removes the ads and the daily limits, and saves up to 200 articles.
 - **Languages.** In the US, the UK, Canada, Ireland, Australia, New Zealand and India the news is in English. In many other countries it follows the main language of the country. The menus of the app are in English.
-- **On the web.** The site has a [list of the wars going on now](https://insnaps.app/conflicts/) and a page for each of 31 conflicts, for example [Yemen](https://insnaps.app/conflicts/yemen-war/), [Syria](https://insnaps.app/conflicts/syria-civil-war/) and [West Papua](https://insnaps.app/conflicts/west-papua/).
+- **On the web.** The site has a [list of the wars going on now](https://insnaps.app/conflicts/) and a page for each of 30 conflicts, for example [Yemen](https://insnaps.app/conflicts/yemen-war/), [Syria](https://insnaps.app/conflicts/syria-civil-war/) and [West Papua](https://insnaps.app/conflicts/west-papua/).
 
 ## FAQ
 

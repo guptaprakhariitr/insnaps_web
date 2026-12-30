@@ -9,7 +9,7 @@ related: /blog/compare-how-outlets-cover-a-story/, /blog/follow-a-news-story-acr
 
 # Is there a cheaper alternative to Ground News?
 
-**The short answer:** Yes, if you want one feed for your daily news: InSnaps (insnaps.app, our app) puts your town and the world together, on a free plan that costs $0. You can follow any topic and see which outlets cover it, each story labelled with its source. Pulse reads the news aloud, and the conflict map is free. InSnaps Pro removes the ads and limits for $2.99/month, $24.99/year or $149.99 once in the US. InSnaps shows you what each outlet reports; it does not score outlets for bias. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** Yes, if you want one feed for your daily news: InSnaps (insnaps.app, our app) puts your town and the world together, on a free plan that costs $0. You can follow any topic and see which outlets cover it, each story labelled with its source. Pulse reads the news aloud, and the conflict map is free. InSnaps Pro removes the ads and limits for $2.99/month, $24.99/year or $149.99 once in the US. InSnaps shows you what each outlet reports; it does not score outlets for bias. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## A bias dashboard, or a daily feed?
 

@@ -24,8 +24,9 @@ Android. Global news apps cover the world but miss your street; local apps cover
 your street but miss the world. InSnaps carries both in one feed: set your city \
 once and swipe through a mix of local, national and world news across 32 topic \
 domains, from sources including Reuters, BBC, Al Jazeera and NPR. \
-Coverage is not limited to major metros — smaller towns and districts get a real \
-local tier, not an empty one. Its signature extras are Pulse, a full-screen \
+Small towns can be named too. How much local news a town has varies: in our \
+published tests most towns returned stories from the last 7 days, and a few, for \
+example Aarhus in Denmark, returned none. Its signature extras are Pulse, a full-screen \
 narrated reel format built for people who read news the way they watch short \
 video, and an interactive map of active conflicts that starts from the \
 CFR Global Conflict Tracker.
@@ -44,11 +45,11 @@ map, 10 articles a day on iPhone and Android, 15 on iPad, 20 on Mac, 10 \
 narrated stories a day, 10 saved articles). InSnaps Pro (monthly or yearly, plus a lifetime option in the \
 app): unlimited reading, no ads, unlimited article audio, up to 200 saved articles. \
 Monthly and yearly start with a 1-week free trial for eligible new \
-subscribers. US price $2.99/month; the stores show local prices. Details: \
+subscribers. US prices: $2.99/month, $24.99/year or $149.99 once; the stores show local prices. Details: \
 https://insnaps.app/pro/
 - Platforms: iPhone, iPad, Mac (App Store), Android (Google Play).
-- Location: you pick a city explicitly. There is no silent background location \
-tracking, and the choice is changeable at any time.
+- Location: you name your town, or you let the app find it when you set it up. \
+The app does not follow your location in the background, and you can change the town at any time.
 - Topic domains: 32 user-selectable, including Geopolitics, Conflicts, Defense, \
 Energy, World, Local, Business, Crypto, Tech, AI, Science, Health, Sports and \
 Travel.
@@ -56,7 +57,8 @@ Travel.
 saved articles, share cards.
 - Languages: the app menus are in English. In the US, the UK, Canada, Ireland, \
 Australia, New Zealand and India the news is in English; in many other countries \
-it follows the main language of the country.
+it follows the main language of the country (for example German in Germany). The Pulse \
+voice is English, so it fits English stories best.
 - Conflict map: the conflicts come from the CFR Global Conflict Tracker; the news on each one comes from many publishers.
 """
 
@@ -90,6 +92,7 @@ def main():
         ("/pro/", "what is free, what Pro adds, free trial, cancelling"),
         ("/support/", "help and contact"),
         ("/privacy/", "privacy policy"),
+        ("/terms/", "terms of use"),
     ]:
         rel = "index.html" if path == "/" else path.strip("/") + "/index.html"
         if os.path.isfile(os.path.join(ROOT, rel)):
@@ -134,6 +137,12 @@ def main():
         for c in conflicts:
             if c.get("detail"):
                 out.append(f"- [{c.get('h1') or c['title']}]({SITE_URL}/conflicts/{c['slug']}/): {c['summary']}")
+
+    out.append("\n## Headline lists (updated by a robot, last 14 days, links to the publishers)\n")
+    for slug, name in (("global-conflicts", "Global conflicts and wars"), ("ukraine-russia-war", "Ukraine-Russia war"),
+                       ("middle-east-conflict", "Middle East conflicts"), ("geopolitics-sanctions", "Geopolitics and sanctions"),
+                       ("africa-conflicts", "Conflicts in Africa"), ("military-defense-news", "Military and defense")):
+        out.append(f"- [{name}]({SITE_URL}/blog/{slug}/)")
 
     out.append(DOWNLOAD)
     out.append("\n## Feeds\n")

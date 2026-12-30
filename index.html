@@ -119,12 +119,7 @@
     "name": "InSnaps : Swipe & Share Global News",
     "url": "https://insnaps.app",
     "inLanguage": "en",
-    "publisher": { "@id": "https://insnaps.app/#organization" },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://insnaps.app/conflicts/?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "publisher": { "@id": "https://insnaps.app/#organization" }
   }
   </script>
   <!-- The publisher entity every Article on the site points its "publisher" at,
@@ -196,22 +191,12 @@
     <span class="news-ticker-label"><span class="ticker-dot"></span> Latest</span>
     <div class="news-ticker-track-wrapper">
     <div class="news-ticker-track" id="tickerTrack">
-      <a href="https://news.google.com/search?q=Ukraine+Russia+war" target="_blank" rel="noopener">Ukraine-Russia: Frontline shifts reported near Zaporizhzhia</a>
-      <a href="https://news.google.com/search?q=Sudan+humanitarian+crisis" target="_blank" rel="noopener">Sudan: Humanitarian corridors under strain as fighting intensifies</a>
-      <a href="https://news.google.com/search?q=Taiwan+Strait+military" target="_blank" rel="noopener">Taiwan Strait: Military exercises escalate regional tensions</a>
-      <a href="https://news.google.com/search?q=Sahel+jihadist+attacks" target="_blank" rel="noopener">Sahel: Jihadist attacks surge across Mali and Burkina Faso</a>
-      <a href="https://news.google.com/search?q=Middle+East+ceasefire" target="_blank" rel="noopener">Middle East: Ceasefire negotiations stall amid continued airstrikes</a>
-      <a href="https://news.google.com/search?q=Myanmar+resistance+forces" target="_blank" rel="noopener">Myanmar: Resistance forces make territorial gains in Shan State</a>
-      <a href="https://news.google.com/search?q=DR+Congo+M23" target="_blank" rel="noopener">DR Congo: M23 advances prompt new displacement wave</a>
-      <a href="https://news.google.com/search?q=Haiti+gang+violence" target="_blank" rel="noopener">Haiti: Gang violence paralyzes Port-au-Prince infrastructure</a>
-      <a href="https://news.google.com/search?q=Ukraine+Russia+war" target="_blank" rel="noopener">Ukraine-Russia: Frontline shifts reported near Zaporizhzhia</a>
-      <a href="https://news.google.com/search?q=Sudan+humanitarian+crisis" target="_blank" rel="noopener">Sudan: Humanitarian corridors under strain as fighting intensifies</a>
-      <a href="https://news.google.com/search?q=Taiwan+Strait+military" target="_blank" rel="noopener">Taiwan Strait: Military exercises escalate regional tensions</a>
-      <a href="https://news.google.com/search?q=Sahel+jihadist+attacks" target="_blank" rel="noopener">Sahel: Jihadist attacks surge across Mali and Burkina Faso</a>
-      <a href="https://news.google.com/search?q=Middle+East+ceasefire" target="_blank" rel="noopener">Middle East: Ceasefire negotiations stall amid continued airstrikes</a>
-      <a href="https://news.google.com/search?q=Myanmar+resistance+forces" target="_blank" rel="noopener">Myanmar: Resistance forces make territorial gains in Shan State</a>
-      <a href="https://news.google.com/search?q=DR+Congo+M23" target="_blank" rel="noopener">DR Congo: M23 advances prompt new displacement wave</a>
-      <a href="https://news.google.com/search?q=Haiti+gang+violence" target="_blank" rel="noopener">Haiti: Gang violence paralyzes Port-au-Prince infrastructure</a>
+      <!-- Shown only until script.js puts the real headlines here. Never write headlines by hand: they go stale. -->
+      <a href="/live/">Today's headlines on one page</a>
+      <a href="/conflicts/">Which wars are happening now? The dated list</a>
+      <a href="/conflicts/ukraine-russia/">Ukraine war: who controls what, with a map</a>
+      <a href="/answers/">Questions about news apps, answered</a>
+      <a href="/blog/">Guides: how to follow the news in a few minutes</a>
     </div>
     </div>
   </div>
@@ -219,7 +204,7 @@
   <!-- ======= LAST UPDATED BAR ======= -->
   <div class="last-updated-bar">
     <span class="update-dot"></span>
-    Headlines updated <strong id="lastUpdateTime">recently</strong> &middot; Local, country, and global coverage in one feed
+    Headlines updated <strong id="lastUpdateTime">during the day</strong> &middot; Local, country, and global coverage in one feed
   </div>
 
 
@@ -513,19 +498,19 @@
           <div class="region-block reveal">
             <h4>Asia</h4>
             <div class="region-tags">
-              <a href="/conflicts/myanmar-civil-war/">Myanmar</a><a href="/conflicts/india-pakistan/">India-Pakistan</a><a href="/conflicts/taiwan-strait/">Taiwan Strait</a><a href="/conflicts/south-china-sea/">South China Sea</a><a href="/conflicts/north-korea/">North Korea</a><a href="/conflicts/afghanistan/">Afghanistan</a>
+              <a href="/conflicts/myanmar-civil-war/">Myanmar</a><a href="/conflicts/india-pakistan/">India-Pakistan</a><a href="/conflicts/kashmir/">Kashmir</a><a href="/conflicts/west-papua/">West Papua</a><a href="/conflicts/taiwan-strait/">Taiwan Strait</a><a href="/conflicts/south-china-sea/">South China Sea</a><a href="/conflicts/north-korea/">North Korea</a><a href="/conflicts/afghanistan/">Afghanistan</a>
             </div>
           </div>
           <div class="region-block reveal">
             <h4>Africa</h4>
             <div class="region-tags">
-              <a href="/conflicts/ethiopia-tigray/">Ethiopia</a><a href="/conflicts/dr-congo/">DR Congo</a><a href="/conflicts/somalia/">Somalia</a><a href="/conflicts/central-african-republic/">Central African Republic</a><a href="/conflicts/south-sudan/">South Sudan</a>
+              <a href="/conflicts/ethiopia-tigray/">Ethiopia</a><a href="/conflicts/dr-congo/">DR Congo</a><a href="/conflicts/sahel-crisis/">Sahel</a><a href="/conflicts/cameroon-anglophone/">Cameroon</a><a href="/conflicts/mozambique-cabo-delgado/">Mozambique</a><a href="/conflicts/somalia/">Somalia</a><a href="/conflicts/central-african-republic/">Central African Republic</a><a href="/conflicts/south-sudan/">South Sudan</a>
             </div>
           </div>
           <div class="region-block reveal">
             <h4>Americas</h4>
             <div class="region-tags">
-              <a href="/conflicts/haiti/">Haiti</a><a href="/conflicts/mexico-drug-war/">Mexico</a><a href="/conflicts/colombia/">Colombia</a>
+              <a href="/conflicts/haiti/">Haiti</a><a href="/conflicts/mexico-drug-war/">Mexico</a><a href="/conflicts/colombia/">Colombia</a><a href="/conflicts/us-cuba/">Cuba</a>
             </div>
           </div>
         </div>

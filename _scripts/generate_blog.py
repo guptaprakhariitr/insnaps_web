@@ -25,46 +25,46 @@ NAV_WORDMARK = "InSnaps"
 
 RSS_FEEDS = {
     "global-conflicts": {
-        "title": "Global Conflicts & Wars — Weekly Roundup",
-        "seo_title": "Global Conflicts Update — Wars & Crisis News This Week | InSnaps",
+        "title": "Global Conflicts & Wars — Latest Reports",
+        "seo_title": "Global Conflicts Update — Latest Wars & Crisis News | InSnaps",
         "description": "Latest updates on active conflicts, wars, and humanitarian crises around the world. Curated from top news sources.",
         "keywords": "global conflicts update, wars this week, conflict news, humanitarian crisis, world wars update",
-        "url": "https://news.google.com/rss/search?q=global+conflicts+wars+crisis&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=global+conflicts+wars+crisis+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     "ukraine-russia-war": {
         "title": "Ukraine-Russia War — Latest Developments",
         "seo_title": "Ukraine-Russia War Update — Latest News & Analysis | InSnaps",
         "description": "The latest developments in the Russia-Ukraine war, including frontline updates, diplomacy, and international response.",
         "keywords": "ukraine war update, russia ukraine news, ukraine conflict latest, ukraine war 2026",
-        "url": "https://news.google.com/rss/search?q=ukraine+russia+war&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=ukraine+russia+war+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     "middle-east-conflict": {
         "title": "Middle East Conflicts — Latest Updates",
         "seo_title": "Middle East Conflict Update — Gaza, Yemen, Iran News | InSnaps",
         "description": "Latest news from Middle East conflicts including Israel-Palestine, Yemen, Iran tensions, and regional security.",
         "keywords": "middle east conflict, gaza war, yemen houthi, iran tensions, israel palestine update",
-        "url": "https://news.google.com/rss/search?q=middle+east+conflict+war&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=middle+east+conflict+war+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     "geopolitics-sanctions": {
-        "title": "Geopolitics & Sanctions — This Week",
+        "title": "Geopolitics & Sanctions — Latest Reports",
         "seo_title": "Geopolitics & Sanctions Update — Global Political News | InSnaps",
         "description": "Key geopolitical developments, sanctions updates, and international relations news from around the world.",
         "keywords": "geopolitics news, sanctions update, international relations, global politics, diplomacy news",
-        "url": "https://news.google.com/rss/search?q=geopolitics+sanctions+diplomacy&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=geopolitics+sanctions+diplomacy+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     "africa-conflicts": {
         "title": "Africa Conflicts — Overlooked Crises Update",
         "seo_title": "Africa Conflicts Update — Sudan, Congo, Sahel Crisis News | InSnaps",
         "description": "Updates on Africa's overlooked conflicts: Sudan civil war, DR Congo, Sahel crisis, and more.",
         "keywords": "africa conflicts, sudan war, congo crisis, sahel conflict, africa war update",
-        "url": "https://news.google.com/rss/search?q=africa+conflict+war+crisis+sudan+congo&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=africa+conflict+war+crisis+sudan+congo+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
     "military-defense-news": {
         "title": "Military & Defense — Global Updates",
         "seo_title": "Military & Defense News — Arms, Operations & Analysis | InSnaps",
         "description": "Latest military and defense news: arms deals, military operations, defense budgets, and strategic developments.",
         "keywords": "military news, defense news, arms deals, military operations, defense budget",
-        "url": "https://news.google.com/rss/search?q=military+defense+news+arms&hl=en-US&gl=US&ceid=US:en",
+        "url": "https://news.google.com/rss/search?q=military+defense+news+arms+when:14d&hl=en-US&gl=US&ceid=US:en",
     },
 }
 
@@ -166,9 +166,8 @@ def generate_blog_post(slug, config, articles):
     "@graph": [
     {{
       "@type": "CollectionPage",
-      "headline": "{esc(config['title'])}",
-      "description": "{esc(config['description'])}",
-      "datePublished": "{today_iso}",
+      "headline": {json.dumps(config['title'], ensure_ascii=False)},
+      "description": {json.dumps(config['description'], ensure_ascii=False)},
       "dateModified": "{today_iso}",
       "url": "{SITE_URL}/blog/{slug}/",
       "inLanguage": "en",
@@ -291,7 +290,7 @@ def generate_blog_index(posts_meta):
       <a href="/blog/{pm['slug']}/" class="blog-index-card">
         <h3>{esc(pm['title'])}</h3>
         <p>{esc(pm['description'][:150])}</p>
-        <span class="blog-card-meta">Updated {today} &middot; {pm['count']} articles</span>
+        <span class="blog-card-meta">{('Updated ' + today + ' &middot; ' + str(pm['count']) + ' articles') if pm['count'] is not None else 'Latest reports'}</span>
       </a>'''
 
     page = f'''<!DOCTYPE html>
@@ -401,6 +400,11 @@ def main():
 
         out_dir = os.path.join(BLOG_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
+
+        if not articles and os.path.exists(os.path.join(out_dir, "index.html")):
+            print("    ! no articles: the page of the last run stays")
+            posts_meta.append({"slug": slug, "title": config["title"], "description": config["description"], "count": None})
+            continue
 
         page_html = generate_blog_post(slug, config, articles)
         with open(os.path.join(out_dir, "index.html"), "w") as f:

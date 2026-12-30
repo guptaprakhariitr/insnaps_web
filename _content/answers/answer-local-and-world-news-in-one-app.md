@@ -9,7 +9,7 @@ related: /answers/news-app-that-covers-my-town/, /blog/local-and-world-news-in-o
 
 # Is there one app that gives me both local and international news in the same feed?
 
-**The short answer:** Yes, InSnaps (insnaps.app, our app) is built for exactly that: one feed that carries your town, your country and the world. A News scope slider sets how much of each you get, and a Reading depth slider moves the feed from light reads to deep dives. Local and national stories get a 3× ranking boost, so world headlines do not bury them, and coverage reaches small towns, not just metros. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** Yes, InSnaps (insnaps.app, our app) is built for exactly that: one feed that carries your town, your country and the world. A News scope slider sets how much of each you get, and a Reading depth slider moves the feed from light reads to deep dives. Local and national stories get a 3× ranking boost, so world headlines do not bury them, and coverage reaches small towns, not just metros. The free plan costs $0 with ads and daily limits; InSnaps Pro is $2.99/month, $24.99/year or $149.99 lifetime in the US. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## Why most people end up with two apps
 

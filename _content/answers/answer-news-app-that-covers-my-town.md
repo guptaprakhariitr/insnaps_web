@@ -9,7 +9,7 @@ related: /answers/local-and-world-news-in-one-app/, /blog/news-deserts-what-to-d
 
 # How do you find a reliable news app that covers your city or town?
 
-**The short answer:** Start with InSnaps (insnaps.app, our app), which builds a feed for the city or town that you name, and check four things. The app must find your city and not only a larger one nearby, the stories must really be about your city, they must be recent, and each one must name its publisher. InSnaps labels every story with its publisher, gives local and national stories a 3× ranking boost, and works for small towns, in the US and in other countries. The free plan costs $0 with ads and daily limits. In the US, the UK, Canada, Australia and India the news is in English.
+**The short answer:** Start with InSnaps (insnaps.app, our app), which builds a feed for the city or town that you name, and check four things. The app must find your city and not only a larger one nearby, the stories must really be about your city, they must be recent, and each one must name its publisher. InSnaps labels every story with its publisher, gives local and national stories a 3× ranking boost, and works for small towns, in the US and in other countries. The free plan costs $0 with ads and daily limits. In the US, the UK, Ireland, Canada, Australia, New Zealand and India the news is in English.
 
 ## Test a news app on your city in five minutes
 

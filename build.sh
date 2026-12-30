@@ -345,7 +345,7 @@ page = f'''<!DOCTYPE html>
       </section>
 
       <section class=\"conflict-detail\">
-        <h2>All {len(conflicts)} conflicts and tensions we track</h2>
+        <h2>All {sum(1 for c in conflicts if not c.get('movedTo'))} conflicts and tensions we track</h2>
       </section>
       <div class=\"conflicts-index-grid\">{cards}
       </div>
