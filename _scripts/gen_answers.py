@@ -34,7 +34,7 @@ GA_ID = "G-HQQCZ7SLN5"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from store_links import (  # noqa: E402
     APP_STORE, PLAY_STORE, NAV_CTA, STORE_JS, app_store_url, play_url, smart_banner,
-    tag_store_links, normalize_app_store_slug,
+    tag_store_links, normalize_app_store_slug, get_line, after_first_paragraph,
 )
 
 DEFAULT_BUZZ = os.path.join(ROOT, "..", "buzz", "content", "insnaps")
@@ -412,6 +412,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
         node.pop("@context", None)
     ld = {"@context": "https://schema.org", "@graph": ld}
 
+    body_html = after_first_paragraph(body_html, get_line("answer"))
     body_html = tag_store_links(normalize_app_store_slug(body_html), "answer")
 
     e = lambda s: html.escape(str(s), quote=True)

@@ -329,3 +329,12 @@
   .qa-item.has-pic { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; }
   .qa-item.has-pic .qa-pic { aspect-ratio: 1; margin-top: 4px; }
 }
+
+/* Both stores, directly below the short answer. */
+.get-line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 0 0 26px; font-size: 0.95rem; }
+.get-line strong { flex-basis: 100%; color: var(--fg); }
+.get-line a, .post-body .get-line a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 1px solid var(--border-strong, var(--border)); border-radius: 12px; background: var(--bg-card); color: var(--fg); font-weight: 600; text-decoration: none; }
+.get-line a:hover { border-color: var(--accent); color: var(--accent); }
+html.on-apple .get-line a[href*="play.google"], html.on-android .get-line a[href*="apps.apple"] { display: none; }
+html.on-apple .get-line a, html.on-android .get-line a { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+html.on-apple .get-line a:hover, html.on-android .get-line a:hover { color: var(--on-accent, #fff); }

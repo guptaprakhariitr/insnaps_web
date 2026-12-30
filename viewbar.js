@@ -1,8 +1,7 @@
 /* The persistent "view in app" bar, shared by every page.
  *
- * Reuses the deep-link behaviour already proven in t/index.html: fire
- * insnaps://topic/<slug> on app-capable devices, fall through to the right
- * store, and never attempt a deep link on desktop. Deliberately a slim bar
+ * Android: opens the app on the topic, or Google Play. Apple devices: the App
+ * Store. Other computers: the download window of store.js. Deliberately a slim bar
  * rather than a full-screen interstitial, which Google penalises on mobile.
  *
  * window.InSnapsViewBar.mount({ topic, slug, label, sub })
@@ -72,10 +71,6 @@
       'end';
   }
 
-  function customScheme(slug) {
-    return SCHEME + '://topic/' + encodeURIComponent(slug);
-  }
-
   /* Load the styles here and show the bar only when they are in. They used to sit in
      home.css, so on /answers/, /blog/ and /news/ the bar was bare text under the footer. */
   var cssReady = false, cssWaiting = false;
@@ -99,24 +94,15 @@
     slug = slug || state.slug;
     track('viewbar_open_app', { platform: platform, topic: slug || 'none' });
 
-    if (!canOpenApp) {
-      // Desktop has no app to open — send them to the store that fits.
-      goStore('apple', true);
-      return;
-    }
-    if (!slug) {
-      goStore(isAndroid ? 'play' : 'apple', false);
-      return;
-    }
-    if (isAndroid) {
-      // Chrome itself falls back to the Play Store when the app is missing.
+    if (isAndroid && slug) {
+      // Chrome opens the app on this topic, or the Play Store when the app is missing.
       window.location.href = androidIntent(slug, true);
-    } else {
-      window.location.href = customScheme(slug);
-      // Nothing registered for the scheme means nothing happens, so hand off
-      // to the store after a beat.
-      setTimeout(function () { goStore('apple', false); }, 1500);
+      return;
     }
+    /* Apple devices go straight to the store, which shows "Open" when the app is there. The
+       insnaps:// address gave new visitors an error message first, because they do not have the app. */
+    if (window.InSnapsStore && window.InSnapsStore.getApp('viewbar')) return;
+    goStore(isAndroid ? 'play' : 'apple', !canOpenApp);
   }
 
   function build() {
@@ -125,14 +111,14 @@
     bar.className = 'viewbar';
     bar.hidden = true;
     bar.setAttribute('role', 'region');
-    bar.setAttribute('aria-label', 'Open in the InSnaps app');
+    bar.setAttribute('aria-label', 'Get the InSnaps app');
     bar.innerHTML =
       '<img class="viewbar-icon" src="/logo.png" alt="" width="34" height="34">' +
       '<div class="viewbar-text">' +
-        '<strong data-el="label">Open in InSnaps</strong>' +
+        '<strong data-el="label">Get InSnaps</strong>' +
         '<span data-el="sub">Narrated, endless, tuned to your city</span>' +
       '</div>' +
-      '<button class="viewbar-cta" data-el="cta" type="button">Open</button>' +
+      '<button class="viewbar-cta" data-el="cta" type="button">Get app</button>' +
       '<button class="viewbar-close" data-el="close" type="button" aria-label="Dismiss">&times;</button>';
     document.body.appendChild(bar);
 
@@ -183,11 +169,10 @@
       state.slug = opts.slug || (opts.topic ? slugify(opts.topic) : null);
     }
     var label = opts.label ||
-      (state.topic ? 'Open ' + state.topic + ' in InSnaps' : 'Open in InSnaps');
+      (state.topic ? state.topic + ' news in InSnaps' : 'Get InSnaps');
     els.label.textContent = label;
     if (opts.sub) els.sub.textContent = opts.sub;
-    // Without a topic the button goes to the store, so it must not say "Open".
-    els.cta.textContent = canOpenApp && state.slug ? 'Open' : 'Get app';
+    els.cta.textContent = 'Get app';
   }
 
   function mount(opts) {

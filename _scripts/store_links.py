@@ -51,7 +51,7 @@ def page_type_for(path):
     }
     if first in table:
         return table[first][0] if leaf else table[first][1]
-    named = {"live": "live", "pro": "pro", "support": "support", "partner": "partner",
+    named = {"live": "live", "pro": "pro", "support": "support", "partner": "partner", "get": "get",
              "products": "products", "t": "topic", "a": "article", "privacy": "privacy"}
     return named.get(first, "other")
 
@@ -74,6 +74,19 @@ def smart_banner(path_or_url):
     arg = path_or_url if path_or_url.startswith("http") else SITE_URL + path_or_url
     return ('<meta name="apple-itunes-app" content="app-id=%s, app-argument=%s">'
             % (APP_ID, arg.replace('"', "%22")))
+
+
+def get_line(page_type):
+    """Both store links, high in every article: plain links, so people, search engines and AI readers all get them."""
+    return ('<p class="get-line"><strong>Get InSnaps, free to start:</strong> '
+            '<a href="%s" class="get-btn" data-slot="top">App Store for iPhone, iPad and Mac</a> '
+            '<a href="%s" class="get-btn" data-slot="top">Google Play for Android</a></p>'
+            % (app_store_url(page_type, "top"), play_url(page_type, "top")))
+
+
+def after_first_paragraph(body, block):
+    i = body.find("</p>")
+    return body if i < 0 else body[:i + 4] + "\n" + block + body[i + 4:]
 
 
 # The nav button. No store in the href: store.js sends iOS/Mac to the App Store,

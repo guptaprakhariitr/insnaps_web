@@ -489,23 +489,22 @@ body.has-viewbar { padding-bottom: 68px; }
     flex-direction: column;
     gap: 16px;
   }
-  .hp-right { order: 1; }
-  .hp-left  { order: 2; display: flex; flex-direction: column; }
-
-  /* Within the left column, the search jumps above the headline copy. */
-  .hp-left .hp-town      { order: 1; margin-bottom: 6px; }
-  .hp-left .hp-town-hint { order: 2; margin-bottom: 14px; }
-  .hp-left .hp-eyebrow   { order: 3; }
-  .hp-left .hp-title     { order: 4; font-size: clamp(1.6rem, 7vw, 2.1rem); }
-  .hp-left .hp-lede      { order: 5; }
-  .hp-left .hp-proof     { order: 6; }
-  .hp-left .hp-actions   { order: 7; }
-  .hp-left .hp-platforms { order: 8; }
+  /* What it is and the store button first, then the running demo with the search below it. */
+  .hp-left { display: contents; }
+  .hp-grid { gap: 0; align-items: stretch; }
+  .hp-left .hp-eyebrow   { display: none; }   /* the line above the hero already shows the time */
+  .hp-left .hp-title     { order: 1; margin-bottom: 10px; font-size: clamp(1.6rem, 7vw, 2.1rem); }
+  .hp-left .hp-lede      { order: 2; margin-bottom: 18px; }
+  .hp-left .hp-actions   { order: 3; }
+  .hp-left .hp-platforms { order: 4; margin: 10px 0 24px; }
+  .hp-right              { order: 5; margin-bottom: 18px; }
+  .hp-left .hp-town      { order: 6; margin-bottom: 8px; }
+  .hp-left .hp-town-hint { order: 7; margin-bottom: 20px; }
+  .hp-left .hp-proof     { order: 8; }
 
   .hp-stage-wrap .pulse-stage,
   .hp-stage-wrap #pulseStage {
-    /* Reserve the reel caption (~30px), the gap, and the city box (~52px) so
-       the search lands above the fold — the whole point of this order. */
+    /* The demo and the search below it fit on one screen together. */
     height: min(calc(100svh - var(--chrome-h, 210px) - 168px), 540px);
     margin-inline: auto;
   }
@@ -537,14 +536,15 @@ body.has-viewbar { padding-bottom: 68px; }
     white-space: nowrap;
   }
   .hp-proof-tile span { display: none; }   /* the detail lives in the blend section */
-  .hp-platforms { margin-top: 9px; font-size: 0.76rem; }
+  .hp-platforms { margin: 9px 0 0; font-size: 0.76rem; }
   .hp-town-hint { font-size: 0.78rem; }
 }
 
-/* Very short (a 13" laptop with browser chrome + our banner): also trim the
-   secondary line so nothing spills. */
+/* Very short (a 13" laptop with browser chrome + our banner): the sentence that says
+   what InSnaps is stays; the three pills go, their detail is in the blend section. */
 @media (min-width: 940px) and (max-height: 760px) {
-  .hp-lede { display: none; }
+  .hp-proof { display: none; }
+  .hp-lede { margin-bottom: 16px; font-size: 1rem; }
 }
 
 /* ── homepage news module (#news) ─────────────────────────────
@@ -673,3 +673,9 @@ body.has-viewbar { padding-bottom: 68px; }
 .home-faq-more { margin: 3rem auto 0; text-align: center; color: var(--fg-secondary); }
 .home-faq-more a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 760px) { .home-faq { padding: 3.5rem 0; } .home-faq-list { grid-template-columns: 1fr; gap: 2rem; } }
+
+/* Only the store of this device (store.js sets the class). */
+html.on-apple .hp-actions a[href*="play.google"], html.on-android .hp-actions a[href*="apps.apple"] { display: none; }
+html.on-android .hp-actions .btn-secondary { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+@media (max-width: 939px) { html.on-apple .hp-actions a, html.on-android .hp-actions a { flex: 1; justify-content: center; min-height: 52px; } }
+@media (min-width: 940px) { .hp-actions + .hp-platforms { margin-bottom: 22px; } }

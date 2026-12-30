@@ -43,7 +43,7 @@ SITE_URL = "https://insnaps.app"
 APP_NAME = "InSnaps"
 GA_ID = "G-HQQCZ7SLN5"
 from store_links import (  # noqa: E402
-    app_store_url, play_url, smart_banner, tag_store_links, normalize_app_store_slug,
+    app_store_url, play_url, smart_banner, tag_store_links, normalize_app_store_slug, get_line, after_first_paragraph,
 )
 
 DEFAULT_BUZZ = os.path.join(ROOT, "..", "buzz", "content", "insnaps")
@@ -347,6 +347,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
     if pic:
         img = SITE_URL + pic["webp"]
     share_img = pic["jpg"] if pic else f"{SITE_URL}/insnaps_og.png" if img.endswith(".svg") else img   # social networks do not show SVG
+    body_html = after_first_paragraph(body_html, get_line("blog"))
     body_html = tag_store_links(normalize_app_store_slug(body_html), "blog")
 
     return f"""<!DOCTYPE html>

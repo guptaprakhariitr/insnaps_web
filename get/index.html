@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get InSnaps</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="apple-itunes-app" content="app-id=6762338049, app-argument=https://insnaps.app/get/">
+  <link rel="icon" type="image/png" href="/logo.png">
+  <script>
+    /* The address behind the QR code: straight to the store of this device. */
+    (function () {
+      var ua = navigator.userAgent || '';
+      var to = /Android/i.test(ua) ? 'https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dget%26utm_campaign%3Dqr'
+        : /iPhone|iPad|iPod|Macintosh/i.test(ua) ? 'https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=get_qr&mt=8' : '';
+      if (to) location.replace(to);
+    })();
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; font: 17px/1.5 system-ui, sans-serif; text-align: center; color: #12302f; background: #faf6ee; }
+    h1 { margin: 0; font-size: 1.7rem; } p { margin: 0; max-width: 32ch; }
+    a { display: block; min-width: 240px; padding: 14px 20px; border: 1px solid #12302f; border-radius: 12px; color: inherit; font-weight: 600; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <img src="/logo.png" alt="" width="72" height="72">
+  <h1>Get InSnaps</h1>
+  <p>Your town and the world, in one feed. Free to start.</p>
+  <a href="https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049?ct=get_qr&mt=8">App Store: iPhone, iPad, Mac</a>
+  <a href="https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree&referrer=utm_source%3Dinsnaps.app%26utm_medium%3Dget%26utm_campaign%3Dqr">Google Play: Android</a>
+</body>
+</html>

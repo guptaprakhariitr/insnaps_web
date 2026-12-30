@@ -23,7 +23,10 @@ APP_REF = {"@type": "Thing", "@id": APP, "name": "InSnaps", "url": SITE + "/"}
 APP_FULL = dict(APP_REF, additionalType="https://schema.org/MobileApplication", description=EXPLAIN,
                 subjectOf={"@type": "WebPage", "@id": SITE + "/answers/what-is-insnaps/", "name": "What is InSnaps?"},
                 sameAs=["https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
-                        "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"])
+                        "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"],
+                potentialAction={"@type": "DownloadAction", "name": "Get InSnaps", "target": [
+                    "https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049",
+                    "https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree"]})
 ARTICLE = ("Article", "BlogPosting", "NewsArticle")
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 SKIP_HOSTS = ("insnaps.app", "play.google.com", "apps.apple.com", "x.com", "instagram.com", "fonts.g")

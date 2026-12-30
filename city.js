@@ -24,7 +24,6 @@
   'use strict';
 
   var KEY = 'insnaps-city';
-  var GATE_KEY = 'insnaps-city-gate';   // 'skipped' once the visitor skips the gate
   var PHOTON = 'https://photon.komoot.io/api/';
   var NOMINATIM = 'https://nominatim.openstreetmap.org/search';
   var CITY_KEYS = ['city', 'town', 'village', 'municipality', 'hamlet', 'suburb', 'county'];
@@ -33,8 +32,6 @@
   var RANK = { city: 0, town: 1, borough: 1, municipality: 2, village: 3, hamlet: 4, suburb: 5 };
 
   var listeners = [];
-  var gateListeners = [];
-  var gateIsOpen = false;
   var cache = {};
 
   function esc(s) {
@@ -351,94 +348,16 @@
     document.body.style.overflow = '';
   }
 
-  // ── first-run gate ───────────────────────────────────────────────
-
-  /* First visit with no city: hold the page behind a plain themed cover, fade
-     the picker in, and fade the site in once a city is chosen.
-     Homepage only — a visitor arriving on an /answers/ page from an AI citation
-     should read the answer, not meet a modal. Skippable, so it is never a trap
-     (and the choice is remembered either way). */
-  function gateEligible() {
-    if (get()) return false;
-    try { if (localStorage.getItem(GATE_KEY) === 'skipped') return false; } catch (_) {}
-    // Homepage only. The deep-link handlers (/a/, /t/) and the answer pages must
-    // never be gated: a shared article link has to land in the app, and a
-    // visitor arriving from an AI citation has to reach the answer.
-    var p = location.pathname.replace(/\/index\.html$/, '');
-    return p === '' || p === '/';
-  }
-
-  function openGate() {
-    var cover = document.createElement('div');
-    cover.className = 'city-gate';
-    cover.innerHTML =
-      '<div class="city-gate-panel" role="dialog" aria-modal="true" aria-labelledby="isGateTitle">' +
-          '<h2 id="isGateTitle">Where are you reading from?</h2>' +
-        '<p>InSnaps blends your city, your country and the world. Pick your city and the rest of the page tunes to it.</p>' +
-        '<div class="city-dlg-field">' +
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>' +
-          '<input id="isGateInput" type="text" autocomplete="off" spellcheck="false" placeholder="Start typing a city…" ' +
-            'role="combobox" aria-expanded="false" aria-controls="isGateList" aria-autocomplete="list" aria-label="Search for your city">' +
-        '</div>' +
-        '<ul class="hp-ac city-gate-list" id="isGateList" role="listbox" aria-label="City suggestions" hidden></ul>' +
-        '<button class="city-gate-skip" type="button">Skip for now</button>' +
-      '</div>';
-    document.body.appendChild(cover);
-    document.documentElement.classList.add('city-gated');
-    gateIsOpen = true;
-
-    function dismiss() {
-      gateIsOpen = false;
-      gateListeners.forEach(function (fn) { try { fn(); } catch (_) {} });
-      cover.classList.remove('is-shown');
-      document.documentElement.classList.remove('city-gated');
-      document.documentElement.classList.add('city-gate-done');
-      setTimeout(function () {
-        if (cover.parentNode) cover.parentNode.removeChild(cover);
-        document.documentElement.classList.remove('city-gate-done');
-      }, 520);
-    }
-
-    attach(cover.querySelector('#isGateInput'), cover.querySelector('#isGateList'),
-           function () { track('city_gate_completed', {}); dismiss(); });
-
-    // The city can still be set later from the navbar chip.
-    cover.querySelector('.city-gate-skip').addEventListener('click', function () {
-      try { localStorage.setItem(GATE_KEY, 'skipped'); } catch (_) {}
-      track('city_gate_skipped', {});
-      dismiss();
-    });
-
-    // Fade in on the next frame so the transition actually runs.
-    requestAnimationFrame(function () {
-      requestAnimationFrame(function () {
-        cover.classList.add('is-shown');
-        cover.querySelector('#isGateInput').focus();
-      });
-    });
-    track('city_gate_shown', {});
-  }
-
   // ── boot ─────────────────────────────────────────────────────────
 
   function boot() {
     renderChip();
-    if (gateEligible()) openGate();
   }
 
-  // Set synchronously at parse time so a consumer that initialises before
-  // DOMContentLoaded still sees the gate coming.
-  gateIsOpen = gateEligible();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 
   window.InSnapsCity = {
-    /* The gate hides the page with opacity, which does not stop anything
-       running behind it — the Pulse reel kept autoplaying (and, once narration
-       defaulted to on, started talking the moment a key was pressed in the gate
-       input). Consumers use these to hold off until the gate is answered. */
-    gateOpen: function () { return gateIsOpen; },
-    onGateClose: function (fn) { if (typeof fn === 'function') gateListeners.push(fn); },
     get: get,
     set: set,
     clear: clear,

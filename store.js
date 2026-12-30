@@ -6,8 +6,8 @@
  *   Google Play <base>&referrer=utm_source%3Dinsnaps.app%26utm_medium%3D<page_type>%26utm_campaign%3D<slot>
  *
  * .dl-btn: iPhone/iPad/Mac -> App Store, Android -> Google Play, other desktops
- * -> the download modal when the page has one, else the link's own href
- * (/#download).
+ * -> the download window (QR code for the phone, plus both stores).
+ * Pages without their own app bar get the default one from viewbar.js.
  *
  * Kept separate from script.js on purpose: script.js also binds the theme
  * toggle and the hamburger, and the generated pages bind those inline, so
@@ -30,6 +30,9 @@
   var isIPadOS = /Macintosh/i.test(ua) && navigator.maxTouchPoints > 1;
   var isIOS = /iPhone|iPad|iPod/i.test(ua) || isIPadOS;
   var isMac = /Macintosh/i.test(ua) && !isIPadOS;
+  // Lets the styles show only the store that fits this device.
+  if (isAndroid) document.documentElement.classList.add('on-android');
+  else if (isIOS || isMac) document.documentElement.classList.add('on-apple');
 
   function token(s) {
     return String(s || '').toLowerCase().replace(/[^a-z0-9_]+/g, '_').replace(/^_+|_+$/g, '') || 'other';
@@ -44,7 +47,7 @@
     var table = { conflicts: ['conflict', 'conflicts_index'], blog: ['blog', 'blog_index'],
                   answers: ['answer', 'answers_index'], news: ['news', 'news_index'] };
     if (table[segs[0]]) return table[segs[0]][leaf ? 0 : 1];
-    var named = { live: 'live', pro: 'pro', support: 'support', partner: 'partner',
+    var named = { live: 'live', pro: 'pro', support: 'support', partner: 'partner', get: 'get',
                   products: 'products', t: 'topic', a: 'article', privacy: 'privacy' };
     return named[segs[0]] || 'other';
   }
@@ -96,12 +99,50 @@
     return 'body';
   }
 
-  function showModal() {
-    var modal = document.getElementById('downloadModal');
-    if (!modal) return false;
-    modal.classList.add('open');
-    document.body.style.overflow = 'hidden';
+  /* The download window for Windows, Linux and ChromeOS: the app is not there, the phone is. */
+  var dlg = null;
+  function showModal(slot) {
+    if (!window.HTMLDialogElement) return false;
+    if (!dlg) {
+      dlg = document.createElement('dialog');
+      dlg.className = 'get-dlg';
+      dlg.setAttribute('aria-labelledby', 'getDlgTitle');
+      dlg.innerHTML =
+        '<button class="get-dlg-close" type="button" aria-label="Close">&times;</button>' +
+        '<h2 id="getDlgTitle">Get InSnaps on your phone</h2>' +
+        '<p>Point the camera of your phone at the code. It opens the right store.</p>' +
+        '<img src="/assets/get-qr.svg" alt="QR code that opens the InSnaps app in your store" width="200" height="200">' +
+        '<div class="get-dlg-row"><a data-slot="window" target="_blank" rel="noopener" href="' + url('apple', 'window') + '">App Store</a>' +
+        '<a data-slot="window" target="_blank" rel="noopener" href="' + url('play', 'window') + '">Google Play</a></div>' +
+        '<p class="get-dlg-note">Free to start. Also for iPad and Mac.</p>';
+      document.body.appendChild(dlg);
+      dlg.addEventListener('click', function (e) {
+        var r = dlg.getBoundingClientRect();
+        var outside = e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        if (e.target.closest('.get-dlg-close') || (e.target === dlg && outside)) dlg.close();
+      });
+    }
+    var show = function () { if (!dlg.open) dlg.showModal(); };
+    if (document.querySelector('link[href="/viewbar.css"]')) show();
+    else {
+      // Closed bar: the styles are not on the page yet. Show the window when they are in.
+      var css = document.createElement('link');
+      css.rel = 'stylesheet';
+      css.href = '/viewbar.css';
+      css.onload = css.onerror = show;
+      document.head.appendChild(css);
+    }
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'download_modal_open', { page_type: pageType(), slot: token(slot) });
+    }
     return true;
+  }
+
+  // One call for every "get the app" button.
+  function getApp(slot) {
+    var store = platformStore();
+    if (store) { open(store, slot); return true; }
+    return showModal(slot);
   }
 
   document.addEventListener('click', function (e) {
@@ -116,13 +157,8 @@
         open(store, slot);
         return;
       }
-      // Desktop: the modal if this page has one, else follow the href.
-      if (showModal()) {
-        e.preventDefault();
-        if (typeof window.gtag === 'function') {
-          window.gtag('event', 'download_modal_open', { page_type: pageType(), slot: token(slot) });
-        }
-      }
+      // stopPropagation: script.js scrolls to #download on the home page.
+      if (showModal(slot)) { e.preventDefault(); e.stopPropagation(); }
       return;
     }
 
@@ -141,6 +177,25 @@
     open: open,
     track: track,
     pageType: pageType,
+    getApp: getApp,
     platformStore: platformStore
   };
+
+  /* The app bar on every page. /a/ and /t/ hand over to the app by themselves. */
+  window.addEventListener('load', function () {
+    if (/^\/(a|t|get|partner|products|celebmonitor)(\/|$)/.test(location.pathname)) return;
+    setTimeout(function () {
+      if (document.querySelector('.viewbar')) return;
+      function mount() {
+        if (window.InSnapsViewBar) {
+          window.InSnapsViewBar.mount({ label: 'Get InSnaps', sub: 'Your town and the world, in one feed' });
+        }
+      }
+      if (window.InSnapsViewBar) { mount(); return; }
+      var s = document.createElement('script');
+      s.src = '/viewbar.js';
+      s.onload = mount;
+      document.body.appendChild(s);
+    }, 50);
+  });
 })();

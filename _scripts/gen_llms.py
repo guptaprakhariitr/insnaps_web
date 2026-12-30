@@ -52,7 +52,7 @@ app): unlimited reading, no ads, unlimited article audio, up to 200 saved articl
 Monthly and yearly start with a 1-week free trial for eligible new \
 subscribers. US prices: $2.99/month, $24.99/year or $149.99 once; the stores show local prices. Details: \
 https://insnaps.app/pro/
-- Platforms: iPhone, iPad, Mac (App Store), Android (Google Play).
+- Install it: [App Store for iPhone, iPad and Mac](https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049), [Google Play for Android](https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree). Free to start, no account needed.
 - Location: you name your town, or you let the app find it when you set it up. \
 The app does not follow your location in the background, and you can change the town at any time.
 - Topic domains: 32 user-selectable, including Geopolitics, Conflicts, Defense, \

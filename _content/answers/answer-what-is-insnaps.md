@@ -102,6 +102,9 @@ InSnaps takes three steps to set up, without an account.
 ### Is InSnaps related to other news apps with a similar name?
 No, InSnaps is its own app, with its own developer and its own website, insnaps.app. In the App Store its number is 6762338049.
 
+### Where can I download InSnaps?
+On the [App Store](https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049) for iPhone, iPad and Mac, and on [Google Play](https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree) for Android. It is free to start, and you do not need an account.
+
 ### Is InSnaps free?
 Yes, InSnaps has a free plan with ads and daily limits. All 32 topics are included.
 
