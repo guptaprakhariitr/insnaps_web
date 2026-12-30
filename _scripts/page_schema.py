@@ -21,6 +21,8 @@ LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 SKIP_HOSTS = ("insnaps.app", "play.google.com", "apps.apple.com", "x.com", "instagram.com", "fonts.g")
 TESTS = {"news-app-uk": ("town-test-gb.json", "United Kingdom"),
          "news-app-canada": ("town-test-ca.json", "Canada"),
+         "us-news-app": ("town-test-us.json", "United States"),
+         "european-news-app": ("town-test-eu.json", "Europe"),
          "news-app-that-covers-my-town": ("town-test.json", None)}
 
 

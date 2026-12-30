@@ -1,0 +1,171 @@
+{
+ "tested": "2026-12-30",
+ "towns": [
+  {
+   "town": "Boise",
+   "cc": "US",
+   "week": 83,
+   "day": 24,
+   "geo": 70,
+   "named": 58,
+   "publishers": 11,
+   "sample": [
+    "Rain, gusty winds headed to Boise area as new year approaches. See storm forecast - Idaho Statesman",
+    "ICYMI: MICRON TO BUILD $10 BILLION RESEARCH CAMPUS IN BOISE - BoiseDev",
+    "Portion of Boise River Greenbelt closed for construction - KTVB",
+    "43 restaurants, bars and food-and-drink spots closed in greater Boise in 2026 - Idaho Statesman"
+   ],
+   "who": [
+    "Boise Dev",
+    "Boise State Public Radio",
+    "BoiseDev",
+    "BroadwayWorld",
+    "City of Boise",
+    "Idaho News 6",
+    "Idaho Press",
+    "Idaho Statesman",
+    "KBOI",
+    "KTVB",
+    "mountainhomenews"
+   ]
+  },
+  {
+   "town": "Chattanooga",
+   "cc": "US",
+   "week": 89,
+   "day": 38,
+   "geo": 70,
+   "named": 57,
+   "publishers": 12,
+   "sample": [
+    "Pilots To The Rescue airlifts 18 shelter dogs from Chattanooga to New Jersey - WTVC",
+    "Looking For Something Fun To Do This Weekend? We've Got The Rundown - www.chattanoogapulse.com",
+    "Developer proposes commercial site near I-75’s Bonny Oaks exit in Chattanooga - Chattanooga Times Free Press",
+    "Elite Chattanooga private schools cost less than those in Nashville, more than in Knoxville, Memphis - Lebanon Democrat"
+   ],
+   "who": [
+    "Chattanooga Pulse",
+    "Chattanooga Times Free Press",
+    "Lebanon Democrat",
+    "Local 3 News",
+    "U.S. News Real Estate",
+    "WBIR",
+    "WDEF",
+    "WTVC",
+    "WUTC",
+    "crossville-chronicle.com",
+    "wtvcfox",
+    "www.chattanoogapulse.com"
+   ]
+  },
+  {
+   "town": "Tulsa",
+   "cc": "US",
+   "week": 80,
+   "day": 29,
+   "geo": 70,
+   "named": 54,
+   "publishers": 19,
+   "sample": [
+    "Tulsa County deputies find 235 lbs of marijuana during traffic stop - News On 6",
+    "TP_0127_JenLoren_5108.jpg - TulsaPeople Magazine",
+    "Jacob Fred Jazz Odyssey returning to Tulsa in 2027 for homecoming shows - Tulsa World",
+    "Most Influential: Leigh Goodson, Tulsa Community College - The Journal Record"
+   ],
+   "who": [
+    "2 News Oklahoma KJRH Tulsa",
+    "Bartlesville Radio",
+    "KOKH",
+    "KOKI FOX 23",
+    "KRMG",
+    "KTUL",
+    "McAlester News-Capital",
+    "News 9",
+    "News On 6",
+    "Oklahoma Farm Report",
+    "Public Radio Tulsa",
+    "The Joplin Globe"
+   ]
+  },
+  {
+   "town": "Spokane",
+   "cc": "US",
+   "week": 76,
+   "day": 24,
+   "geo": 58,
+   "named": 42,
+   "publishers": 9,
+   "sample": [
+    "‘I’m truly so sorry’: Former Gonzaga student pleads guilty after 2025 firework attack in downtown Spokane - KREM",
+    "Minimum wage increase causes increased menu prices at downtown Spokane restaurant - KXLY.com",
+    "Rural advocacy group pushes for continued wildfire funding in Washington - Spokane Public Radio",
+    "Small Business Administration helping Spokane fire victims apply for loans - KXLY.com"
+   ],
+   "who": [
+    "ABC News - Breaking News, Latest News and Videos",
+    "AppleValleyNewsNow.com",
+    "City of Spokane",
+    "KREM",
+    "KXLY.com",
+    "NonStop Local KHQ",
+    "Spokane Public Radio",
+    "Tacoma News Tribune",
+    "The Spokesman-Review"
+   ]
+  },
+  {
+   "town": "Albuquerque",
+   "cc": "US",
+   "week": 61,
+   "day": 20,
+   "geo": 57,
+   "named": 38,
+   "publishers": 8,
+   "sample": [
+    "Victim speaks out after Albuquerque man who beat her with shovel released from prison - KRQE",
+    "Albuquerque DWI enterprise figure Ricardo Mendez worked with federal investigators - KOAT",
+    "Historic Santa Fe 3751 steam locomotive bound for Albuquerque Rail Yards - Albuquerque Journal",
+    "Albuquerque couple share their success story of adopting five children - KRQE"
+   ],
+   "who": [
+    "96.3 KKOB",
+    "Albuquerque Journal",
+    "City of Albuquerque (.gov)",
+    "KOAT",
+    "KOB 4",
+    "KRQE",
+    "Santa Fe New Mexican",
+    "The Business Journals"
+   ]
+  },
+  {
+   "town": "Sioux Falls",
+   "cc": "US",
+   "week": 89,
+   "day": 37,
+   "geo": 68,
+   "named": 37,
+   "publishers": 15,
+   "sample": [
+    "OSHA investigation underway after incident on Sioux Falls VA campus - Dakota News Now",
+    "Iowa man arrested in Sioux Falls robbery case - KELOLAND.com",
+    "Almost Home Canine Rescue Hosting Free Pet Food Giveaway in Sioux Falls - KWSN",
+    "Court documents detail fatal Sioux Falls stabbing - KELOLAND.com"
+   ],
+   "who": [
+    "97.3 KKRC",
+    "Dakota News Now",
+    "FloHockey",
+    "KELOLAND.com",
+    "KWSN",
+    "Marshall Independent",
+    "Mitchell Now",
+    "Mitchell Republic",
+    "Northeast Radio SD",
+    "PR Underground",
+    "Sioux City Journal",
+    "Sioux Falls Live"
+   ]
+  }
+ ]
+}

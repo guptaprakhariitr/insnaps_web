@@ -53,7 +53,7 @@ InSnaps, our app, is an aggregator for local and world news. You name your town,
 
 ## How to find local news online for your town
 
-1. **Set up one feed.** Name your town in InSnaps, or follow the town as a topic.
+1. **Set up one feed.** Name your town in InSnaps. For a second town, follow it as a topic in the Topics tab.
 2. **Search the town name with the word "news".** Note which outlets report from the town itself.
 3. **Check your local public broadcaster.** Look for its regional page or local radio station.
 4. **Visit official sites.** Councils, school districts and police publish notices there.

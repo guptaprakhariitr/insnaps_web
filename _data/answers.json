@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:13:50.247390+00:00",
+  "generatedAt": "2026-12-30T11:31:11.468563+00:00",
   "pages": [
     {
       "slug": "apple-news-alternative",
@@ -12,6 +12,24 @@
       "title": "Best News App for Gen Z",
       "target": "best news app for Gen Z",
       "description": "Short, visual, narrated news cards instead of walls of text. InSnaps Pulse plays 10 stories a day free, about your town and the world. Pro from $2.99/mo."
+    },
+    {
+      "slug": "daily-news-summary-app",
+      "title": "Daily News Summary App: The Day in 5 Minutes",
+      "target": "daily news summary app",
+      "description": "How to get a summary of the news every day: 30 short stories take about four minutes to read. What InSnaps sends you, when it comes and what is free."
+    },
+    {
+      "slug": "doomscrolling-alternative-app",
+      "title": "Doomscrolling Alternative App: What to Open Instead",
+      "target": "doomscrolling alternative app",
+      "description": "What doomscrolling is, and what to do instead: a news app with a set limit, a book, a walk or a radio bulletin. How to use InSnaps for ten stories."
+    },
+    {
+      "slug": "european-news-app",
+      "title": "European News App: Europe News in English and Local",
+      "target": "european news app",
+      "description": "A European news app for your town, your country and the world. How to get Europe news in English, and our test of 10 towns. Free on iPhone and Android."
     },
     {
       "slug": "ground-news-alternative-cheaper",
@@ -54,6 +72,18 @@
       "title": "News App for iPhone, iPad and Mac",
       "target": "news app for iphone",
       "description": "InSnaps is a free news app for iPhone, iPad and Mac: your town and the world in one feed, stories read aloud, no account needed. What works on each device."
+    },
+    {
+      "slug": "news-app-for-students",
+      "title": "Best News App for Students: Short, Free, Read Aloud",
+      "target": "news app for students",
+      "description": "A free news app for students: short cards, 32 subjects to switch on or off, stories read aloud, and a 10-minute plan to keep up with current events."
+    },
+    {
+      "slug": "news-app-like-tiktok",
+      "title": "News App Like TikTok: Swipe Cards, Not Clips",
+      "target": "news app like tiktok",
+      "description": "Want an app like TikTok but for news? InSnaps shows one story per screen: a photo, a few lines and a voice, plus some news videos. Free plan."
     },
     {
       "slug": "news-app-that-covers-my-town",
@@ -114,6 +144,12 @@
       "title": "Unbiased News App: See Who Reports It, and Choose",
       "target": "unbiased news app",
       "description": "No news app is free of bias. InSnaps names the publisher on every card, tells you who runs it, and lets you see more or less of each. How to use it."
+    },
+    {
+      "slug": "us-news-app",
+      "title": "US News App: Your Town, the Nation, the World",
+      "target": "us news app",
+      "description": "An American news app for your own town, the country and the world in one feed. See our test of 6 US cities, Boise to Tulsa. Free on iPhone and Android."
     },
     {
       "slug": "world-news-app",

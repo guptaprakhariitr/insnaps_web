@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-30T11:13:09.336950+00:00",
+  "generatedAt": "2026-12-30T11:31:11.537372+00:00",
   "posts": [
+    {
+      "slug": "how-to-keep-up-with-current-events",
+      "h1": "How to keep up with current events",
+      "title": "How to keep up with current events",
+      "description": "Read the news for ten minutes at a fixed time each weekday, and add one longer read at the weekend. Use one source for daily news, one for your town and\u2026",
+      "read_min": 5,
+      "published": "30 December 2026",
+      "published_iso": "2026-12-30",
+      "updated_iso": "2026-12-30",
+      "image": "https://insnaps.app/insnaps_og.png",
+      "words": 1018
+    },
+    {
+      "slug": "interesting-news-every-day",
+      "h1": "Where can you find interesting news every day?",
+      "title": "Where can you find interesting news every day?",
+      "description": "Look in the topic sections, not on the front page: science, space, health, environment and your own town. Choose three topics and read ten headlines from\u2026",
+      "read_min": 5,
+      "published": "30 December 2026",
+      "published_iso": "2026-12-30",
+      "updated_iso": "2026-12-30",
+      "image": "https://insnaps.app/insnaps_og.png",
+      "words": 1089
+    },
     {
       "slug": "is-world-war-3-happening",
       "h1": "Is World War 3 happening?",
@@ -24,6 +48,18 @@
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/local-national-world-news-difference-cover.svg",
       "words": 622
+    },
+    {
+      "slug": "news-anxiety",
+      "h1": "What is news anxiety, and how can you enjoy the news again?",
+      "title": "What is news anxiety, and how can you enjoy the news again?",
+      "description": "News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects\u2026",
+      "read_min": 6,
+      "published": "30 December 2026",
+      "published_iso": "2026-12-30",
+      "updated_iso": "2026-12-30",
+      "image": "https://insnaps.app/insnaps_og.png",
+      "words": 1256
     },
     {
       "slug": "stay-informed-without-social-media",
@@ -59,7 +95,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-29",
       "image": "https://insnaps.app/blog/assets/daily-news-briefing-that-is-not-overwhelming-cover.svg",
-      "words": 1210
+      "words": 1222
     },
     {
       "slug": "follow-a-news-story-across-outlets",
@@ -107,7 +143,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-29",
       "image": "https://insnaps.app/blog/assets/stay-informed-without-doomscrolling-cover.svg",
-      "words": 1336
+      "words": 1348
     },
     {
       "slug": "track-a-war-or-conflict-reliably",
@@ -179,7 +215,7 @@
       "published_iso": "2026-08-01",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/blog/assets/what-counts-as-local-news-cover.svg",
-      "words": 1036
+      "words": 1042
     }
   ]
 }

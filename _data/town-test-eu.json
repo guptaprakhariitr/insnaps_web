@@ -1,0 +1,252 @@
+{
+ "tested": "2026-12-30",
+ "towns": [
+  {
+   "town": "Heidelberg",
+   "cc": "DE",
+   "week": 74,
+   "day": 41,
+   "geo": 72,
+   "named": 34,
+   "publishers": 7,
+   "sample": [
+    "Uniklinik Heidelberg: Walldorferin musste fast sieben Stunden auf Untersuchung warten - Rhein-Neckar-Zeitung",
+    "POL-MA: Heidelberg: Versuchter Diebstahl aus Auto - Täterfestnahme - Presseportal",
+    "Heidelberg – Rohrbach: Nachbarschaftsbäumchen auf dem Hospital-Areal Hasenleiser gepflanzt - MRN-NEWS",
+    "Heidelberg: Vernissage „Best of PH – next level“ am 27. Januar - MetropolJournal"
+   ],
+   "who": [
+    "MRN-NEWS",
+    "Mannheimer Morgen",
+    "MetropolJournal",
+    "Presseportal",
+    "Rhein-Neckar-Zeitung",
+    "Schwetzinger Zeitung",
+    "tixio - Nachrichten"
+   ]
+  },
+  {
+   "town": "Grenoble",
+   "cc": "FR",
+   "week": 74,
+   "day": 18,
+   "geo": 72,
+   "named": 30,
+   "publishers": 9,
+   "sample": [
+    "Grenoble. Deux concerts pour Bernard Lavilliers en 2027 - Le Dauphiné Libéré",
+    "Grenoble : une nouvelle entrée végétalisée pour le parc Jean-Verlhac - Alpes 1 - Grand Grenoble",
+    "Grenoble. Décès d’un septuagénaire renversé par un bus devant la gare SNCF - Le Dauphiné Libéré",
+    "Métropole de Grenoble : plus de 50 points de collecte pour déposer son sapin après les fêtes, voici où et quand - Actu.fr"
+   ],
+   "who": [
+    "Actu.fr",
+    "Alpes 1 - Grand Grenoble",
+    "ECHOSCIENCES - Grenoble",
+    "Foot National",
+    "Ici-Grenoble.org",
+    "Le Dauphiné Libéré",
+    "Les Affiches de Grenoble et du Dauphiné",
+    "Place Gre'net",
+    "jds.fr"
+   ]
+  },
+  {
+   "town": "Groningen",
+   "cc": "NL",
+   "week": 81,
+   "day": 37,
+   "geo": 70,
+   "named": 47,
+   "publishers": 14,
+   "sample": [
+    "Groningse bloeiperiode van popmuziek volgend jaar herdacht met muziekfestijn, docu en monument - OOG Groningen",
+    "Groningen heeft goedkoopste benzine van Nederland, maar wat bespaar je eigenlijk? - DVHN",
+    "Stadjers maken zich meer zorgen over parkeren, minder steun voor groen in plaats van parkeerplek - OOG Groningen",
+    "André Rieu: Kerst met André in Groningen - BiosAgenda.nl"
+   ],
+   "who": [
+    "AD.nl",
+    "Alarmeringen.nl",
+    "BiosAgenda.nl",
+    "DVHN",
+    "DagjeWeg",
+    "Drimble",
+    "Groningen.nieuws.nl",
+    "Groninger Krant",
+    "Head Topics",
+    "Het Parool",
+    "OOG Groningen",
+    "RTV Noord"
+   ]
+  },
+  {
+   "town": "Bergen",
+   "cc": "NO",
+   "week": 70,
+   "day": 41,
+   "geo": 70,
+   "named": 26,
+   "publishers": 4,
+   "sample": [
+    "Bolig, Boligpriser | Hun kjøpte huset for 25,7 millioner: Tjente 3.300.000,- - Bergensavisen",
+    "Gutt skal ha ranet jente ved busstasjonen - Bergens Tidende",
+    "NTB, Helse Bergen | Forsinket åpning av sykehusbygg i Bergen etter brann – behandlinger utsatt - Bergensavisen",
+    "Slik blir nyttårsaften i Bergen - Bergens Tidende"
+   ],
+   "who": [
+    "Bergen kommune",
+    "Bergens Tidende",
+    "Bergensavisen",
+    "Fanaposten"
+   ]
+  },
+  {
+   "town": "Uppsala",
+   "cc": "SE",
+   "week": 65,
+   "day": 22,
+   "geo": 63,
+   "named": 18,
+   "publishers": 4,
+   "sample": [
+    "Man åtalas i Uppsala – misstänks ha haft 21 kilo kristall - Sveriges Radio",
+    "Här är Uppsalakrogarnas bästa rätter 2026 - UNT",
+    "24 december 23.19, Försvunnen person, Uppsala län - polisen.se",
+    "4,7 miljoner för villa i Uppsala - UNT"
+   ],
+   "who": [
+    "Svenska Dagbladet",
+    "Sveriges Radio",
+    "UNT",
+    "polisen.se"
+   ]
+  },
+  {
+   "town": "Zaragoza",
+   "cc": "ES",
+   "week": 82,
+   "day": 46,
+   "geo": 72,
+   "named": 74,
+   "publishers": 18,
+   "sample": [
+    "Un conductor de Zaragoza acaba en la cárcel por no pagar una multa de 1.200 euros - Heraldo de Aragón",
+    "El nuevo museo que fortalece la relación de Zaragoza con Goya: realidad virtual y una gran sala inmersiva para redescubrir al genio - El Periódico de Aragón",
+    "La Guardia Civil identifica al hombre que murió atropellado en la A-23 junto a la Universidad San Jorge: padre de 4 hijos, llevaba poco en Zaragoza - Heraldo de Aragón",
+    "El ocio nocturno de Zaragoza espera a 100.000 personas en Nochevieja y cuatro de cada diez locales prevén llenarse - Aragón Digital"
+   ],
+   "who": [
+    "AraInfo",
+    "Aragón Digital",
+    "COPE",
+    "Con peques en Zaragoza",
+    "Diario de Navarra",
+    "Diario de Zaragoza",
+    "Eco de Teruel",
+    "El Confidencial",
+    "El Periódico de Aragón",
+    "Enjoy Zaragoza",
+    "Europa Press",
+    "Heraldo de Aragón"
+   ]
+  },
+  {
+   "town": "Bologna",
+   "cc": "IT",
+   "week": 87,
+   "day": 34,
+   "geo": 78,
+   "named": 67,
+   "publishers": 20,
+   "sample": [
+    "Lethicia scomparsa in Italia, la denuncia del padre in Brasile: \"La sentivamo tutti i giorni, poi più nulla\" - BolognaToday",
+    "Eventi 30 dicembre a Bologna e dintorni: il cinema in concerto, Vito o “Il gusto degli altri” - la Repubblica",
+    "Il prezzo del dissenso: Bologna tra proteste e sanzioni | PODCAST - BolognaToday",
+    "Omicidio di Lethicia a Bologna, si indaga sulle con... - Il Resto del Carlino"
+   ],
+   "who": [
+    "ANSA",
+    "Bologna Città della Musica UNESCO",
+    "BolognaToday",
+    "Chiesa di Bologna",
+    "Cineteca di Bologna",
+    "Confartigianato Imprese Bologna Metropolitana",
+    "Corriere di Bologna",
+    "DiariodelWeb.it",
+    "Emilia Romagna News 24",
+    "Gazzetta di Bologna",
+    "Il Resto del Carlino",
+    "La Stampa"
+   ]
+  },
+  {
+   "town": "Galway",
+   "cc": "IE",
+   "week": 81,
+   "day": 28,
+   "geo": 70,
+   "named": 76,
+   "publishers": 11,
+   "sample": [
+    "Galway farmer killed in farming accident named locally - Connacht Tribune",
+    "Fairy trail through Galway woodlands among three projects competing for community vote for funding - Irish Independent",
+    "Award-winning Galway restaurant closes down after nearly ten years - Connacht Tribune",
+    "UG in top 3 for cardiovascular and coronary research - Galway Bay FM"
+   ],
+   "who": [
+    "Afloat",
+    "Connacht Tribune",
+    "Galway Advertiser",
+    "Galway Bay FM",
+    "Galway Daily",
+    "Irish Independent",
+    "Midwest Radio",
+    "RTE.ie",
+    "The Irish Times",
+    "The Journal",
+    "Tuam Herald"
+   ]
+  },
+  {
+   "town": "Aarhus",
+   "cc": "DK",
+   "week": 0,
+   "day": 0,
+   "geo": 0,
+   "named": 0,
+   "publishers": 0,
+   "sample": [],
+   "who": []
+  },
+  {
+   "town": "Gdańsk",
+   "cc": "PL",
+   "week": 74,
+   "day": 37,
+   "geo": 70,
+   "named": 59,
+   "publishers": 22,
+   "sample": [
+    "Skandal w tramwaju w Gdańsku. Zamiast świątecznych piosenek marsz Wehrmachtu - Interia Wydarzenia",
+    "Fajerwerki w Sylwestra. Zasady w Gdańsku, Gdyni i Sopocie - Trojmiasto.pl",
+    "Zaatakował nożem w Wigilię, grozi mu 20 lat więzienia - Radio Gdańsk",
+    "Zanim Teatr Wybrzeże trafił do Gdańska. Historia, której nie znacie Serwis Kultura - Trojmiasto.pl"
+   ],
+   "who": [
+    "Gdańsk - oficjalny portal miasta",
+    "Interia Wydarzenia",
+    "Inżynier Budownictwa",
+    "Kaszuby24",
+    "Mecze24.pl",
+    "Muzeum II Wojny Światowej w Gdańsku",
+    "Nowości Dziennik Toruński",
+    "PRNews.pl",
+    "Pomorskie.eu",
+    "Radio Gdańsk",
+    "Radio Kaszëbë",
+    "Radio Plus"
+   ]
+  }
+ ]
+}

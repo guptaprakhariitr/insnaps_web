@@ -42,7 +42,7 @@ Local news is thin in many places. The Public Interest News Foundation counted *
 
 An app cannot replace a reporter in the council chamber. It can collect what is still published about your town: the regional paper, the BBC, the police, the football club, the paper of the next town. You do not have to visit each site.
 
-An example: You live in Wrexham and work for a firm in Bristol. In InSnaps you name Wrexham as your place and follow Bristol as a topic. Westminster, the four nations and the world are in the same feed.
+An example: You live in Wrexham and work for a firm in Bristol. In InSnaps you name Wrexham as your place and follow Bristol as a topic, which waits in the Topics tab. Westminster, the four nations and the world are in the same feed as Wrexham.
 
 ## What you can set
 
@@ -72,7 +72,7 @@ Yes. You can name a place in any part of the UK. Our test has Inverness and Kirk
 Yes, there is a free plan with ads and daily limits. The feed itself has no limit.
 
 ### Can I follow news from another country too?
-Yes. Follow the country, a city or a story as a topic, and it comes into the same feed. More: [local and world news in one app](https://insnaps.app/answers/local-and-world-news-in-one-app/).
+Yes. Follow the country, a city or a story as a topic, and it stays in the Topics tab under Following, next to your feed. More: [local and world news in one app](https://insnaps.app/answers/local-and-world-news-in-one-app/).
 
 ## Sources
 

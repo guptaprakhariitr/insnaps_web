@@ -41,7 +41,7 @@ Local outlets keep closing. Since 2008, **613 local news outlets have closed in 
 
 An app cannot replace a closed newsroom. It can collect what is still published about your city: the daily paper, the radio station, the broadcaster, the paper of the next town. You do not have to visit each site.
 
-An example: You grew up in Saskatoon and work in Kelowna. In InSnaps you name Kelowna as your place and follow Saskatoon as a topic. Ottawa, the provinces and the world are in the same feed.
+An example: You grew up in Saskatoon and work in Kelowna. In InSnaps you name Kelowna as your place and follow Saskatoon as a topic, which waits in the Topics tab. Ottawa, the provinces and the world are in the same feed as Kelowna.
 
 ## What you can set
 
@@ -71,7 +71,7 @@ For places in Canada, InSnaps shows news in English. The menus are in English to
 Yes, there is a free plan with ads and daily limits. The feed itself has no limit.
 
 ### Can I follow news from another country too?
-Yes. Follow the country, a city or a story as a topic, and it comes into the same feed. More: [local and world news in one app](https://insnaps.app/answers/local-and-world-news-in-one-app/).
+Yes. Follow the country, a city or a story as a topic, and it stays in the Topics tab under Following, next to your feed. More: [local and world news in one app](https://insnaps.app/answers/local-and-world-news-in-one-app/).
 
 ## Sources
 

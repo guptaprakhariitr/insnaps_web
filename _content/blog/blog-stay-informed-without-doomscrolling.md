@@ -63,7 +63,7 @@ InSnaps gives you control over *what* you see, and that makes the habits above e
 - **You choose the mix.** Set your city or country, then use the **News scope** slider (Local ↔ World) and the **Reading depth** slider (Light reads ↔ Deep dives). Pick only the topic domains you want from 32; turn off the ones that only make you anxious.
 - **Show less from any publisher.** If one outlet's style winds you up, show less from it.
 - **Follow chosen stories.** Search a subject and follow it (habit 3).
-- **Optional daily briefings.** Turn them on and InSnaps sends a short round-up of top stories a few times a day; turn them off to stop them.
+- **Optional daily briefings.** Turn them on and InSnaps sends a short round-up of top stories a few times a day; to stop them, turn the switch off and, on Android, block notifications for InSnaps in the phone settings.
 - **Listen instead of scrolling.** **Pulse** reads stories aloud one after another, which suits a walk or the washing-up better than a thumb on a screen.
 - **Explore beyond the headlines.** Stories, Today in History and two news games, for when you want something lighter.
 

@@ -14,7 +14,7 @@ PAUSE = 5.0
 LOC = {"US": ("en-US", "US:en"), "GB": ("en-GB", "GB:en"), "CA": ("en-CA", "CA:en"), "AU": ("en-AU", "AU:en"),
        "NZ": ("en-NZ", "NZ:en"), "IE": ("en-IE", "IE:en"), "DE": ("de", "DE:de"), "FR": ("fr", "FR:fr"),
        "NL": ("nl", "NL:nl"), "NO": ("no", "NO:no"), "SE": ("sv", "SE:sv"), "ES": ("es", "ES:es"), "IT": ("it", "IT:it"),
-       "IN": ("en-IN", "IN:en"), "ZA": ("en-ZA", "ZA:en"), "BR": ("pt-BR", "BR:pt-419"), "JP": ("ja", "JP:ja")}
+       "DK": ("da", "DK:da"), "PL": ("pl", "PL:pl"), "IN": ("en-IN", "IN:en"), "ZA": ("en-ZA", "ZA:en"), "BR": ("pt-BR", "BR:pt-419"), "JP": ("ja", "JP:ja")}
 TOWNS = {
     "US": ["Kearney", "Bozeman", "Duluth", "Flagstaff", "Dubuque", "Missoula"], "GB": ["Carlisle", "Inverness", "Shrewsbury", "Swansea", "Doncaster"],
     "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay"], "AU": ["Wagga Wagga", "Ballarat", "Cairns"], "NZ": ["Invercargill", "Rotorua"],
@@ -24,7 +24,10 @@ TOWNS = {
 # Only names that mean one place: "Norwich", "Truro", "Hereford" or "Sudbury" also bring stories from towns with the same name elsewhere.
 MORE = {
     "GB": ["Wrexham", "Inverness", "Swansea", "Doncaster", "Huddersfield", "Grimsby", "Llandudno", "Kirkcaldy", "Milton Keynes", "Enniskillen"],
-    "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay", "Lethbridge", "Kelowna", "Fredericton", "Saskatoon", "Whitehorse", "Medicine Hat"]}
+    "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay", "Lethbridge", "Kelowna", "Fredericton", "Saskatoon", "Whitehorse", "Medicine Hat"],
+    "US": ["Boise", "Chattanooga", "Tulsa", "Spokane", "Albuquerque", "Sioux Falls", "Anchorage", "Asheville", "Baton Rouge", "El Paso"],
+    "EU": {"DE": ["Heidelberg"], "FR": ["Grenoble"], "NL": ["Groningen"], "NO": ["Bergen"], "SE": ["Uppsala"], "ES": ["Zaragoza"], "IT": ["Bologna"],
+           "IE": ["Galway"], "DK": ["Aarhus"], "PL": ["Gdańsk"]}}
 fold = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower().replace("ø", "o")) if not unicodedata.combining(c))
 
 
@@ -62,7 +65,7 @@ def one(cc, town):
 
 def main():
     cc_only = sys.argv[1].upper() if len(sys.argv) > 1 else ""
-    towns_by_cc = {cc_only: MORE[cc_only]} if cc_only else TOWNS
+    towns_by_cc = TOWNS if not cc_only else MORE[cc_only] if isinstance(MORE[cc_only], dict) else {cc_only: MORE[cc_only]}
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_data", "town-test%s.json" % ("-" + cc_only.lower() if cc_only else ""))
     today = dt.date.today().isoformat()
     old = json.load(open(out)) if os.path.exists(out) else {}

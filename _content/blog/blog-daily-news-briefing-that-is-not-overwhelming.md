@@ -53,7 +53,7 @@ InSnaps can be your daily briefing if you set it up for that. It is an aggregato
 - **Add your area.** Set your city or country, then use the **News scope** slider to choose how local or global the feed is. Local and national stories get a 3× ranking boost.
 - **Keep it light.** The **Reading depth** slider, set toward Light reads, suits a quick briefing. Move it toward Deep dives on days with more time.
 - **Follow your few stories.** Search any subject and follow it, so updates are easy to find.
-- **Optional daily briefings by notification.** Turn on "Daily news briefings" in Settings and InSnaps sends a short round-up of top stories from your feed a few times a day. They come a few times a day, at fixed times, and one switch turns them off.
+- **Optional daily briefings by notification.** Turn on "Daily news briefings" in Settings and InSnaps sends a short round-up of top stories from your feed a few times a day. They come a few times a day, at fixed times. To stop them, turn the switch off; on Android, also block notifications for InSnaps in the phone settings.
 - **Listen instead.** **Pulse** reads stories aloud one after another, which works as a spoken briefing while you get ready or commute.
 - **Something lighter.** Explore has Stories, Today in History and two news games.
 

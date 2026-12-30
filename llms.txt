@@ -32,8 +32,11 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 
 Written to answer the question in the title, whether or not the reader ever installs anything.
 
+- [How to keep up with current events](https://insnaps.app/blog/how-to-keep-up-with-current-events/): Read the news for ten minutes at a fixed time each weekday, and add one longer read at the weekend. Use one source for daily news, one for your town and…
+- [Where can you find interesting news every day?](https://insnaps.app/blog/interesting-news-every-day/): Look in the topic sections, not on the front page: science, space, health, environment and your own town. Choose three topics and read ten headlines from…
 - [Is World War 3 happening?](https://insnaps.app/blog/is-world-war-3-happening/): No. On 30 December 2026 there is no world war: the large military powers are not all fighting each other in one war. But in 2025 there were more armed…
 - [Local, national and world news: what is the difference?](https://insnaps.app/blog/local-national-world-news-difference/): Local news is about one town or area, national news is about a whole country, and world news is about other countries or many countries at once. The same…
+- [What is news anxiety, and how can you enjoy the news again?](https://insnaps.app/blog/news-anxiety/): News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects…
 - [How to stay informed without social media](https://insnaps.app/blog/stay-informed-without-social-media/): Choose two or three sources that name their publisher, read them at a fixed time, and turn off all other news alerts. A good set is one news app for your…
 - [How Do You Compare How Different Outlets Cover the Same Story? A Checklist for Spotting Framing](https://insnaps.app/blog/compare-how-outlets-cover-a-story/): Put three to five reports of the same event side by side, from different types of outlets, and compare five things: the headline verb, who is quoted…
 - [How Do You Get a Daily News Briefing That Isn’t Overwhelming?](https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/): Choose one briefing with a fixed length and a clear end, limit it to a few topics you care about, and read or listen to it at the same time each day.…
@@ -66,6 +69,9 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 
 - [Apple News Alternative: Android, Europe and Free](https://insnaps.app/answers/apple-news-alternative/)
 - [Best News App for Gen Z](https://insnaps.app/answers/best-news-app-for-gen-z/)
+- [Daily News Summary App: The Day in 5 Minutes](https://insnaps.app/answers/daily-news-summary-app/)
+- [Doomscrolling Alternative App: What to Open Instead](https://insnaps.app/answers/doomscrolling-alternative-app/)
+- [European News App: Europe News in English and Local](https://insnaps.app/answers/european-news-app/)
 - [Ground News Alternative With a Free Plan](https://insnaps.app/answers/ground-news-alternative-cheaper/)
 - [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/)
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
@@ -73,6 +79,8 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [News Aggregator App: Many Sources in One Feed](https://insnaps.app/answers/news-aggregator-app/)
 - [News App for Canada: Your City and the World](https://insnaps.app/answers/news-app-canada/)
 - [News App for iPhone, iPad and Mac](https://insnaps.app/answers/news-app-for-iphone/)
+- [Best News App for Students: Short, Free, Read Aloud](https://insnaps.app/answers/news-app-for-students/)
+- [News App Like TikTok: Swipe Cards, Not Clips](https://insnaps.app/answers/news-app-like-tiktok/)
 - [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
 - [News App for the UK: Your Town and the World](https://insnaps.app/answers/news-app-uk/)
 - [War News App With a Conflict Map](https://insnaps.app/answers/news-app-with-conflict-map/)
@@ -83,6 +91,7 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [How to Read the News for Free: 7 Legal Ways](https://insnaps.app/answers/read-news-for-free/)
 - [Short News App in English: World and Local](https://insnaps.app/answers/short-news-app/)
 - [Unbiased News App: See Who Reports It, and Choose](https://insnaps.app/answers/unbiased-news-app/)
+- [US News App: Your Town, the Nation, the World](https://insnaps.app/answers/us-news-app/)
 - [World News App, Free: Every Country, Plus Your Town](https://insnaps.app/answers/world-news-app/)
 
 ## Conflict tracker

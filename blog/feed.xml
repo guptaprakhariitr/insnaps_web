@@ -5,8 +5,22 @@
     <link>https://insnaps.app/blog/</link>
     <description>How local and world news actually reaches you.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:13:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:31:11 +0000</lastBuildDate>
     <atom:link href="https://insnaps.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to keep up with current events</title>
+      <link>https://insnaps.app/blog/how-to-keep-up-with-current-events/</link>
+      <guid isPermaLink="true">https://insnaps.app/blog/how-to-keep-up-with-current-events/</guid>
+      <description>Read the news for ten minutes at a fixed time each weekday, and add one longer read at the weekend. Use one source for daily news, one for your town and…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Where can you find interesting news every day?</title>
+      <link>https://insnaps.app/blog/interesting-news-every-day/</link>
+      <guid isPermaLink="true">https://insnaps.app/blog/interesting-news-every-day/</guid>
+      <description>Look in the topic sections, not on the front page: science, space, health, environment and your own town. Choose three topics and read ten headlines from…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Is World War 3 happening?</title>
       <link>https://insnaps.app/blog/is-world-war-3-happening/</link>
@@ -19,6 +33,13 @@
       <link>https://insnaps.app/blog/local-national-world-news-difference/</link>
       <guid isPermaLink="true">https://insnaps.app/blog/local-national-world-news-difference/</guid>
       <description>Local news is about one town or area, national news is about a whole country, and world news is about other countries or many countries at once. The same…</description>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What is news anxiety, and how can you enjoy the news again?</title>
+      <link>https://insnaps.app/blog/news-anxiety/</link>
+      <guid isPermaLink="true">https://insnaps.app/blog/news-anxiety/</guid>
+      <description>News anxiety is worry, tension or poor sleep that comes with following the news. It can help to read at one or two set times a day, choose your subjects…</description>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
