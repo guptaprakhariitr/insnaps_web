@@ -28,7 +28,9 @@ by = {}
 for r in R:
     by.setdefault(r["cc"], []).append(r)
 rows = "\n".join("| %s | %s | %d | %d | %d |" % (r["town"], C[r["cc"]], r["week"], r["day"], r["publishers"]) for r in R)
-crow = "\n".join("| %s | %d | %d | %s | %s |" % (C[c], len(v), int(statistics.median(x["week"] for x in v)),
+PAGE = {"US": "us-news-app", "GB": "news-app-uk", "CA": "news-app-canada", "AU": "news-app-australia", "DE": "european-news-app"}
+name = lambda c: "[%s](/answers/%s/)" % (C[c], PAGE[c]) if c in PAGE else C[c]
+crow = "\n".join("| %s | %d | %d | %s | %s |" % (name(c), len(v), int(statistics.median(x["week"] for x in v)),
                  "%s (%d)" % (v[0]["town"], v[0]["week"]), "%s (%d)" % (v[-1]["town"], v[-1]["week"]))
                  for c, v in sorted(by.items(), key=lambda kv: -len(kv[1])) if len(v) >= 3)
 top = ", ".join("%s (%d)" % (r["town"], r["week"]) for r in R[:3])

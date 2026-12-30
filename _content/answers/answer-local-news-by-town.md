@@ -21,13 +21,13 @@ This table has the countries where we counted three towns or more. "Middle" is t
 
 | Country | Towns | Middle: stories in 7 days | Most | Fewest |
 |---|---|---|---|---|
-| United States | 11 | 66 | Chattanooga (89) | Kearney (25) |
-| United Kingdom | 11 | 26 | Swansea (69) | Llandudno (6) |
-| Canada | 10 | 28 | Kelowna (74) | Moncton (2) |
+| [United States](/answers/us-news-app/) | 11 | 66 | Chattanooga (89) | Kearney (25) |
+| [United Kingdom](/answers/news-app-uk/) | 11 | 26 | Swansea (69) | Llandudno (6) |
+| [Canada](/answers/news-app-canada/) | 10 | 28 | Kelowna (74) | Moncton (2) |
 | France | 3 | 72 | Grenoble (74) | Quimper (70) |
-| Germany | 3 | 70 | Heidelberg (74) | Göttingen (64) |
+| [Germany](/answers/european-news-app/) | 3 | 70 | Heidelberg (74) | Göttingen (64) |
 | Norway | 3 | 47 | Bergen (70) | Bodø (24) |
-| Australia | 3 | 24 | Ballarat (26) | Wagga Wagga (14) |
+| [Australia](/answers/news-app-australia/) | 3 | 24 | Ballarat (26) | Wagga Wagga (14) |
 
 ## How many stories did each town have?
 
