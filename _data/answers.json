@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:12:55.515744+00:00",
+  "generatedAt": "2026-12-30T10:18:19.147756+00:00",
   "pages": [
     {
       "slug": "best-news-app-for-gen-z",
@@ -24,6 +24,12 @@
       "title": "Local and World News in One App",
       "target": "app for both local and international news in one feed",
       "description": "One feed for your town, your country and the world, with a slider that sets the mix. InSnaps has a free plan; Pro from $2.99/mo. iPhone, iPad, Mac, Android."
+    },
+    {
+      "slug": "news-app-canada",
+      "title": "News App for Canada: Your City and the World",
+      "target": "canada local news app",
+      "description": "A news app for Canada: your own city, the country and the world in one feed. See our test for 9 cities. Free plan on iPhone, iPad, Mac and Android."
     },
     {
       "slug": "news-app-that-covers-my-town",

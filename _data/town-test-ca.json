@@ -1,0 +1,205 @@
+{
+ "tested": "2026-12-30",
+ "towns": [
+  {
+   "town": "Red Deer",
+   "cc": "CA",
+   "week": 31,
+   "day": 12,
+   "geo": 20,
+   "named": 17,
+   "publishers": 5,
+   "sample": [
+    "Red Deer firefighters respond to 2 fires since Dec. 26 - Red Deer Advocate",
+    "United States downs Finland in overtime at World Juniors in Red Deer - Red Deer Advocate",
+    "Red Deer Polytechnic, Portage College to offer teacher certificate programs - Edmonton Journal",
+    "1954 ~ Stanley Martin “Marty” Jones ~ 2026 “The family wishes to express their heartfelt gratitude to the healthcare professionals, the caregivers at Better Way Home Care and the staff at Red Deer Hospice who supported Marty throughout the final months of hi - rdnewsnow.com"
+   ],
+   "who": [
+    "Calgary Herald",
+    "CentralAlbertaOnline.com",
+    "Edmonton Journal",
+    "Red Deer Advocate",
+    "rdnewsnow.com"
+   ]
+  },
+  {
+   "town": "Kamloops",
+   "cc": "CA",
+   "week": 57,
+   "day": 15,
+   "geo": 49,
+   "named": 48,
+   "publishers": 11,
+   "sample": [
+    "Kamloops water issues - Castanet",
+    "Kamloops mayor outlines early 2027 priorities in year-end message - CFJC Today Kamloops",
+    "From fireworks to pub crawls, here is how Kamloops can ring in the new year - Castanet",
+    "Kamloops cops arrest alleged prolific car thief - Williams Lake Tribune"
+   ],
+   "who": [
+    "100 Mile Free Press",
+    "CFJC Today Kamloops",
+    "Castanet",
+    "Castanet Kamloops",
+    "CityNews Vancouver",
+    "KelownaNow",
+    "Mission City Record",
+    "Radio NL - Kamloops News",
+    "Williams Lake Tribune",
+    "arabcanadanews.ca",
+    "stupidDOPE"
+   ]
+  },
+  {
+   "town": "Lethbridge",
+   "cc": "CA",
+   "week": 24,
+   "day": 9,
+   "geo": 21,
+   "named": 21,
+   "publishers": 3,
+   "sample": [
+    "City of Lethbridge: Property tax prepayments secure a discount for residents - Lethbridge News Now",
+    "University of Lethbridge appoints associate vice-president of people and culture - Lethbridge News Now",
+    "Year in Review: Lethbridge Polytechnic reflects on new programming during 2026 - The Lethbridge Herald",
+    "Downtown Lethbridge businesses hope the good times keep on rolling - CTV News"
+   ],
+   "who": [
+    "CTV News",
+    "Lethbridge News Now",
+    "The Lethbridge Herald"
+   ]
+  },
+  {
+   "town": "Kelowna",
+   "cc": "CA",
+   "week": 74,
+   "day": 18,
+   "geo": 56,
+   "named": 55,
+   "publishers": 11,
+   "sample": [
+    "RV catches fire at Kelowna gas station - Castanet",
+    "Year in Review March: Kelowna pastor vanishes amid missing money claims - Kelowna Capital News",
+    "Kelowna hospital discharge raises concerns over patient safety - Kelowna Capital News",
+    "Boutique hotel opens in Kelowna’s Rutland neighbourhood - Kelowna Capital News"
+   ],
+   "who": [
+    "100 Mile Free Press",
+    "AM 1150",
+    "CBC",
+    "CHEK News",
+    "Castanet",
+    "CityNews Vancouver",
+    "Kelowna Capital News",
+    "KelownaNow",
+    "Mission City Record",
+    "Peninsula News Review",
+    "Vernon Matters"
+   ]
+  },
+  {
+   "town": "Fredericton",
+   "cc": "CA",
+   "week": 5,
+   "day": 1,
+   "geo": 0,
+   "named": 4,
+   "publishers": 4,
+   "sample": [
+    "Last-minute gift idea: local news! - Fredericton Independent",
+    "Fredericton Police continue to seek information in disappearance of Erin Brooks - City of Fredericton",
+    "N.B. Ex follows through with deal to settle compensation dispute with Fredericton - CBC",
+    "Fredericton, N.B. Ex agree on compensation, timeline to terminate lease - Yahoo News Canada"
+   ],
+   "who": [
+    "CBC",
+    "City of Fredericton",
+    "Fredericton Independent",
+    "Yahoo News Canada"
+   ]
+  },
+  {
+   "town": "Saskatoon",
+   "cc": "CA",
+   "week": 25,
+   "day": 8,
+   "geo": 21,
+   "named": 16,
+   "publishers": 8,
+   "sample": [
+    "Saskatoon man worried about family in Cuba after U.S. strikes - 650 CKOM",
+    "Higher bus fare rates coming to Saskatoon in 2027 - Saskatoon StarPhoenix",
+    "Saskatoon man wins $100,000 - Country 600 CJWW",
+    "Vonda woodworkers give Christmas PUSH to Saskatoon Knights of Columbus project to “Keep Christ in Christmas” - Catholic Saskatoon News"
+   ],
+   "who": [
+    "650 CKOM",
+    "980 CJME",
+    "CBC",
+    "CTV News",
+    "Catholic Saskatoon News",
+    "Country 600 CJWW",
+    "SaskToday.ca",
+    "Saskatoon StarPhoenix"
+   ]
+  },
+  {
+   "town": "Moncton",
+   "cc": "CA",
+   "week": 2,
+   "day": 1,
+   "geo": 0,
+   "named": 2,
+   "publishers": 2,
+   "sample": [
+    "Man charged with sexual assault after allegedly touching women at Moncton bar - CTV News",
+    "Public safety remains priority for Moncton in 2027: mayor - Telegraph-Journal"
+   ],
+   "who": [
+    "CTV News",
+    "Telegraph-Journal"
+   ]
+  },
+  {
+   "town": "Whitehorse",
+   "cc": "CA",
+   "week": 4,
+   "day": 2,
+   "geo": 2,
+   "named": 3,
+   "publishers": 3,
+   "sample": [
+    "Year in review: Whitehorse shelter future remains unsettled ahead of 2027 - Yukon News",
+    "Whitehorse Yukon Northern Telecom Provider Northwestel Gains Indigenous Ownership Investment of 125 Million Dollars - The Daily Scrum News",
+    "RCMP investigating after Whitehorse man dies in Telegraph Creek explosion - Mission City Record"
+   ],
+   "who": [
+    "Mission City Record",
+    "The Daily Scrum News",
+    "Yukon News"
+   ]
+  },
+  {
+   "town": "Medicine Hat",
+   "cc": "CA",
+   "week": 35,
+   "day": 14,
+   "geo": 14,
+   "named": 31,
+   "publishers": 3,
+   "sample": [
+    "Kiwanis Clubs host nearly 130 for Christmas dinner - Medicine Hat News",
+    "Medicine Hat mayor highlights economic growth in year-end review - CHAT News Today",
+    "New students invited to college orientation next week - Medicine Hat News",
+    "Sports scores and schedule for Tuesday, Dec. 29, 2026 - Medicine Hat News"
+   ],
+   "who": [
+    "CBC",
+    "CHAT News Today",
+    "Medicine Hat News"
+   ]
+  }
+ ]
+}

@@ -65,6 +65,7 @@ Written by the InSnaps team, not aggregated. Each story names its sources and sa
 - [Ground News Alternative With a Free Plan](https://insnaps.app/answers/ground-news-alternative-cheaper/)
 - [Inshorts Alternative: Your Town and the World](https://insnaps.app/answers/inshorts-alternative/)
 - [Local and World News in One App](https://insnaps.app/answers/local-and-world-news-in-one-app/)
+- [News App for Canada: Your City and the World](https://insnaps.app/answers/news-app-canada/)
 - [How to Find a News App That Covers Your City](https://insnaps.app/answers/news-app-that-covers-my-town/)
 - [News App for the UK: Your Town and the World](https://insnaps.app/answers/news-app-uk/)
 - [War News App With a Conflict Map](https://insnaps.app/answers/news-app-with-conflict-map/)
