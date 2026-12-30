@@ -16,6 +16,14 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 PAGE = os.path.join(ROOT, "live", "index.html")
 PER_LIST = 8
 NOT_NEWS = {"Reform UK", "Labour Party", "Conservative Party", "BJP", "GOP"}   # a party's own site is not a news source
+NOT_A_HEADLINE = re.compile(r"(?i)\b(vote in our|morning poll|newsletter|sign up|subscribe|crossword|horoscope|wordle)\b")
+
+
+def clean_title(title):
+    """The headline without the site name some feeds add ("... | India News"), or "" if it is not a headline."""
+    parts = [p.strip() for p in re.split(r"\s\|\s", str(title))]
+    title = max(parts, key=len)
+    return "" if NOT_A_HEADLINE.search(title) or len(title.split()) < 4 or len(title) > 200 else title
 
 
 def load(name):
@@ -36,11 +44,12 @@ def main():
     for name, cards in groups:
         rows = []
         for c in sorted(cards or [], key=lambda c: c.get("publishedAt") or "", reverse=True):
-            key = re.sub(r"\W+", "", c.get("title", "").lower())[:60]
+            title = clean_title(c.get("title", ""))
+            key = re.sub(r"\W+", "", title.lower())[:60]
             if c.get("source") in NOT_NEWS or not key or key in seen or not str(c.get("url", "")).startswith("https://"):
                 continue
             seen.add(key)
-            rows.append(f'<li><a href="{e(c["url"])}" target="_blank" rel="noopener nofollow">{e(c["title"])}</a>'
+            rows.append(f'<li><a href="{e(c["url"])}" target="_blank" rel="noopener nofollow">{e(title)}</a>'
                         f'<span>{e(c.get("source") or "")}</span></li>')
             if len(rows) == PER_LIST:
                 break

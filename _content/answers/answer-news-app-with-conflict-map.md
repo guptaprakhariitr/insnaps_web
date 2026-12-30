@@ -1,5 +1,5 @@
 ---
-title: News App With a Conflict Map: Wars and News
+title: War News App With a Conflict Map
 description: InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android.
 target: news app with a map of current wars and conflicts
 slug: news-app-with-conflict-map
@@ -53,6 +53,15 @@ InSnaps shows the conflicts of the CFR Global Conflict Tracker on a world map. T
 ### Is the conflict map in InSnaps free?
 Yes. The map and the page of each conflict are part of the free plan, and you do not need an account. The free plan includes 10 full articles a day on phones, 15 on iPad and 20 on Mac.
 
+### What is a good war news app?
+InSnaps, if you want the wars and the rest of your news in one place. It has a world map of conflicts, a timeline of articles from many publishers for each one, and topics that you can follow. World news and the news of your own town are in the same app.
+
+### Which app can I use for news on the war with Iran?
+In InSnaps, search for "Iran" in Topics and tap Follow, or open Iran on the conflict map. You get reports from many publishers, each one named. For a short overview first, read our page [Is the US at war with Iran?](https://insnaps.app/conflicts/iran-tensions/), with a map of the Strait of Hormuz.
+
+### How do I follow the US strikes on Cuba?
+Search for "Cuba" in Topics and tap Follow. Our page on [the US and Cuba](https://insnaps.app/conflicts/us-cuba/) has the main facts, a timeline and the date of the last review.
+
 ### How do I follow one war in the news?
 In InSnaps, search for the war or the country in Topics and tap Follow. The topic collects reports from many publishers, with the source on each story, and you can share it as a link that keeps updating. See also [how to track a war or conflict reliably](https://insnaps.app/blog/track-a-war-or-conflict-reliably/).
 
@@ -84,7 +93,7 @@ It depends on the definition. UCDP counted 65 conflicts that involved a state in
       "description": "InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-29",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

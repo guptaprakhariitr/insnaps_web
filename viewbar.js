@@ -76,6 +76,21 @@
     return SCHEME + '://topic/' + encodeURIComponent(slug);
   }
 
+  /* Load the styles here and show the bar only when they are in. They used to sit in
+     home.css, so on /answers/, /blog/ and /news/ the bar was bare text under the footer. */
+  var cssReady = false, cssWaiting = false;
+  function withStyles(fn) {
+    if (cssReady) { fn(); return; }
+    if (cssWaiting) return;
+    cssWaiting = true;
+    var link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = '/viewbar.css';
+    link.onload = function () { cssReady = true; cssWaiting = false; fn(); };
+    link.onerror = function () { cssWaiting = false; };
+    document.head.appendChild(link);
+  }
+
   var bar = null;
   var els = {};
   var state = { topic: null, slug: null };
@@ -108,6 +123,7 @@
     if (bar) return bar;
     bar = document.createElement('div');
     bar.className = 'viewbar';
+    bar.hidden = true;
     bar.setAttribute('role', 'region');
     bar.setAttribute('aria-label', 'Open in the InSnaps app');
     bar.innerHTML =
@@ -140,6 +156,8 @@
 
   function show() {
     if (!bar || dismissed()) return;
+    if (!cssReady) { withStyles(show); return; }
+    bar.hidden = false;
     bar.classList.add('is-mounted');
     document.body.classList.add('has-viewbar');
     // Next frame, so the transform transition actually runs.
@@ -168,7 +186,8 @@
       (state.topic ? 'Open ' + state.topic + ' in InSnaps' : 'Open in InSnaps');
     els.label.textContent = label;
     if (opts.sub) els.sub.textContent = opts.sub;
-    els.cta.textContent = canOpenApp ? 'Open' : 'Get app';
+    // Without a topic the button goes to the store, so it must not say "Open".
+    els.cta.textContent = canOpenApp && state.slug ? 'Open' : 'Get app';
   }
 
   function mount(opts) {

@@ -71,5 +71,6 @@
       {"n": "Nduga", "lat": -4.65, "lon": 138.39, "k": "o", "at": "b"},
       {"n": "Merauke", "lat": -8.49, "lon": 140.40, "k": "o", "at": "l"}
     ]
-  }
+  },
+  "iran-tensions": {"file": "strait-of-hormuz-map-december-2026.png", "country": "Iran", "box": [54.3, 24.3, 58.3, 27.6], "title": "Strait of Hormuz map: tankers hit, December 2026", "note": "Nearest places on land; the attacks were at sea. Not a full list. Reviewed 30 December 2026.", "alt": "Map of the Strait of Hormuz with four places near which tankers were hit in December 2026: Kumzar, Khasab and Shinas in Oman, and Fujairah in the United Arab Emirates", "legend": {"d": ["#b4472f", "Tanker hit near here, crew members killed or injured"], "s": ["#d08a1d", "Tanker hit near here, crew reported safe"]}, "labels": [["IRAN", 56.3, 27.3], ["UNITED ARAB EMIRATES", 55.15, 24.75], ["OMAN", 56.1, 24.5], ["Strait of Hormuz", 56.75, 26.62], ["The Gulf", 54.9, 26.0], ["Gulf of Oman", 57.4, 25.3]], "places": [{"n": "Kumzar", "lat": 26.34, "lon": 56.41, "k": "d"}, {"n": "Khasab", "lat": 26.18, "lon": 56.25, "k": "s", "at": "l"}, {"n": "Shinas", "lat": 24.74, "lon": 56.47, "k": "d"}, {"n": "Fujairah", "lat": 25.13, "lon": 56.34, "k": "d"}]}
 }

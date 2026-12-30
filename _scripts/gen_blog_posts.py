@@ -481,7 +481,7 @@ def index_html(posts, updated_iso):
         "blogPost": [
             {"@type": "BlogPosting", "headline": p["h1"],
              "url": f"{SITE_URL}/blog/{p['slug']}/",
-             "datePublished": p["published_iso"], "dateModified": updated_iso}
+             "datePublished": p["published_iso"], "dateModified": p["updated_iso"]}
             for p in posts
         ],
     }
@@ -657,11 +657,15 @@ def main():
         if len(desc) > 158:
             desc = desc[:155].rsplit(" ", 1)[0].rstrip(" ,;:—-") + "…"
         pub_iso = iso_date(front.get("published"), updated_iso)
+        # The date the writer set ("Updated 29 December 2026"), not the build date: the cron
+        # builds several times a day, and a false "changed today" teaches Google to ignore it.
+        mod_iso = iso_date(front.get("updated"), pub_iso)
 
         meta = {
             "slug": slug, "h1": h1, "title": seo_title(h1),
             "description": desc[:200], "read_min": read_min,
             "published": front.get("published", ""), "published_iso": pub_iso,
+            "updated_iso": mod_iso,
             "image": hero_image(ld, slug, used_templates), "words": words,
         }
 
@@ -684,7 +688,7 @@ def main():
             graph.append({
                 "@type": "Article", "headline": h1, "description": meta["description"],
                 "image": meta["image"] or f"{SITE_URL}/insnaps_og.png",
-                "datePublished": pub_iso, "dateModified": updated_iso,
+                "datePublished": pub_iso, "dateModified": mod_iso,
                 "author": {"@id": ORG_ID},
                 "publisher": {"@id": ORG_ID},
                 "mainEntityOfPage": {"@type": "WebPage", "@id": f"{SITE_URL}/blog/{slug}/"},
@@ -739,7 +743,7 @@ def main():
         out_dir = os.path.join(OUT_DIR, slug)
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page_html(meta, body_html, ld_out, updated_iso))
+            f.write(page_html(meta, body_html, ld_out, mod_iso))
 
         types = sorted({str(n.get("@type")) for n in graph if isinstance(n, dict)})
         print(f"  + /blog/{slug}/  ({words}w, {read_min} min, {len(faqs)} FAQ, schema: {', '.join(types)})")

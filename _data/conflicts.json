@@ -541,33 +541,106 @@
   },
   {
     "slug": "iran-tensions",
-    "title": "Iran and the United States",
-    "seoTitle": "Iran–US Conflict: Where It Stands, December 2026 | InSnaps : Swipe & Share Global News",
-    "h1": "Iran and the United States: Where the Conflict Stands",
+    "title": "US War With Iran",
+    "seoTitle": "Is the US at War With Iran Right Now? December 2026 | InSnaps",
+    "h1": "Is the US at War With Iran? Where It Stands Now",
     "region": "Middle East",
-    "status": "No Settlement, Strikes Continue",
+    "status": "No Settlement, Attacks at Sea",
     "severity": "critical",
-    "keywords": "iran nuclear, iran sanctions, iran tensions 2026, iran conflict, iran proxy wars",
+    "keywords": "is the us at war with iran, us iran war update, iran war status, strait of hormuz map, strait of hormuz open or closed, iran war timeline",
     "parties": [
       "Iran",
       "United States",
       "Israel",
       "Gulf States"
     ],
-    "summary": "Large-scale fighting between Iran, the United States and Israel in 2026 has paused, but there is no settlement, and a June truce collapsed in July. In November the US made limited strikes near the Strait of Hormuz, and Iran attacked ships and Gulf states. Crisis Group warns that major hostilities could resume.",
-    "startYear": 1979,
+    "summary": "In practice yes, but Congress never declared it. Where the US–Iran war stands on 30 December 2026: blockade, Strait of Hormuz map, talks, deaths and a timeline.",
+    "startYear": 2026,
     "deepLink": "insnaps://conflict/iran-tensions",
-    "reviewed": "25 December 2026",
+    "reviewed": "30 December 2026",
     "sources": [
       [
-        "International Crisis Group, CrisisWatch, November 2026",
-        "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
+        "Reuters via The Hindu, Iran and direct talks (28 December 2026)",
+        "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece"
+      ],
+      [
+        "The Hindu, Trump and Eisenkot (22 December 2026)",
+        "https://www.thehindu.com/news/international/trump-meets-israel-pm-eisenkot-us/article71847520.ece"
+      ],
+      [
+        "Gulf News on UKMTO, tankers hit on 28 December 2026",
+        "https://gulfnews.com/world/mena/two-tankers-struck-off-oman-in-single-day-as-hormuz-tensions-escalate-1.500798892"
+      ],
+      [
+        "Gulf News on UKMTO, tanker hit on 29 December 2026",
+        "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+      ],
+      [
+        "Marine Insight on the IMO, Al Tarf and the count of deaths (28 December 2026)",
+        "https://www.marineinsight.com/al-tarf-tanker-two-seafarers-dead-oman/"
+      ],
+      [
+        "Riviera, attacks of 16 December 2026",
+        "https://www.rivieramm.com/news-content-hub/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf-90907"
+      ],
+      [
+        "Army Recognition on US Central Command, the blockade (28 December 2026)",
+        "https://www.armyrecognition.com/news/navy-news/2026/u-s-warplane-strikes-and-disables-cargo-ship-in-gulf-of-oman-during-iran-blockade"
+      ],
+      [
+        "Outlook India, ten months of war (26 December 2026)",
+        "https://www.outlookindia.com/international/iran-war-2026-us-israel-strikes-strait-hormuz-global-impact"
+      ],
+      [
+        "Firstpost, US strikes since 2025 (28 December 2026)",
+        "https://www.firstpost.com/explainers/cuba-iran-venezuela-which-countries-trump-attacked-in-second-term-14069642.html"
+      ],
+      [
+        "Siasat, the Middle East in 2026 (28 December 2026)",
+        "https://www.siasat.com/middle-east-in-2026-wars-spread-ceasefires-falter-and-crises-deepen-3607739/"
+      ],
+      [
+        "The Hindu, Senate vote (23 June 2026)",
+        "https://www.thehindu.com/news/international/us-senate-for-the-first-time-approves-war-powers-resolution-in-rebuke-to-trump-over-iran-conflict/article71139271.ece"
+      ],
+      [
+        "PBS News, the House vote of 3 June 2026",
+        "https://www.pbs.org/newshour/politics/whats-next-for-the-war-powers-resolution-on-iran-politifact-explains"
+      ],
+      [
+        "Reuters via The Hindu, House vote (10 December 2026)",
+        "https://www.thehindu.com/news/international/us-house-backs-resolution-seeking-to-end-iran-war/article71803194.ece"
+      ],
+      [
+        "WRVO, the new Congress (28 December 2026)",
+        "https://www.wrvo.org/2026-12-28/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+      ],
+      [
+        "Defense News, deaths in Iran (3 September 2026)",
+        "https://www.defensenews.com/global/mideast-africa/2026/09/03/iran-war-escalation-raises-concern-over-civilian-death-toll/"
+      ],
+      [
+        "Firstpost, US military deaths (24 July 2026)",
+        "https://www.firstpost.com/explainers/us-iran-war-death-toll-18-or-14-pentagon-trump-casualty-controversy-explained-14033582.html"
+      ],
+      [
+        "Arise News on Reuters, uranium (29 December 2026)",
+        "https://www.arise.tv/iran-vows-to-continue-nuclear-programme-rejects-pressure-to-transfer-enriched-uranium/"
       ],
       [
         "Council on Foreign Relations, The Strait of Hormuz",
         "https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point"
+      ],
+      [
+        "The Free Press Journal, MV Ocean Freedom (29 December 2026)",
+        "https://www.freepressjournal.in/india/strait-of-hormuz-attack-indian-seafarer-killed-mea-condemns-strike-on-mv-ocean-freedom"
+      ],
+      [
+        "The New Indian Express, minister's statement on the ship (29 December 2026)",
+        "https://www.newindianexpress.com/india/2026/Dec/29/tamil-nadu-seafarer-killed-in-us-drone-attack-near-cuba-minister-srinath"
       ]
-    ]
+    ],
+    "detail": "iran-tensions.html"
   },
   {
     "slug": "sahel-crisis",
@@ -794,7 +867,7 @@
     "summary": "The US struck Havana on 28 December 2026. What was hit, why, what Cuba says, whether Congress approved it, casualties and a dated timeline.",
     "startYear": 2026,
     "deepLink": "insnaps://conflict/us-cuba",
-    "reviewed": "29 December 2026",
+    "reviewed": "30 December 2026",
     "detail": "us-cuba.html",
     "sources": [
       [
@@ -856,6 +929,30 @@
       [
         "UN News, needs in Cuba (15 December 2026)",
         "https://news.un.org/en/story/2026/12/1169010"
+      ],
+      [
+        "Associated Press via PBS News, flights, embassies and the UN (29 December 2026)",
+        "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
+      ],
+      [
+        "Bloomberg via Mint, Rubio’s call (29 December 2026)",
+        "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html"
+      ],
+      [
+        "China Daily on the Washington Post poll (30 December 2026)",
+        "https://www.chinadaily.com.cn/a/202612/30/WS6b34444de4b03ebf851a513b.html"
+      ],
+      [
+        "One America News, the planned House vote (29 December 2026)",
+        "https://www.oann.com/newsroom/house-dems-plan-vote-to-curb-trumps-cuba-war-powers/"
+      ],
+      [
+        "The Free Press Journal, MV Ocean Freedom (29 December 2026)",
+        "https://www.freepressjournal.in/india/strait-of-hormuz-attack-indian-seafarer-killed-mea-condemns-strike-on-mv-ocean-freedom"
+      ],
+      [
+        "The New Indian Express, minister's statement on the ship (29 December 2026)",
+        "https://www.newindianexpress.com/india/2026/Dec/29/tamil-nadu-seafarer-killed-in-us-drone-attack-near-cuba-minister-srinath"
       ]
     ]
   }

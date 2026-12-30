@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:53:24.917910+00:00",
+  "generatedAt": "2026-12-30T04:37:49.995943+00:00",
   "pages": [
     {
       "slug": "best-news-app-for-gen-z",
@@ -33,7 +33,7 @@
     },
     {
       "slug": "news-app-with-conflict-map",
-      "title": "News App With a Conflict Map: Wars and News",
+      "title": "War News App With a Conflict Map",
       "target": "news app with a map of current wars and conflicts",
       "description": "InSnaps shows the world's conflicts on a map and opens the news on each one, from many publishers. The map is in the free plan. iPhone, iPad, Mac, Android."
     },
@@ -48,6 +48,12 @@
       "title": "NewsBreak Alternative Outside the US",
       "target": "NewsBreak alternative outside the US",
       "description": "NewsBreak is built for the US. InSnaps puts your own town and the world in one feed, in any country. Free plan available."
+    },
+    {
+      "slug": "short-news-app",
+      "title": "Short News App in English: World and Local",
+      "target": "short news app in English",
+      "description": "InSnaps shows the news as short cards you swipe: a photo, a headline and a few lines, for the world and your own town. Free plan. iPhone, iPad, Mac, Android."
     }
   ]
 }
