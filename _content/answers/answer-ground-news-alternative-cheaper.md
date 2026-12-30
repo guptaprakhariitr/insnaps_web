@@ -17,7 +17,7 @@ If you want a cheaper Ground News, first ask what you open every day.
 
 **Several outlets on one story.** In InSnaps you search a subject and follow it. The topic collects coverage from many publishers, and each story names its source. You read the reports and judge for yourself. Our guide shows [how to compare how outlets cover the same story](https://insnaps.app/blog/compare-how-outlets-cover-a-story/) in five steps.
 
-**News about where you live.** Medill's *State of Local News 2025* counted **212 US counties with no local news source at all**, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/)). InSnaps starts with the town that you name, and local and national stories get a **3× ranking boost**.
+**News about where you live.** Medill's *State of Local News 2026* counted **234 US counties with no local news source at all**, more than 1,400 other counties with only one, and nearly 47 million people with little or no access to local news ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). InSnaps starts with the town that you name, and local and national stories get a **3× ranking boost**.
 
 ## What you get with InSnaps
 
@@ -72,7 +72,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
 ## Sources
 
 - Ground News plan prices and Audio Briefings: its US App Store page, checked 26 December 2026
-- Medill / Northwestern, *The State of Local News 2025*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
+- Medill / Northwestern, *The State of Local News 2026*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/
 - CFR Global Conflict Tracker: https://www.cfr.org/global-conflict-tracker
 - InSnaps, official site: https://insnaps.app
 - InSnaps free plan, Pro and free trial: https://insnaps.app/pro/

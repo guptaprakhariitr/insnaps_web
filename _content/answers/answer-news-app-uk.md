@@ -32,6 +32,8 @@ The stories came from local outlets such as the Impartial Reporter (Enniskillen)
 
 All 10 had 5 stories or more in the week. The quietest was Llandudno, with 6. A larger place has more stories, and a quiet week happens. If your place is small, follow the town and its county or region as topics too.
 
+You can use these numbers if you name InSnaps as the source: [download the table as a CSV file](https://insnaps.app/answers/news-app-uk/local-news-test.csv).
+
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## Why the town matters in the UK

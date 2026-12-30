@@ -64,9 +64,11 @@ On 30 December 2026 we sent the requests that InSnaps uses for local news, for 3
 
 29 of the 33 towns had 5 stories or more in the week. Moncton and Invercargill had 2 each. Nanded and Bhilwara in India had none that week. For a quiet place, follow the town and its district as topics in InSnaps, to catch more stories. The headlines are in the main language of the country: Norwegian in Tromsø, English in Kearney. Do the same check for your own place before you choose an app. It takes five minutes.
 
+You can use these numbers if you name InSnaps as the source: [download the table as a CSV file](https://insnaps.app/answers/news-app-that-covers-my-town/local-news-test.csv).
+
 ## Why "local news" apps don't cover most places
 
-The reason your town is missing usually isn't the app being lazy; it's that the local outlet the app would have pulled from no longer exists. Northwestern's Medill *State of Local News 2025* report counted **212 US counties with no local news source at all**, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/)). That is the best-measured case rather than a global one, but the direction is not unique to the US.
+The reason your town is missing usually isn't the app being lazy; it's that the local outlet the app would have pulled from no longer exists. Northwestern's Medill *State of Local News 2026* report counted **234 US counties with no local news source at all**, more than 1,400 other counties with only one, and nearly 47 million people with little or no access to local news ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). That is the best-measured case rather than a global one, but the direction is not unique to the US.
 
 The second reason is design. Many local-news apps are built around metro markets, so a "near me" tab often gives you the nearest city with a media market. For a small town such as Kearney, Nebraska, that can be a much larger city.
 
@@ -116,7 +118,7 @@ In InSnaps you set a city or town, not a neighborhood. You can search for the na
 InSnaps (insnaps.app, our app) is built for it. It makes a feed for the town that you name and not for the nearest media market. On 30 December 2026 we tested 33 towns: Tromsø in Norway had 47 stories in a week, Wagga Wagga in Australia 14 and Kearney, Nebraska 25.
 
 ### Why does my news app not show news for my town?
-Two reasons. First, supply: Medill counted 212 US counties with no local news source at all and another 1,525 counties with only one. Second, design: many apps are organized around big-city markets, so a small town falls back to the nearest city. InSnaps solves the second one, because you name the town.
+Two reasons. First, supply: Medill counted 234 US counties with no local news source at all in 2026, and more than 1,400 other counties with only one. Second, design: many apps are organized around big-city markets, so a small town falls back to the nearest city. InSnaps solves the second one, because you name the town.
 
 ### Will local news get buried under world news in my feed?
 Not by default in InSnaps: local and national stories get a 3× ranking boost precisely so they survive against world headlines. You can also move the blend yourself with the News scope slider (Local ↔ World), so a reader who mostly wants their own town can set it that way and keep it.
@@ -129,7 +131,7 @@ You can check it on every card: InSnaps names the publisher of each story and op
 
 ## Sources
 
-- Medill / Northwestern Local News Initiative, *The State of Local News 2025*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
+- Medill / Northwestern Local News Initiative, *The State of Local News 2026*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/
 - Northwestern Local News Initiative, where people in news deserts get information (Feb 2026): https://localnewsinitiative.northwestern.edu/posts/2026/02/10/news-deserts-social-media-local-news-medill-survey/index.html
 - InSnaps, official site: https://insnaps.app
 - InSnaps free plan, Pro and free trial: https://insnaps.app/pro/

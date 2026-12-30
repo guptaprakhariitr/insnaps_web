@@ -15,7 +15,8 @@
     "summary": "The Russia-Ukraine war, which escalated into a full-scale invasion in February 2022, remains one of the largest and most consequential conflicts in modern history. It has reshaped European security, caused massive displacement, and triggered global economic ripple effects including energy crises and food supply disruptions.",
     "startYear": 2014,
     "escalationYear": 2022,
-    "deepLink": "insnaps://conflict/ukraine-russia"
+    "deepLink": "insnaps://conflict/ukraine-russia",
+    "published": "2026-03-17"
   },
   {
     "slug": "israel-palestine",
@@ -40,7 +41,8 @@
         "International Crisis Group, CrisisWatch, November 2026",
         "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "sudan-civil-war",
@@ -133,7 +135,8 @@
         "UK government travel advice",
         "https://www.gov.uk/foreign-travel-advice/sudan"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "myanmar-civil-war",
@@ -248,7 +251,8 @@
         "UK government, Myanmar travel advice (read 30 December 2026)",
         "https://www.gov.uk/foreign-travel-advice/myanmar"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "yemen-war",
@@ -307,7 +311,8 @@
         "https://www.unicef.org/media/187211/file/2027-HAC-Appeal-Yemen.pdf"
       ]
     ],
-    "detail": "yemen-war.html"
+    "detail": "yemen-war.html",
+    "published": "2026-03-17"
   },
   {
     "slug": "ethiopia-tigray",
@@ -334,7 +339,8 @@
         "International Crisis Group, CrisisWatch, November 2026",
         "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "dr-congo",
@@ -425,7 +431,8 @@
         "UK government travel advice",
         "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "syria-civil-war",
@@ -469,7 +476,8 @@
         "Political Geography Now, Syria control map (August 2026)",
         "https://www.polgeonow.com/2026/08/map-report-syria-situation-2026-update-kurdish-sdf-integration.html"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "india-pakistan",
@@ -486,7 +494,8 @@
     ],
     "summary": "India-Pakistan relations remain one of the world's most consequential bilateral tensions, shaped by the Kashmir dispute, nuclear deterrence, cross-border terrorism concerns, and periodic military escalations along the Line of Control.",
     "startYear": 1947,
-    "deepLink": "insnaps://conflict/india-pakistan"
+    "deepLink": "insnaps://conflict/india-pakistan",
+    "published": "2026-03-17"
   },
   {
     "slug": "taiwan-strait",
@@ -503,7 +512,8 @@
     ],
     "summary": "Cross-strait tensions between China and Taiwan represent one of the most significant geopolitical flashpoints globally. Increased military posturing, diplomatic competition, and the semiconductor industry's strategic importance make this a closely watched situation.",
     "startYear": 1949,
-    "deepLink": "insnaps://conflict/taiwan-strait"
+    "deepLink": "insnaps://conflict/taiwan-strait",
+    "published": "2026-03-17"
   },
   {
     "slug": "south-china-sea",
@@ -592,7 +602,8 @@
         "https://chinapower.csis.org/much-trade-transits-south-china-sea/"
       ]
     ],
-    "deepLink": "insnaps://conflict/south-china-sea"
+    "deepLink": "insnaps://conflict/south-china-sea",
+    "published": "2026-03-17"
   },
   {
     "slug": "north-korea",
@@ -611,7 +622,8 @@
     ],
     "summary": "North Korea's nuclear weapons program, ballistic missile tests, and provocative military actions continue to threaten regional stability on the Korean Peninsula. International sanctions and diplomatic efforts have failed to achieve denuclearization.",
     "startYear": 1950,
-    "deepLink": "insnaps://conflict/north-korea"
+    "deepLink": "insnaps://conflict/north-korea",
+    "published": "2026-03-17"
   },
   {
     "slug": "somalia",
@@ -686,7 +698,8 @@
         "UK government travel advice, Somalia (updated 24 December 2026)",
         "https://www.gov.uk/foreign-travel-advice/somalia"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "libya",
@@ -771,7 +784,8 @@
         "UK government travel advice, Libya (current 30 December 2026)",
         "https://www.gov.uk/foreign-travel-advice/libya"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "iraq",
@@ -789,7 +803,8 @@
     ],
     "summary": "Iraq faces ongoing security challenges from ISIS remnants, Iran-backed militia activity, and periodic Turkish military operations in the north. While the country has achieved relative stability, political tensions and external interference continue.",
     "startYear": 2003,
-    "deepLink": "insnaps://conflict/iraq"
+    "deepLink": "insnaps://conflict/iraq",
+    "published": "2026-03-17"
   },
   {
     "slug": "armenia-azerbaijan",
@@ -875,7 +890,8 @@
         "https://www.aljazeera.com/news/2022/9/15/azerbaijan-says-71-soldiers-killed-in-armenia-border-clashes"
       ]
     ],
-    "deepLink": "insnaps://conflict/armenia-azerbaijan"
+    "deepLink": "insnaps://conflict/armenia-azerbaijan",
+    "published": "2026-03-17"
   },
   {
     "slug": "haiti",
@@ -982,7 +998,8 @@
         "Government of Canada, Haiti travel advice (read 30 December 2026)",
         "https://travel.gc.ca/destinations/haiti"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "central-african-republic",
@@ -1000,7 +1017,8 @@
     ],
     "summary": "The Central African Republic continues to face armed conflict between government forces (supported by Russian-linked military contractors) and various rebel groups. The country remains one of the least developed and most unstable in the world.",
     "startYear": 2012,
-    "deepLink": "insnaps://conflict/central-african-republic"
+    "deepLink": "insnaps://conflict/central-african-republic",
+    "published": "2026-03-17"
   },
   {
     "slug": "south-sudan",
@@ -1018,7 +1036,8 @@
     ],
     "summary": "South Sudan, the world's youngest country, continues to struggle with internal conflict, ethnic violence, and a deepening humanitarian crisis. The fragile peace agreement has failed to bring lasting stability, and communal violence remains widespread.",
     "startYear": 2013,
-    "deepLink": "insnaps://conflict/south-sudan"
+    "deepLink": "insnaps://conflict/south-sudan",
+    "published": "2026-03-17"
   },
   {
     "slug": "afghanistan",
@@ -1078,7 +1097,8 @@
         "UNICEF, Afghanistan appeal",
         "https://www.unicef.org/appeals/afghanistan"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "lebanon",
@@ -1103,7 +1123,8 @@
         "International Crisis Group, CrisisWatch, November 2026",
         "https://www.crisisgroup.org/crisiswatch/november-trends-and-december-alerts-2026"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "iran-tensions",
@@ -1206,7 +1227,8 @@
         "https://www.newindianexpress.com/india/2026/Dec/29/tamil-nadu-seafarer-killed-in-us-drone-attack-near-cuba-minister-srinath"
       ]
     ],
-    "detail": "iran-tensions.html"
+    "detail": "iran-tensions.html",
+    "published": "2026-03-17"
   },
   {
     "slug": "sahel-crisis",
@@ -1325,7 +1347,8 @@
         "GOV.UK, Niger travel advice (read 30 December 2026)",
         "https://www.gov.uk/foreign-travel-advice/niger"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "cameroon-anglophone",
@@ -1342,7 +1365,8 @@
     ],
     "summary": "The Anglophone crisis in Cameroon's North-West and South-West regions has displaced hundreds of thousands since armed separatists began fighting for an independent state called Ambazonia in 2017. The conflict remains underreported internationally.",
     "startYear": 2017,
-    "deepLink": "insnaps://conflict/cameroon-anglophone"
+    "deepLink": "insnaps://conflict/cameroon-anglophone",
+    "published": "2026-03-17"
   },
   {
     "slug": "mozambique-cabo-delgado",
@@ -1436,7 +1460,8 @@
         "GOV.UK, Mozambique travel advice (read 30 December 2026)",
         "https://www.gov.uk/foreign-travel-advice/mozambique"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "colombia",
@@ -1543,7 +1568,8 @@
         "Government of Canada, Colombia travel advice (read 30 December 2026)",
         "https://travel.gc.ca/destinations/colombia"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "mexico-drug-war",
@@ -1646,7 +1672,8 @@
         "Government of Canada, Mexico travel advice (updated 3 December 2026)",
         "https://travel.gc.ca/destinations/mexico"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "kashmir",
@@ -1664,7 +1691,8 @@
     ],
     "summary": "The Kashmir conflict remains one of the world's most enduring territorial disputes, with India and Pakistan both claiming the region. Since the revocation of Article 370 in 2019, the situation has evolved with continued security operations and political changes.",
     "startYear": 1947,
-    "deepLink": "insnaps://conflict/kashmir"
+    "deepLink": "insnaps://conflict/kashmir",
+    "published": "2026-03-17"
   },
   {
     "slug": "nagorno-karabakh",
@@ -1683,7 +1711,9 @@
     "summary": "Azerbaijan's September 2023 military operation effectively ended the decades-long Nagorno-Karabakh dispute by force, leading to the exodus of the entire ethnic Armenian population. The aftermath involves peace negotiations and dealing with the humanitarian consequences.",
     "startYear": 1988,
     "escalationYear": 2023,
-    "deepLink": "insnaps://conflict/nagorno-karabakh"
+    "deepLink": "insnaps://conflict/nagorno-karabakh",
+    "published": "2026-03-17",
+    "movedTo": "armenia-azerbaijan"
   },
   {
     "slug": "west-papua",
@@ -1756,7 +1786,8 @@
         "National Security Archive, the 1969 Act of Free Choice",
         "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB128/"
       ]
-    ]
+    ],
+    "published": "2026-03-17"
   },
   {
     "slug": "us-cuba",
@@ -1862,6 +1893,7 @@
         "The New Indian Express, minister's statement on the ship (29 December 2026)",
         "https://www.newindianexpress.com/india/2026/Dec/29/tamil-nadu-seafarer-killed-in-us-drone-attack-near-cuba-minister-srinath"
       ]
-    ]
+    ],
+    "published": "2026-12-29"
   }
 ]

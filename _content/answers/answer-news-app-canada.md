@@ -31,6 +31,8 @@ The stories came from local outlets such as the Red Deer Advocate, Castanet (Kel
 
 7 of the 9 had 5 stories or more in the week. The quietest was Moncton, with 2. New Brunswick had a quiet week: Fredericton had 5 and Moncton 2. The count depends on how many outlets write about a place, and not only on its size. If your place is small, follow the town and its region or province as topics too.
 
+You can use these numbers if you name InSnaps as the source: [download the table as a CSV file](https://insnaps.app/answers/news-app-canada/local-news-test.csv).
+
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
 ## Why the city matters in Canada

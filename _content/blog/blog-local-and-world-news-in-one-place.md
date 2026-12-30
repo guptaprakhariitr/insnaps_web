@@ -116,7 +116,7 @@ You can try it in a browser first: the [live headline wall](/live/) shows curren
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Is there one app for both local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, InSnaps. You set your own town by name and choose the balance between local and world, with a News scope slider and a 3x ranking boost for local and national stories."}},
+        {"@type": "Question", "name": "Is there one app for both local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, InSnaps. You set your own town by name and choose the balance between local and world, with a News scope slider and a 3× ranking boost for local and national stories."}},
         {"@type": "Question", "name": "Why does my news app show a big city instead of my town?", "acceptedAnswer": {"@type": "Answer", "text": "Many apps treat local as the nearest media market, which is usually a big city. Choose an app that lets you set your town by name."}},
         {"@type": "Question", "name": "What is a good balance of local and world news?", "acceptedAnswer": {"@type": "Answer", "text": "About half and half is a sensible start for most people. Move toward more local if you are active in local issues, or more world if your work is international. Adjust after two weeks."}},
         {"@type": "Question", "name": "Can I get local news for a small town?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if outlets cover it. Apps that let you choose a place by name can find stories about small towns. If very few outlets report on your town, any app will show a thin local feed."}},

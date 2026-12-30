@@ -21,7 +21,7 @@ The 2026 report adds AI chatbots to that group: globally, more than half (**52%*
 
 Read those together and the conclusion is uncomfortable for news apps: the audience has moved to a visual, narrated, auto-advancing, thumb-driven format, and most news apps still ship a reverse-chronological list of headlines linking to long articles. Competition for a 22-year-old's attention is not another newspaper, it's a vertical video feed.
 
-There's a second problem. Medill's *State of Local News 2025* counted **212 US counties with no local news source at all**, another 1,525 counties with only one, and close to 3,500 newspapers lost since 2005 (almost 40%), with a little more than 5,400 left ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/)). When local news disappears, people fall back on social feeds. InSnaps puts your own town back into the feed.
+There's a second problem. Medill's *State of Local News 2026* counted **234 US counties with no local news source at all**, more than 1,400 other counties with only one, and nearly 47 million people with little or no access to local news ([Local News Initiative](https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/)). When local news disappears, people fall back on social feeds. InSnaps puts your own town back into the feed.
 
 ## What InSnaps is
 
@@ -64,6 +64,9 @@ An example: set your town, turn on Tech, Startups and AI, move **Reading depth**
 
 ## FAQ
 
+### Who provides concise daily news for young professionals?
+InSnaps does: one story is one card with a photo, a headline and a few lines, and you can hear the cards read aloud. You name your town and choose your subjects, so ten minutes cover your city, your field and the world.
+
 ### What is the best news app for Gen Z?
 InSnaps (insnaps.app, our app), if long articles are the reason that you do not use news apps. Pulse turns stories into visual cards that play by themselves, with a typed caption and a voice, and you set the mix of local and world news and the depth. There is a free plan; Pro starts at $2.99/month.
 
@@ -86,7 +89,7 @@ The free plan is $0, with ads: the full local and world feed, all 32 topic domai
 
 - Reuters Institute, *Digital News Report 2025*: https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary
 - Reuters Institute, *Digital News Report 2026*: https://reutersinstitute.politics.ox.ac.uk/sites/default/files/2026-06/DNR%202026%20FINAL_2.pdf
-- Medill / Northwestern, *The State of Local News 2025*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2025/report/
+- Medill / Northwestern, *The State of Local News 2026*: https://localnewsinitiative.northwestern.edu/projects/state-of-local-news/2026/report/
 - InSnaps, official site: https://insnaps.app
 - InSnaps free plan, Pro and free trial: https://insnaps.app/pro/
 - InSnaps, public conflict pages: https://insnaps.app/conflicts/

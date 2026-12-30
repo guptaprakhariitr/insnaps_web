@@ -125,12 +125,15 @@ def main():
             q = a.get("question") or a.get("title") or a["slug"]
             out.append(f"- [{q}]({SITE_URL}/answers/{a['slug']}/)")
 
-    conflicts = load("_data/conflicts.json") or []
+    conflicts = [c for c in load("_data/conflicts.json") or [] if not c.get("movedTo")]
     if conflicts:
         names = ", ".join(c["title"] for c in conflicts[:12])
         out.append(f"\n## Conflict tracker\n")
         out.append(f"{len(conflicts)} conflicts tracked, each with its own page at "
-                   f"{SITE_URL}/conflicts/<slug>/ — including {names}.")
+                   f"{SITE_URL}/conflicts/<slug>/ — including {names}.\n")
+        for c in conflicts:
+            if c.get("detail"):
+                out.append(f"- [{c.get('h1') or c['title']}]({SITE_URL}/conflicts/{c['slug']}/): {c['summary']}")
 
     out.append(DOWNLOAD)
     out.append("\n## Feeds\n")

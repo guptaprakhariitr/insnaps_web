@@ -28,7 +28,7 @@ with open('_data/maps.json', encoding='utf-8') as f:
     maps = json.load(f)
 
 def related(i, count=6):
-    ring = conflicts[i + 1:] + conflicts[:i]
+    ring = [r for r in conflicts[i + 1:] + conflicts[:i] if not r.get('movedTo')]
     near = [r for r in ring if r['region'] == conflicts[i]['region']][:count - 2]
     return near + [r for r in ring if r not in near][:count - len(near)]
 
@@ -36,6 +36,13 @@ for n, c in enumerate(conflicts):
     slug = c['slug']
     out_dir = f'conflicts/{slug}'
     os.makedirs(out_dir, exist_ok=True)
+    if c.get('movedTo'):
+        # Merged into a fuller page; the /t/ topic link of the app stays.
+        os.makedirs(out_dir, exist_ok=True)
+        to = '$SITE_URL/conflicts/' + c['movedTo'] + '/'
+        with open(f'{out_dir}/index.html', 'w', encoding='utf-8') as f:
+            f.write(f'<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>This page has moved | InSnaps</title>\n  <link rel=\"canonical\" href=\"{to}\">\n  <meta name=\"apple-itunes-app\" content=\"app-id=6762338049, app-argument={to}\">\n  <meta http-equiv=\"refresh\" content=\"0; url={to}\">\n</head>\n<body><p>This page has moved: <a href=\"{to}\">{to}</a></p></body>\n</html>\n')
+        continue
 
     parties_html = ''.join(f'<span class=\"party-tag\">{html.escape(p)}</span>' for p in c.get('parties', []))
     severity_class = c.get('severity', 'limited')
@@ -253,7 +260,7 @@ for c in conflicts:
     regions.setdefault(r, []).append(c)
 
 cards = ''
-for c in sorted(conflicts, key=lambda x: {'critical':0,'significant':1,'limited':2}.get(x.get('severity','limited'),3)):
+for c in sorted((x for x in conflicts if not x.get('movedTo')), key=lambda x: {'critical':0,'significant':1,'limited':2}.get(x.get('severity','limited'),3)):
     esc = lambda s: html.escape(str(s))
     sev = c.get('severity','limited')
     cards += f'''
@@ -536,6 +543,9 @@ print(f'  Wrote {len(topics)} topic pages')
 echo "==> Refreshing live news layer..."
 python3 _scripts/gen_live_feed.py || echo "  (skipped — kept existing _data/live snapshot)"
 python3 _scripts/gen_live_static.py
+
+echo "==> Completing page data (JSON-LD)..."
+python3 _scripts/page_schema.py
 
 echo "==> Refreshing GitHub snapshot for /products..."
 GH_TOKEN="${GH_TOKEN:-$(security find-generic-password -s decant-gh-release-pat -w 2>/dev/null || true)}" \

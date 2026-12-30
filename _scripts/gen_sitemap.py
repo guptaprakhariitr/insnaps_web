@@ -99,6 +99,8 @@ def main():
               for k, m in (load("_data/maps.json") or {}).items()}
     conflicts = load("_data/conflicts.json") or []
     for c in conflicts:
+        if c.get("movedTo"):
+            continue
         add(f"/conflicts/{c['slug']}/", "0.7", "weekly", iso_day(c.get("updated") or c.get("reviewed")))
 
     answers = (load("_data/answers.json") or {}).get("pages") or []

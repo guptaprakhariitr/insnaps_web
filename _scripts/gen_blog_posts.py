@@ -679,7 +679,7 @@ def main():
         read_min = max(1, round(words / WORDS_PER_MIN))
         # Google renders roughly 155 chars; a hard 300-char slice both
         # overflowed and cut mid-word.
-        desc = first_paragraph_text(body_html)
+        desc = re.sub(r"^The short answer:\s*", "", first_paragraph_text(body_html))
         if len(desc) > 158:
             desc = desc[:155].rsplit(" ", 1)[0].rstrip(" ,;:—-") + "…"
         pub_iso = iso_date(front.get("published"), updated_iso)

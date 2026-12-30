@@ -304,3 +304,13 @@
 .ans-shot figcaption { margin-top: 10px; font-size: 0.86rem; color: var(--fg-muted); }
 .ans-related { margin: 40px 0 0; padding-top: 26px; border-top: 1px solid var(--border); }
 .ans-article .ans-related h2 { margin: 0 0 14px; }
+
+/* Phones: a table with two or three columns fits the screen; a wider one still scrolls in its box. */
+@media (max-width: 600px) {
+  .ans-article table { min-width: 0; font-size: 0.86rem; }
+  .ans-article th,
+  .ans-article td { padding: 9px 9px; min-width: 0; white-space: normal; overflow-wrap: break-word; }
+  .ans-article table { table-layout: fixed; }
+  .post-body table { font-size: 0.88rem; }
+  .ans-article table:has(tr > :nth-child(4)) { min-width: 480px; table-layout: auto; }
+}

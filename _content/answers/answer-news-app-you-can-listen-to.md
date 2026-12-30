@@ -63,6 +63,9 @@ An example: you cook for fifteen minutes. Set your town, move **News scope** to 
 
 ## FAQ
 
+### How can I hear news updates while commuting?
+Open InSnaps and start Pulse. It reads the newest cards of your feed aloud, one after another, with the news of your own town included. The app must stay open on the screen, so start it before you drive. The free plan has 10 narrated stories a day.
+
 ### What is the best news app with audio?
 For your own feed read aloud, it is InSnaps (insnaps.app, our app). Pulse reads the headline, the summary and the source of each story, one after another, and includes the town that you name. The free plan has 10 narrated stories a day. To read a full article, tap the card.
 
