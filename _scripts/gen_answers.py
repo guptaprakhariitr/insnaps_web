@@ -44,6 +44,7 @@ BUZZ_DIR = os.environ.get("BUZZ_CONTENT_DIR", DEFAULT_BUZZ)
 # ───────────────────────── frontmatter ─────────────────────────
 
 import groups  # noqa: E402  page groups: _data/groups.json
+from art import after_short_answer, art, ld_image, thumb  # noqa: E402  pictures: _data/art.json
 
 
 def parse_frontmatter(text):
@@ -349,6 +350,13 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
         if not isinstance(first, str) or (on_disk and not os.path.isfile(on_disk)):
             node["image"] = SITE_URL + "/insnaps_og.png"
 
+    pic = art("a", slug)
+    if pic:
+        body_html = after_short_answer(body_html, pic)
+        for node in authored_nodes:
+            if isinstance(node, dict) and node.get("@type") in ("Article", "BlogPosting", "NewsArticle"):
+                node["image"] = ld_image(pic)
+    share = pic["jpg"] if pic else SITE_URL + "/insnaps_og.png"
     ld = list(authored_nodes)
     if "Article" not in have:
         ld.append({
@@ -365,6 +373,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
             "mainEntityOfPage": {"@type": "WebPage", "@id": url},
             "inLanguage": "en",
             "isAccessibleForFree": True,
+            "image": ld_image(pic) if pic else share,
         })
     # The publisher entity itself is always emitted, authored or not.
     ld.append({
@@ -422,11 +431,11 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
   <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{site}/insnaps_og.png">
+  <meta property="og:image" content="{share}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{title}">
   <meta name="twitter:description" content="{desc}">
-  <meta name="twitter:image" content="{site}/insnaps_og.png">
+  <meta name="twitter:image" content="{share}">
   <script type="application/ld+json">{ld}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -473,7 +482,7 @@ def page_html(meta, body_html, faqs, h1, updated, authored=None):
   </script>
 </body>
 </html>
-""".format(ga=GA_ID, title=e(title), app=APP_NAME, desc=e(desc), url=e(url), site=SITE_URL,
+""".format(ga=GA_ID, title=e(title), app=APP_NAME, desc=e(desc), url=e(url), site=SITE_URL, share=share,
            ld=json.dumps(ld, ensure_ascii=False), nav=NAV, h1=html.escape(h1 or title, quote=False),
            updated_h=e(updated[:10]), body=body_html, related=meta.get("related_html", ""),
            apple=app_store_url("answer", "cta"), play=play_url("answer", "cta"),
@@ -497,8 +506,8 @@ def qa_list_html(pages, heading_level=2):
         note = ('<span class="qa-target">searched as &ldquo;%s&rdquo;</span>'
                 % html.escape(target, quote=False)) if target else ""
         rows.append(
-            '        <a class="qa-item" href="/answers/%s/">\n'
-            '          <span class="qa-mark" aria-hidden="true">?</span>\n'
+            '        <a class="qa-item%s" href="/answers/%s/">\n'
+            '          %s\n'
             '          <span class="qa-body">\n'
             '            <%s class="qa-title">%s</%s>\n'
             '            <span class="qa-desc">%s</span>\n'
@@ -506,7 +515,9 @@ def qa_list_html(pages, heading_level=2):
             '          </span>\n'
             '          <span class="qa-go" aria-hidden="true">&rarr;</span>\n'
             '        </a>' % (
-                html.escape(p["slug"], quote=True), h,
+                " has-pic" if thumb("a", p["slug"]) else "", html.escape(p["slug"], quote=True),
+                ('<img class="qa-pic" src="%s" alt="" width="320" height="180" loading="lazy" decoding="async">' % thumb("a", p["slug"]))
+                if thumb("a", p["slug"]) else '<span class="qa-mark" aria-hidden="true">?</span>', h,
                 html.escape(p.get("title") or p["slug"], quote=False), h,
                 html.escape(p.get("description", ""), quote=False), note))
     return "\n".join(rows)

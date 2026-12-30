@@ -232,6 +232,7 @@
 .qa-item:first-child { border-top: 0; }
 .qa-item:hover { background: var(--bg-subtle, rgba(127, 127, 127, 0.06)); }
 
+.qa-pic { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); }
 .qa-mark {
   display: grid;
   place-items: center;
@@ -299,6 +300,8 @@
 }
 
 /* App pictures in the text, and links to related pages. */
+.ans-art { margin: 26px 0 32px; }
+.ans-art img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; border: 1px solid var(--border); }
 .ans-shot { margin: 26px 0 30px; text-align: center; }
 .ans-shot img { display: block; margin: 0 auto; width: 100%; max-width: 260px; height: auto; border-radius: 22px; border: 1px solid var(--border); }
 .ans-shot figcaption { margin-top: 10px; font-size: 0.86rem; color: var(--fg-muted); }
@@ -319,3 +322,10 @@
 .qa-group { margin: 0 0 52px; scroll-margin-top: 96px; }
 .qa-group > h2 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.4rem; line-height: 1.25; color: var(--fg); }
 .qa-group > p { margin: 0 0 20px; color: var(--fg-secondary); line-height: 1.6; }
+
+/* Rows with a picture: a wider first column. */
+.qa-item.has-pic { grid-template-columns: 168px minmax(0, 1fr) 20px; gap: 22px; }
+@media (max-width: 640px) {
+  .qa-item.has-pic { grid-template-columns: 84px minmax(0, 1fr); gap: 14px; }
+  .qa-item.has-pic .qa-pic { aspect-ratio: 1; margin-top: 4px; }
+}

@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insnaps.app/</loc>
-    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
+    <lastmod>2026-12-30T14:46:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insnaps.app/live/</loc>
-    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
+    <lastmod>2026-12-30T14:46:48+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,13 +25,13 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/</loc>
-    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
+    <lastmod>2026-12-30T14:46:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/news/</loc>
-    <lastmod>2026-12-30T14:23:56+00:00</lastmod>
+    <lastmod>2026-12-30T14:46:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -280,288 +280,336 @@
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-apple-news-alternative.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/best-news-app-for-gen-z/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-best-news-app-for-gen-z.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/daily-news-summary-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-daily-news-summary-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/doomscrolling-alternative-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-doomscrolling-alternative-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/european-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-european-news-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/ground-news-alternative-cheaper/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-ground-news-alternative-cheaper.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/inshorts-alternative/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-inshorts-alternative.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/insnaps-compared/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-insnaps-compared.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/local-and-world-news-in-one-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-local-and-world-news-in-one-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/local-news-by-town/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-local-news-by-town.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/local-news-near-me/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-local-news-near-me.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-aggregator-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-aggregator-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-australia/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-australia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-canada/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-canada.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-for-iphone/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-for-iphone.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-for-students/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-for-students.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-like-tiktok/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-like-tiktok.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-that-covers-my-town/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-that-covers-my-town.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-uk/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-uk.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-with-conflict-map/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-with-conflict-map.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-without-ads/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-without-ads.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-without-subscription/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-without-subscription.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-you-can-listen-to/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-you-can-listen-to.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/newsbreak-alternative-outside-us/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-newsbreak-alternative-outside-us.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/read-news-for-free/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-read-news-for-free.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/short-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-short-news-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/unbiased-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-unbiased-news-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/us-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-us-news-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/what-is-insnaps/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-what-is-insnaps.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/world-news-app/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/a-world-news-app.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/how-to-keep-up-with-current-events/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-how-to-keep-up-with-current-events.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/interesting-news-every-day/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-interesting-news-every-day.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/is-world-war-3-happening/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-is-world-war-3-happening.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/local-national-world-news-difference/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-local-national-world-news-difference.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/news-anxiety/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-news-anxiety.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/stay-informed-without-social-media/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-stay-informed-without-social-media.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/compare-how-outlets-cover-a-story/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-compare-how-outlets-cover-a-story.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/daily-news-briefing-that-is-not-overwhelming/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-daily-news-briefing-that-is-not-overwhelming.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/follow-a-news-story-across-outlets/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-follow-a-news-story-across-outlets.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/local-and-world-news-in-one-place/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-local-and-world-news-in-one-place.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/share-a-news-topic-not-a-link/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-share-a-news-topic-not-a-link.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/stay-informed-without-doomscrolling/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-stay-informed-without-doomscrolling.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/track-a-war-or-conflict-reliably/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-track-a-war-or-conflict-reliably.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/world-news-in-10-minutes-a-day/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-world-news-in-10-minutes-a-day.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/is-your-news-app-personalised/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-is-your-news-app-personalised.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/listening-to-the-news/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-listening-to-the-news.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/news-deserts-what-to-do/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-news-deserts-what-to-do.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/blog/what-counts-as-local-news/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://insnaps.app/assets/art/b-what-counts-as-local-news.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/news/go-zero-valuation/</loc>

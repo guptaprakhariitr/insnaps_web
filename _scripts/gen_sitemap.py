@@ -97,6 +97,9 @@ def main():
 
     images = {f"{SITE_URL}/conflicts/{k}/": f"{SITE_URL}/conflicts/assets/{m['file']}"
               for k, m in (load("_data/maps.json") or {}).items()}
+    for k in load("_data/art.json") or {}:   # the paper illustration of each answer and post
+        if os.path.isfile(os.path.join(ROOT, "assets", "art", k + ".webp")):
+            images[f"{SITE_URL}/{'answers' if k[0] == 'a' else 'blog'}/{k[2:]}/"] = f"{SITE_URL}/assets/art/{k}.webp"
     conflicts = load("_data/conflicts.json") or []
     for c in conflicts:
         if c.get("movedTo"):

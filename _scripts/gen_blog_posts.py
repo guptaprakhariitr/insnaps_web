@@ -34,6 +34,7 @@ from datetime import datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gen_answers import render_markdown, NAV, THEME_SCRIPT, qa_list_html, related_html  # noqa: E402
 import groups  # noqa: E402  page groups: _data/groups.json
+from art import art, ld_image  # noqa: E402  pictures: _data/art.json
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 VENDOR_DIR = os.path.join(ROOT, "_content", "blog")
@@ -342,7 +343,10 @@ def page_html(meta, body_html, ld_json, updated_iso):
     slug = meta["slug"]
     url = f"{SITE_URL}/blog/{slug}/"
     img = meta.get("image") or f"{SITE_URL}/insnaps_og.png"
-    share_img = f"{SITE_URL}/insnaps_og.png" if img.endswith(".svg") else img   # social networks do not show SVG
+    pic = art("b", slug)
+    if pic:
+        img = SITE_URL + pic["webp"]
+    share_img = pic["jpg"] if pic else f"{SITE_URL}/insnaps_og.png" if img.endswith(".svg") else img   # social networks do not show SVG
     body_html = tag_store_links(normalize_app_store_slug(body_html), "blog")
 
     return f"""<!DOCTYPE html>
@@ -391,7 +395,7 @@ def page_html(meta, body_html, ld_json, updated_iso):
       <p class="post-meta">{e(shown_date(meta))} · {meta['read_min']} min read</p>
     </header>
     <figure class="post-hero">
-      <img src="{e(site_relative(img))}" alt="" width="1200" height="675" fetchpriority="high" decoding="async">
+      <img src="{e(site_relative(img))}" alt="{e(pic["alt"]) if pic else ""}" width="1200" height="675" fetchpriority="high" decoding="async">
     </figure>
     <p class="post-back"><a href="/blog/">← Back to Blog</a></p>
     <article class="ans-article post-body">
@@ -694,7 +698,7 @@ def main():
             "description": desc[:200], "read_min": read_min,
             "published": front.get("published", ""), "published_iso": pub_iso,
             "updated_iso": mod_iso,
-            "image": hero_image(ld, slug, used_templates), "words": words,
+            "image": SITE_URL + art("b", slug)["webp"] if art("b", slug) else hero_image(ld, slug, used_templates), "words": words,
         }
 
         if not ld:
@@ -764,6 +768,8 @@ def main():
             lp = local_path_for(first) if isinstance(first, str) else None
             if not isinstance(first, str) or (lp is not None and not os.path.isfile(lp)):
                 node["image"] = meta["image"]
+            if art("b", slug):
+                node["image"] = ld_image(art("b", slug))
 
         graph = list(graph) + [ORGANIZATION_NODE]
         ld_out = {"@context": "https://schema.org", "@graph": graph}
