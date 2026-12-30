@@ -35,6 +35,8 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 
 ## Key facts
 
+- Name: InSnaps (spelled I-n-S-n-a-p-s). It is not Inshorts: the two are different \
+apps from different developers.
 - What it is: primarily a news reader. The app aggregates and organizes \
 reporting from existing outlets and links out to the original article. Separately, \
 the InSnaps team publishes a small amount of its own reporting at \

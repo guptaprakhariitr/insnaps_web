@@ -55,6 +55,9 @@ An example: you grew up in Nagpur and now work in Toronto. In InSnaps you set To
 ### What is the best Inshorts alternative?
 For your own town and the world in one feed of swipe cards, it is InSnaps (insnaps.app, our app). You name the town, set the mix of local and world news, and can have the stories read aloud. The free plan costs $0. For India, the news is in English.
 
+### Is InSnaps the same app as Inshorts?
+No. The names look alike, but InSnaps (insnaps.app) and Inshorts are two different apps from different developers. InSnaps puts the news of your own town and of the world in one feed.
+
 ### Is InSnaps like Inshorts?
 Both show news as cards that you swipe, and both open the full article. InSnaps adds three things that the Inshorts listing does not name: a feed for the town that you name, a slider for local and world news, and Pulse, which reads the cards aloud. For India, the news in InSnaps is in English.
 

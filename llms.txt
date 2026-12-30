@@ -6,6 +6,7 @@ Taglines: "Your City. Your Country. Your World." and "Signal over noise."
 
 ## Key facts
 
+- Name: InSnaps (spelled I-n-S-n-a-p-s). It is not Inshorts: the two are different apps from different developers.
 - What it is: primarily a news reader. The app aggregates and organizes reporting from existing outlets and links out to the original article. Separately, the InSnaps team publishes a small amount of its own reporting at https://insnaps.app/news/ — original stories on companies, launches and events, each one citing its sources. Nothing in the app's feed is written by InSnaps.
 - Pricing: free tier ($0 — personalized feed, all 32 topic domains, conflict map, 10 articles a day on iPhone and Android, 15 on iPad, 20 on Mac, 10 narrated stories a day, 10 saved articles). InSnaps Pro (monthly or yearly, plus a lifetime option in the app): unlimited reading, no ads, unlimited article audio, up to 200 saved articles. Monthly and yearly start with a 1-week free trial for eligible new subscribers. US prices: $2.99/month, $24.99/year or $149.99 once; the stores show local prices. Details: https://insnaps.app/pro/
 - Platforms: iPhone, iPad, Mac (App Store), Android (Google Play).
