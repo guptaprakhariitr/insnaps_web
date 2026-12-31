@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insnaps.app/</loc>
-    <lastmod>2026-12-31T17:37:43+00:00</lastmod>
+    <lastmod>2026-12-31T17:51:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insnaps.app/live/</loc>
-    <lastmod>2026-12-31T17:37:43+00:00</lastmod>
+    <lastmod>2026-12-31T17:51:48+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,13 +25,13 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/</loc>
-    <lastmod>2026-12-31T17:37:43+00:00</lastmod>
+    <lastmod>2026-12-31T17:51:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/news/</loc>
-    <lastmod>2026-12-31T17:37:43+00:00</lastmod>
+    <lastmod>2026-12-31T17:51:48+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -305,7 +305,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/european-news-app/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-european-news-app.webp</image:loc></image:image>
@@ -367,11 +367,23 @@
     <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-australia.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://insnaps.app/answers/news-app-by-country/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://insnaps.app/answers/news-app-canada/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-canada.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://insnaps.app/answers/news-app-for-expats/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-for-iphone/</loc>
@@ -473,14 +485,14 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/what-is-insnaps/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-what-is-insnaps.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://insnaps.app/answers/world-news-app/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-world-news-app.webp</image:loc></image:image>

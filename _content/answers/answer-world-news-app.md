@@ -65,6 +65,9 @@ In 2026, **42% of people in 48 markets said that they sometimes or often avoid t
 ### Is there a free app for world news?
 Yes. InSnaps has a free plan with the full feed, all 32 topic domains and the conflict map. It shows ads and has daily limits for full articles and narrated stories.
 
+### Does InSnaps work in my country?
+InSnaps works in all 80 countries that we counted, and you can name a town in any country. Follow any country as a topic to read its news in English. The language of the feed and the price for each of the 80 are on the page [news app by country](/answers/news-app-by-country/).
+
 ### Which app shows news from different countries?
 InSnaps does. You can search for a country, follow it as a topic, and read reports from many publishers. Each card names the publisher.
 
@@ -99,7 +102,7 @@ Yes. [insnaps.app/live](https://insnaps.app/live/) shows today's headlines in th
       "description": "A world news app with a free plan. Swipe cards from many publishers, follow any country or story, see conflicts on a map. iPhone, iPad, Mac, Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

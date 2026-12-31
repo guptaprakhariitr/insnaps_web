@@ -81,6 +81,9 @@ An example: You live in Wrexham and work for a firm in Bristol. In InSnaps you n
 ### Is there an app for local news in the UK?
 Yes. In InSnaps you name your town or city, and the feed puts its stories next to UK and world news. In our test on 30 December 2026, Swansea returned 69 stories from the last 7 days.
 
+### Which app shows the same UK story from several newspapers?
+InSnaps does. Search for the story, follow it, and read the reports of many publishers one below the other, each with its name. On 31 December 2026, the United Kingdom as a topic had 74 stories from the last 7 days, from 46 publishers.
+
 ### Does it cover Scotland, Wales and Northern Ireland?
 Yes. You can name a place in any part of the UK. Our test has Inverness and Kirkcaldy in Scotland, Swansea, Wrexham and Llandudno in Wales, and Enniskillen in Northern Ireland.
 

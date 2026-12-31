@@ -106,6 +106,9 @@ The free plan has the full feed with ads, all 32 domains, 10 full articles a day
 ### What is the best European news app?
 If you want your own town, your country and Europe in one app, it is InSnaps. You name the town, follow Europe as a topic, and set with a slider how local the feed is.
 
+### Which European countries can I follow in English?
+All of them. In InSnaps you search for the country and follow it as a topic. On 31 December 2026 we counted 100 English stories in 7 days for France, 99 for Italy, 97 for Germany, 89 for Switzerland, 85 for Ireland and 53 for Denmark. The full list is on the page [news app by country](/answers/news-app-by-country/). If you moved to a new country, read about [a news app for expats](/answers/news-app-for-expats/).
+
 ### Where can I read European news in English?
 In InSnaps, search for a European topic or country in the Topics tab, and the stories open in English. If your place is in Ireland or the UK, your local news is in English too.
 
@@ -146,7 +149,7 @@ The menus of InSnaps are in English only, and the local and national news is in 
       "description": "A European news app for your town, your country and the world. How to get Europe news in English, and our test of 10 towns. Free on iPhone and Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

@@ -80,6 +80,9 @@ An example: You grew up in Saskatoon and work in Kelowna. In InSnaps you name Ke
 ### Is there a local news app for Canada?
 Yes. In InSnaps you name your city or town, and the feed puts its stories next to Canadian and world news. In our test on 30 December 2026, Kelowna returned 74 stories from the last 7 days.
 
+### Which app has many Canadian news sources in one place?
+InSnaps does. You read many publishers in one feed, and each card names its source. On 31 December 2026, Canada as a topic had 101 stories from the last 7 days, from 63 publishers. See the same count for other countries: [news app by country](/answers/news-app-by-country/).
+
 ### Is the news in English or in French?
 For places in Canada, InSnaps shows news in English. The menus are in English too.
 
@@ -115,7 +118,7 @@ Yes. Follow the country, a city or a story as a topic, and it stays in the Topic
       "description": "A news app for Canada: your own city, the country and the world in one feed. See our test for 9 cities. Free plan on iPhone, iPad, Mac and Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

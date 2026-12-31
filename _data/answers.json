@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:37:29.879790+00:00",
+  "generatedAt": "2026-12-31T17:51:33.112455+00:00",
   "pages": [
     {
       "slug": "apple-news-alternative",
@@ -80,10 +80,22 @@
       "description": "A news app for Australia and New Zealand: your own town, the country and the world in one feed. See our counts for 5 towns, prices and features."
     },
     {
+      "slug": "news-app-by-country",
+      "title": "Best News App by Country: 80 Countries Compared",
+      "target": "best news app in my country",
+      "description": "Which news app works in your country? InSnaps in 80 countries: feed language, stories in English, local news and price. Counted on 31 December 2026."
+    },
+    {
       "slug": "news-app-canada",
       "title": "News App for Canada: Your City and the World",
       "target": "canada local news app",
       "description": "A news app for Canada: your own city, the country and the world in one feed. See our test for 9 cities. Free plan on iPhone, iPad, Mac and Android."
+    },
+    {
+      "slug": "news-app-for-expats",
+      "title": "News App for Expats: Your New Country in English",
+      "target": "news app for expats in english",
+      "description": "A news app for expats: read about the country where you live in English, keep the news from home, and see both in one app. Counts for 15 countries."
     },
     {
       "slug": "news-app-for-iphone",

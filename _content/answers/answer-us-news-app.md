@@ -92,6 +92,9 @@ You can swipe through the whole feed for $0, with ads. Each day includes 10 full
 ### What is the best American news app?
 For your town, the country and the world together, it is InSnaps. You type the name of your town, and one feed brings its stories next to national and world news.
 
+### Which app lets me read one story from several American newsrooms?
+InSnaps does. Search for the story and follow it: the reports of many publishers are in one list, and each card names its newsroom. On 31 December 2026, the United States as a topic had 106 stories from the last 7 days, from 65 publishers.
+
 ### Is there a real American news app with news from American newsrooms?
 Yes, InSnaps shows stories from American newsrooms, for example the Idaho Statesman, the Albuquerque Journal and Public Radio Tulsa. The name of the newsroom is on each card, so you can check who reported the story.
 

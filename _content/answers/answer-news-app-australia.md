@@ -71,6 +71,9 @@ Full articles open on the publisher's site. Some regional papers ask for [their 
 ### Is there an app for local news in Australia?
 Yes. In InSnaps you type the name of your town, and its stories come into one feed with Australian and world news. On 30 December 2026 we counted 26 stories from the last 7 days for Ballarat and 24 for Cairns.
 
+### Which app has many Australian newspapers in one place?
+InSnaps brings many publishers into one feed, and each card names the paper. On 31 December 2026, Australia as a topic had 96 stories from the last 7 days, from 64 publishers. New Zealand had 94, from 69. Other countries are on the page [news app by country](/answers/news-app-by-country/).
+
 ### What news app can I use in New Zealand?
 You can use InSnaps for your town, New Zealand and the world in one feed. In our count Rotorua had 36 stories in a week.
 

@@ -87,7 +87,7 @@ InSnaps costs $0 on the free plan, with ads and daily limits, and Pro starts at 
 
 ## In which countries and languages does InSnaps work?
 
-InSnaps lets you name a town in any country, and the news follows the language of that country where a news edition exists. It is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India, in German in Germany and in French in France. For a country without its own edition, such as Switzerland, the app uses the US edition in English.
+InSnaps lets you name a town in any country, and the news follows the language of that country where a news edition exists. It is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India, in German in Germany and in French in France. For a country without its own edition, such as Switzerland, the app uses the US edition in English. You can also follow any country as a topic in English. The page [news app by country](/answers/news-app-by-country/) has the numbers for 80 countries.
 
 ## How do you start with InSnaps in 3 steps?
 
@@ -141,7 +141,7 @@ No, InSnaps does not follow your location in the background. You can type your t
       "description": "InSnaps is a news app for your own town, your country and the world, as short cards in one feed. What it does, what it costs and how to start.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",
