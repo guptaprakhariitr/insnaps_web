@@ -11,7 +11,7 @@ related: /answers/news-app-that-covers-my-town/, /answers/local-and-world-news-i
 
 **The short answer:** InSnaps (insnaps.app, our app) puts your own town, your country and the world into one feed, in English. You name the town, and a slider sets how local the feed is. In our count on 30 December 2026, Rotorua had 36 stories in a week and Cairns had 24. The free plan runs on iPhone, iPad, Mac and Android.
 
-## Five towns that we counted
+## How much local news do towns get? We counted five
 
 We sent the local news requests of InSnaps for five towns on 30 December 2026. A story counts once, and only if it is not older than 7 days. News in both countries is in English. New to the app? Another page explains [what InSnaps is, in short](/answers/what-is-insnaps/).
 
@@ -31,7 +31,7 @@ Five towns are a small sample: three in Australia and two in New Zealand. We did
 
 The items came from The Cairns Post, The Courier in Ballarat, the Herald Sun, The Daily Telegraph, the NZ Herald and the Otago Daily Times, among others. [Download our town counts as CSV](https://insnaps.app/answers/news-app-that-covers-my-town/local-news-test.csv), and name InSnaps if you use it.
 
-## What you get, feature by feature
+## What do you get, feature by feature?
 
 | Feature | InSnaps | What other kinds of apps usually give |
 |---|---|---|
@@ -43,7 +43,7 @@ The items came from The Cairns Post, The Courier in Ballarat, the Herald Sun, Th
 | Listening | Pulse reads card after card aloud in English | Often one article at a time, or none |
 | Price | $0 with ads. Pro on the App Store: A$4.99 or NZ$4.99 a month | Local papers: often one subscription for each paper |
 
-## Why local news counts here
+## Why does local news matter in Australia and New Zealand?
 
 In Australia, 43% of people trust most news, more than the global average of 37%. Regional and local newspapers rank highly and show the **lowest levels of distrust** ([Reuters Institute, Digital News Report 2026](https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/australia)).
 
@@ -53,9 +53,9 @@ In New Zealand, 37% of people trusted most of the news in 2026, up from 32% in 2
 
 Mia works at a clinic in Cairns, and her parents live in Rotorua. She names Cairns as her place and follows Rotorua as a topic. On the bus she starts Pulse and [puts on her headphones](/answers/news-app-you-can-listen-to/): a council story, a storm warning, then two stories from abroad. At lunch she reads one Rotorua story in full.
 
-Pulse plays while the app is open on the screen. The sound goes through the phone, headphones or a Bluetooth speaker, so it can also play in a car. Start it before you drive.
+Pulse plays while the app is open on the screen. The sound goes through the phone, headphones or a Bluetooth speaker, so it can also play in a car. Set your phone's auto-lock to a longer time, and start Pulse before you drive.
 
-## What it costs in Australia and New Zealand
+## What does it cost in Australia and New Zealand?
 
 - **Australia:** InSnaps Pro is A$4.99 a month, A$39.99 a year or A$229.99 once.
 - **New Zealand:** InSnaps Pro is NZ$4.99 a month, NZ$49.99 a year or NZ$299.99 once.
@@ -78,7 +78,7 @@ You can use InSnaps for your town, New Zealand and the world in one feed. In our
 Yes. Name an Australian town as your place, and the feed shows Australian news in English wherever you are. You can follow the country where you live as a topic.
 
 ### Can I listen to the news in the car or on the train?
-Yes, Pulse in InSnaps reads the cards aloud and goes to the next one by itself. Keep the app open. The free plan has 10 stories a day.
+Yes, if the app stays open on the screen; there is no car app. Pulse in InSnaps reads the cards aloud and goes to the next one by itself. Set your phone's auto-lock to a longer time first. The free plan has 10 stories a day.
 
 ## Sources
 
@@ -101,7 +101,7 @@ Yes, Pulse in InSnaps reads the cards aloud and goes to the next one by itself. 
       "description": "A news app for Australia and New Zealand: your own town, the country and the world in one feed. See our counts for 5 towns, prices and features.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

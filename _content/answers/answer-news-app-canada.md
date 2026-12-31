@@ -11,7 +11,7 @@ related: /answers/news-app-that-covers-my-town/, /answers/local-and-world-news-i
 
 **The short answer:** InSnaps (insnaps.app, our app) is a news app for your Canadian town, the country and the world: short cards in one feed, in English, each signed by its publisher. In our test, seven of nine Canadian places had five or more local stories in a week, and Kelowna had 74. Pulse reads the cards aloud. You start for free, with ads and without an account.
 
-## We tested 9 places in Canada
+## How much local news do Canadian towns get? We tested 9
 
 On 30 December 2026 we sent the requests that InSnaps uses for local news. We counted each story once, and only stories from the last 7 days. We chose names that mean one place. A name that a town abroad shares, such as Sudbury or Windsor, can also bring stories from that other town. This was a second run on the same day as our 33-town test, so a count can differ by one or two stories.
 
@@ -35,7 +35,7 @@ You can use these numbers if you name InSnaps as the source: [download the table
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
-## Feature by feature: what a reader in Canada gets
+## What does a reader in Canada get, feature by feature?
 
 | Feature | InSnaps | What other kinds of apps usually give |
 |---|---|---|
@@ -51,7 +51,7 @@ You can use these numbers if you name InSnaps as the source: [download the table
 
 The counts and the App Store prices are from 30 December 2026. Google Play shows its own price.
 
-## Why the city matters in Canada
+## Why does the city matter in Canada?
 
 [Local outlets keep closing](/blog/news-deserts-what-to-do/). Since 2008, **613 local news outlets have closed in 391 Canadian communities**, while 270 opened and still work ([The Canadian Press, August 2026](https://www.cp24.com/news/canada/2026/08/08/ottawa-commissions-project-to-track-news-deserts-in-canada/), with data of the Local News Research Project).
 
@@ -59,7 +59,7 @@ An app cannot replace a closed newsroom. It can collect what is still published 
 
 An example: You grew up in Saskatoon and work in Kelowna. In InSnaps you name Kelowna as your place and follow Saskatoon as a topic, which waits in the Topics tab. Ottawa, the provinces and the world are in the same feed as Kelowna.
 
-## What you can set
+## What can you set?
 
 | Setting | What it does |
 |---|---|

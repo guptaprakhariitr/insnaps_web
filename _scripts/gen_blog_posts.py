@@ -582,6 +582,7 @@ def index_html(posts, updated_iso):
       <p>First, what InSnaps is and what it brings you. Then guides on local news, calmer reading, news apps and world events.</p>
       <nav class="blogx-jump" aria-label="Sections">{jump_html} <a href="#roundups">Live roundups</a></nav>
     </header>
+    {get_line("blog_index")}
 
 {sections_html}
 

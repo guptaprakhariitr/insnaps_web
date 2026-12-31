@@ -11,6 +11,7 @@ image_alt: Sarvam AI Series B announcement graphic reading "Announcing Series B,
 image_credit: Sarvam's own announcement graphic for the round. Image: Sarvam AI
 about_name: Sarvam AI
 about_url: https://www.sarvam.ai/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: Bengaluru AI company building multilingual foundation models and voice systems for Indian languages, founded in 2023 by Vivek Raghavan and Pratyush Kumar, and selected under the IndiaAI Mission to build a sovereign foundation model.
 about_same: https://en.wikipedia.org/wiki/Sarvam_AI

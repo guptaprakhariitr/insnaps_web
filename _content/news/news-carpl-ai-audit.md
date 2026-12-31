@@ -11,6 +11,7 @@ image_alt: CARPL.ai product interface showing radiology AI overlays and a model 
 image_credit: CARPL's own product graphic, showing AI overlays on chest imaging and a model-performance dashboard. Image: CARPL.ai
 about_name: CARPL.ai
 about_url: https://carpl.ai/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: Delhi radiology AI platform company that lets hospitals discover, validate, deploy and monitor third-party medical imaging algorithms, incorporated in 2018 and founded by Dr Vidur Mahajan.
 founders: Vidur Mahajan; Harsh Mahajan

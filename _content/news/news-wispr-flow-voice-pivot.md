@@ -11,6 +11,7 @@ image_alt: Wispr Flow Series B announcement graphic
 image_credit: Wispr's own graphic for its Series B. Image: Wispr Flow
 about_name: Wispr
 about_url: https://wisprflow.ai/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: San Francisco company behind Wispr Flow, a voice dictation tool that types into any application, founded in 2021 by Tanay Kothari and Sahaj Garg and originally built around a neural wristband for silent speech.
 founders: Tanay Kothari; Sahaj Garg

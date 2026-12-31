@@ -11,6 +11,7 @@ image_alt: Siddharth Dungarwal presenting the Snitch range on Shark Tank India
 image_credit: Founder Siddharth Dungarwal pitching Snitch on Shark Tank India, the appearance that made the brand widely known. Photo: Shark Tank India / Sony LIV
 about_name: Snitch
 about_url: https://www.snitch.com/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: Bengaluru men's fast-fashion brand founded in 2018 by Siddharth Dungarwal, selling online and through more than 100 own-brand stores across India.
 founders: Siddharth Dungarwal

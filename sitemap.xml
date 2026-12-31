@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://insnaps.app/</loc>
-    <lastmod>2026-12-31T02:03:25+00:00</lastmod>
+    <lastmod>2026-12-31T05:11:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://insnaps.app/live/</loc>
-    <lastmod>2026-12-31T02:03:25+00:00</lastmod>
+    <lastmod>2026-12-31T05:11:26+00:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -25,13 +25,13 @@
   </url>
   <url>
     <loc>https://insnaps.app/blog/</loc>
-    <lastmod>2026-12-31T02:03:25+00:00</lastmod>
+    <lastmod>2026-12-31T05:11:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://insnaps.app/news/</loc>
-    <lastmod>2026-12-31T02:03:25+00:00</lastmod>
+    <lastmod>2026-12-31T05:11:26+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -271,7 +271,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/conflicts/us-cuba/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -361,7 +361,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-australia/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-australia.webp</image:loc></image:image>
@@ -403,7 +403,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/news-app-uk/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-news-app-uk.webp</image:loc></image:image>
@@ -466,7 +466,7 @@
   </url>
   <url>
     <loc>https://insnaps.app/answers/us-news-app/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://insnaps.app/assets/art/a-us-news-app.webp</image:loc></image:image>

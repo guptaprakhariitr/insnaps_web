@@ -11,6 +11,7 @@ image_alt: A Zomato delivery rider standing beside a Yulu DeX electric two-wheel
 image_credit: A delivery rider with a Yulu DeX. Yulu handout image from an earlier Zomato partnership announcement, not the 2026 Yulu Express. Photo: Yulu
 about_name: Yulu
 about_url: https://www.yulu.bike/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: Bengaluru electric mobility company founded in 2017, which rents low-speed electric two-wheelers to gig delivery riders across Indian cities and co-owns the Yuma Energy battery-swapping network.
 founders: Amit Gupta; RK Misra; Naveen Dachuri

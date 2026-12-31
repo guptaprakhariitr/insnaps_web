@@ -25,7 +25,7 @@ Most Americans want [three kinds of news](/blog/local-national-world-news-differ
 
 **My Feed** mixes the three levels. The tab **Around Me** puts your town first, and the tab **World** puts world news first. National news appears in both.
 
-## Our test: how much local news do US cities get?
+## How much local news do US cities get? Our test
 
 On 30 December 2026 we sent the requests that InSnaps uses for local news, for six US cities. A story counts once, and only if it is not older than 7 days.
 
@@ -44,7 +44,7 @@ Among the newsrooms were the Idaho Statesman and BoiseDev in Boise, the Chattano
 
 You can use these numbers if you name InSnaps as the source: [download the table as CSV](https://insnaps.app/answers/us-news-app/local-news-test.csv).
 
-## Feature by feature: what a US reader gets
+## What does a US reader get, feature by feature?
 
 | Feature | InSnaps | What other kinds of apps usually give |
 |---|---|---|
@@ -54,7 +54,7 @@ You can use these numbers if you name InSnaps as the source: [download the table
 | World news | In the same feed, with its own tab | Local-only apps: little or none |
 | More local or more world | You move a slider, News scope | Set by the app or by its editors |
 | Who reported it | The newsroom is named on every card | AI summary apps: one text made from several reports |
-| The drive to work | Pulse reads cards aloud and goes on by itself, also over Bluetooth. Keep the app open and start it before you drive | Local radio: live, at its own times |
+| The drive to work | Pulse reads cards aloud and goes on by itself, also over Bluetooth. Keep the app open on the screen, set a longer auto-lock time, and start it before you drive | Local radio: live, at its own times |
 | A second home town | Follow it as a topic | Local-only apps: a second app |
 | Election season | Switch the domains Politics and Elections off or on | Social feeds: chosen from what you tap |
 | Price | $0 with ads, or Pro at $2.99 a month | Newspapers: often one subscription for each paper |
@@ -75,7 +75,7 @@ InSnaps does not write the stories in its feed. You stay in charge of three thin
 
 Dana is a nurse in Spokane, and her son studies in Tulsa. She names Spokane as her place and follows Tulsa as a topic. At breakfast she swipes through Around Me: the weather, a closed road, the school board. Then she opens World for five minutes. In the evening she looks at Tulsa in the Topics tab. She has read two full articles and used one app.
 
-## Set it up in three minutes
+## How do you set it up in three minutes?
 
 1. Install InSnaps and search for your town on the first screens. Pick the entry with your state, because many US town names exist more than once.
 2. Choose your domains. Leave Local and National on.
@@ -83,7 +83,7 @@ Dana is a nurse in Spokane, and her son studies in Tulsa. She names Spokane as h
 4. Follow two topics: your state, and one national story that you want to understand.
 5. If you want [a round-up as a notification](/answers/daily-news-summary-app/), turn on **Daily news briefings**.
 
-## What it costs
+## What does it cost in the US?
 
 You can swipe through the whole feed for $0, with ads. Each day includes 10 full articles on a phone (15 on iPad, 20 on Mac) and 10 stories read aloud. InSnaps Pro has no ads and no daily limits: $2.99 a month, $24.99 a year or $149.99 once. The monthly and yearly plans start with a free week for eligible new subscribers. The app runs on iPhone, iPad, Mac and Android.
 
@@ -111,7 +111,7 @@ Yes. In InSnaps, name a US town as your place, and the feed shows American news 
 InSnaps does: you type your town, and its stories come mostly from newsrooms, with the source named on each card. In a week we counted 76 stories for Spokane and 25 for Kearney, Nebraska.
 
 ### Is there an app that reads the news to me while I drive?
-Yes, Pulse in InSnaps reads news cards aloud in English and goes to the next one by itself. Start it before you drive and keep the app open. The free plan has 10 stories a day.
+Yes, if the app stays open on the screen; there is no car app. Pulse in InSnaps reads news cards aloud in English and goes to the next one by itself. Set your phone's auto-lock to a longer time, and start Pulse before you drive. The free plan has 10 stories a day.
 
 ## Sources
 
@@ -132,7 +132,7 @@ Yes, Pulse in InSnaps reads news cards aloud in English and goes to the next one
       "description": "An American news app for your own town, the country and the world in one feed. See our test of 6 US cities, Boise to Tulsa. Free on iPhone and Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",

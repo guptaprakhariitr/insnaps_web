@@ -580,6 +580,7 @@ def index_html(pages, updated):
       <span class="qa-kicker">Answers</span>
       <h1>Questions, answered straight.</h1>
       <p class="ans-index-lede">The questions people actually type, each with sources, clear steps and examples. {n} answers, updated {updated_h}.</p>
+      {get}
 {cards}
       <p class="qa-more">Looking for the longer write-ups? <a href="/blog/">Read the guides &rarr;</a></p>
     </div>
@@ -595,6 +596,7 @@ def index_html(pages, updated):
 """.format(ga=GA_ID, app=APP_NAME, site=SITE_URL, ld=json.dumps(ld, ensure_ascii=False),
            nav=NAV, n=len(pages), updated_h=e(updated[:10]), cards=cards,
            banner=smart_banner("/answers/"),
+           get=get_line("answers_index"),
            year=datetime.now(timezone.utc).year, theme=THEME_SCRIPT)
 
 

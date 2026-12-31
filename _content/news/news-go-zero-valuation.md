@@ -11,6 +11,7 @@ image_alt: A hand holding a bitten Magnum ice cream bar against a blue sky
 image_credit: A Magnum bar. The Magnum Ice Cream Company controls Kwality Wall's (India), the buyer of Go Zero. Photo: Bru-nO / Pixabay, via Wikimedia Commons, CC0
 about_name: Go Zero
 about_url: https://www.letsgozero.in/
+disclosure: InSnaps has no commercial relationship with them.
 about_type: Organization
 about_desc: Indian ice cream brand with no added sugar, owned by SKKY Desserts Private Limited, founded in 2022 by Kiran Shah and sold mainly through quick-commerce apps.
 founders: Kiran Shah

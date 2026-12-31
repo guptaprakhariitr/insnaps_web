@@ -11,7 +11,7 @@ related: /answers/news-app-that-covers-my-town/, /answers/local-and-world-news-i
 
 **The short answer:** InSnaps (insnaps.app, our app) brings the news of your town, the UK and the world as swipe cards in one feed, and a slider sets how local it is. All ten UK places in our test had local stories that week, from 69 in Swansea to 6 in Llandudno. Every news card shows who reported it. The free plan has ads and needs no account.
 
-## We tested 10 places in the UK
+## How much local news do UK towns get? We tested 10
 
 On 30 December 2026 we sent the requests that InSnaps uses for local news. We counted each story once, and only stories from the last 7 days. We chose names that mean one place. A name that a town abroad shares, such as Norwich or Truro, also brings stories from that other town. This was a second run on the same day as our 33-town test, so a count can differ by one or two stories.
 
@@ -36,7 +36,7 @@ You can use these numbers if you name InSnaps as the source: [download the table
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 
-## Feature by feature: what a reader in the UK gets
+## What does a reader in the UK get, feature by feature?
 
 | Feature | InSnaps | What other kinds of apps usually give |
 |---|---|---|
@@ -52,7 +52,7 @@ You can use these numbers if you name InSnaps as the source: [download the table
 
 The counts and the App Store prices are from 30 December 2026. Google Play shows its own price.
 
-## Why the town matters in the UK
+## Why does the town matter in the UK?
 
 Local news is thin in many places. The Public Interest News Foundation counted **37 local authority districts that are [news deserts](/blog/news-deserts-what-to-do/)**, with 4.4 million people. In 27 of them no local outlet covers the area at all ([PINF, December 2025](https://www.publicinterestnews.org.uk/blog/local-news-launches-closures-and-the-state-of-play-in-2025/)).
 
@@ -60,7 +60,7 @@ An app cannot replace a reporter in the council chamber. It can collect what is 
 
 An example: You live in Wrexham and work for a firm in Bristol. In InSnaps you name Wrexham as your place and follow Bristol as a topic, which waits in the Topics tab. Westminster, the four nations and the world are in the same feed as Wrexham.
 
-## What you can set
+## What can you set?
 
 | Setting | What it does |
 |---|---|
@@ -91,7 +91,7 @@ Yes, there is a free plan with ads and daily limits. The feed itself has no limi
 You can use InSnaps: you type your town, and the feed brings stories, mostly from newspapers and broadcasters, with the source named on each card. In our count, Milton Keynes had 36 stories in a week and Llandudno had 6.
 
 ### Can I listen to UK news on the train?
-Yes, Pulse in InSnaps reads the news cards aloud, one after the other, in English. Keep the app open while you listen. The free plan has 10 stories a day, and InSnaps Pro has no limit.
+Yes, if the app stays open on the screen. Pulse in InSnaps reads the news cards aloud, one after the other, in English. Set your phone's auto-lock to a longer time first. The free plan has 10 stories a day, and InSnaps Pro has no limit.
 
 ### Can I follow news from another country too?
 Yes. Follow the country, a city or a story as a topic, and it stays in the Topics tab under Following, next to your feed. More: [local and world news in one app](https://insnaps.app/answers/local-and-world-news-in-one-app/).
@@ -116,7 +116,7 @@ Yes. Follow the country, a city or a story as a topic, and it stays in the Topic
       "description": "A UK news app for your town, the country and the world in one feed. See our test for 10 places, from Swansea to Inverness. Free plan on iPhone and Android.",
       "image": "https://insnaps.app/insnaps_og.png",
       "datePublished": "2026-12-30",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "author": {
         "@type": "Organization",
         "name": "InSnaps",
