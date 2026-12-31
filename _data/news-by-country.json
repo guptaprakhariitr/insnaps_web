@@ -271,8 +271,8 @@
    "topic": 99,
    "topic_day": 86,
    "publishers": 57,
-   "town": "Kowloon",
-   "town_week": 11,
+   "town": null,
+   "town_week": null,
    "month": "HK$ 22.00"
   },
   {
@@ -427,8 +427,8 @@
    "topic": 20,
    "topic_day": 9,
    "publishers": 13,
-   "town": null,
-   "town_week": null,
+   "town": "Maribor",
+   "town_week": 63,
    "month": "€2.99"
   },
   {
@@ -440,8 +440,8 @@
    "topic": 100,
    "topic_day": 79,
    "publishers": 75,
-   "town": null,
-   "town_week": null,
+   "town": "Busan",
+   "town_week": 88,
    "month": "KRW 4,400"
   },
   {
@@ -453,8 +453,8 @@
    "topic": 101,
    "topic_day": 79,
    "publishers": 62,
-   "town": null,
-   "town_week": null,
+   "town": "Sapporo",
+   "town_week": 73,
    "month": "¥500"
   },
   {
@@ -466,8 +466,8 @@
    "topic": 78,
    "topic_day": 29,
    "publishers": 30,
-   "town": null,
-   "town_week": null,
+   "town": "Brno",
+   "town_week": 72,
    "month": "CZK 79"
   },
   {
@@ -492,8 +492,8 @@
    "topic": 89,
    "topic_day": 71,
    "publishers": 64,
-   "town": null,
-   "town_week": null,
+   "town": "Jeddah",
+   "town_week": 55,
    "month": "SAR 12.99"
   },
   {
@@ -505,8 +505,8 @@
    "topic": 76,
    "topic_day": 35,
    "publishers": 53,
-   "town": null,
-   "town_week": null,
+   "town": "Kaunas",
+   "town_week": 73,
    "month": "€2.99"
   },
   {
@@ -557,8 +557,8 @@
    "topic": 82,
    "topic_day": 56,
    "publishers": 33,
-   "town": null,
-   "town_week": null,
+   "town": "Braga",
+   "town_week": 45,
    "month": "€2.99"
   },
   {
@@ -596,8 +596,8 @@
    "topic": 86,
    "topic_day": 21,
    "publishers": 53,
-   "town": null,
-   "town_week": null,
+   "town": "Košice",
+   "town_week": 47,
    "month": "€2.99"
   },
   {
@@ -635,8 +635,8 @@
    "topic": 87,
    "topic_day": 50,
    "publishers": 61,
-   "town": null,
-   "town_week": null,
+   "town": "Thessaloniki",
+   "town_week": 58,
    "month": "€2.99"
   },
   {
@@ -648,8 +648,8 @@
    "topic": 83,
    "topic_day": 45,
    "publishers": 52,
-   "town": null,
-   "town_week": null,
+   "town": "Daugavpils",
+   "town_week": 32,
    "month": "€2.99"
   },
   {
@@ -661,8 +661,8 @@
    "topic": 73,
    "topic_day": 47,
    "publishers": 61,
-   "town": null,
-   "town_week": null,
+   "town": "Debrecen",
+   "town_week": 39,
    "month": "HUF 1,490"
   },
   {
@@ -713,8 +713,8 @@
    "topic": 82,
    "topic_day": 36,
    "publishers": 55,
-   "town": null,
-   "town_week": null,
+   "town": "Cluj-Napoca",
+   "town_week": 27,
    "month": "RON 14.99"
   },
   {
@@ -726,8 +726,8 @@
    "topic": 92,
    "topic_day": 42,
    "publishers": 30,
-   "town": null,
-   "town_week": null,
+   "town": "Plovdiv",
+   "town_week": 17,
    "month": "€2.99"
   },
   {
@@ -817,8 +817,8 @@
    "topic": 99,
    "topic_day": 85,
    "publishers": 60,
-   "town": null,
-   "town_week": null,
+   "town": "Bursa",
+   "town_week": 24,
    "month": "TRY 149.99"
   },
   {
@@ -830,8 +830,8 @@
    "topic": 90,
    "topic_day": 46,
    "publishers": 57,
-   "town": null,
-   "town_week": null,
+   "town": "Valparaíso",
+   "town_week": 67,
    "month": "CLP 2,990"
   },
   {
@@ -843,8 +843,8 @@
    "topic": 103,
    "topic_day": 83,
    "publishers": 57,
-   "town": null,
-   "town_week": null,
+   "town": "Kazan",
+   "town_week": 76,
    "month": "RUB 249"
   },
   {

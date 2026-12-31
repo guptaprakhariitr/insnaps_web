@@ -9,7 +9,7 @@ related: /answers/world-news-app/, /answers/news-app-uk/, /answers/local-and-wor
 
 # What is the best European news app?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a European news app for your own town, your country and the world, in one feed of short swipe cards. Each news card names its publisher. Local news comes in the language of the country, and topics that you follow, such as the European Union, open in English. In our test, nine of ten European towns had more than 60 local stories in a week. The free plan needs no account.
+**The short answer:** InSnaps (insnaps.app, our app) is a European news app for your own town, your country and the world, in one feed of short swipe cards. Each news card names its publisher. Local news comes in the language of the country, and topics that you follow, such as the European Union, open in English. Nine of ten towns in our test had more than 60 local stories in a week.
 
 ## Which language will you read?
 

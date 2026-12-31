@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:51:36.789634+00:00",
+  "generatedAt": "2026-12-31T18:02:49.645618+00:00",
   "posts": [
     {
       "slug": "how-to-keep-up-with-current-events",
@@ -11,7 +11,7 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-how-to-keep-up-with-current-events.webp",
-      "words": 1139
+      "words": 1155
     },
     {
       "slug": "interesting-news-every-day",
@@ -47,7 +47,7 @@
       "published_iso": "2026-12-30",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-local-national-world-news-difference.webp",
-      "words": 670
+      "words": 678
     },
     {
       "slug": "news-anxiety",
@@ -83,7 +83,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-compare-how-outlets-cover-a-story.webp",
-      "words": 1164
+      "words": 1181
     },
     {
       "slug": "daily-news-briefing-that-is-not-overwhelming",
@@ -95,7 +95,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-daily-news-briefing-that-is-not-overwhelming.webp",
-      "words": 884
+      "words": 898
     },
     {
       "slug": "follow-a-news-story-across-outlets",
@@ -107,7 +107,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-follow-a-news-story-across-outlets.webp",
-      "words": 1145
+      "words": 1158
     },
     {
       "slug": "local-and-world-news-in-one-place",
@@ -167,7 +167,7 @@
       "published_iso": "2026-12-24",
       "updated_iso": "2026-12-30",
       "image": "https://insnaps.app/assets/art/b-world-news-in-10-minutes-a-day.webp",
-      "words": 916
+      "words": 924
     },
     {
       "slug": "is-your-news-app-personalised",

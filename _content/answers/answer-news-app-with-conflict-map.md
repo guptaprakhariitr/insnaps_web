@@ -9,7 +9,7 @@ related: /conflicts/, /blog/track-a-war-or-conflict-reliably/
 
 # Which news app shows a map of current wars and conflicts?
 
-**The short answer:** InSnaps (insnaps.app, our app) does: it has a world map of conflicts, and each conflict on it leads to the news. Tap a point on the 3D globe or the flat map, and you get a timeline of articles from many publishers, each one named. World news and the news of your own town are in the same app. The map is free, with ads in the app, and you need no account.
+**The short answer:** InSnaps (insnaps.app, our app) does: it has a world map of conflicts, and each conflict on it leads to the news. Tap a point on the 3D globe or the flat map, and you get a timeline of articles from many publishers, each one named. World news and the news of your own town are in the same app. The map is free, with ads in the app.
 
 ## Why do you need a map and the news together?
 

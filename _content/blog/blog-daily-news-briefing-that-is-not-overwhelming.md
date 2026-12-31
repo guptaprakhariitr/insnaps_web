@@ -29,7 +29,7 @@ If you have your hands free, read. If you cook or drive, listen to the radio or 
 Use this pattern for ten stories:
 
 1. **Three about your town or region.** These are the ones that you can act on.
-2. **Three about your country.**
+2. **Three about your country.** If you moved abroad, choose [two countries](/answers/news-app-for-expats/): the new one and the old one.
 3. **Two about the world.**
 4. **One about your work or a hobby.**
 5. **One surprise,** from a subject that you do not normally read. Here is [where to find interesting news](/blog/interesting-news-every-day/).

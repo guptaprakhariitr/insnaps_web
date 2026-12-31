@@ -35,7 +35,7 @@ Pick the length before you open the source. Our [ten-minute routine](https://ins
 ## Decision 3: which stories should you follow?
 
 1. **One near you,** such as a new hospital.
-2. **One in your country,** such as an election or a new law.
+2. **One in your country,** such as an election or a new law. If you live abroad, choose one in your old country too: [news for expats in English](/answers/news-app-for-expats/).
 3. **One in the world** that you want to understand.
 
 In InSnaps you can [search for any subject and follow it as a topic](/blog/follow-a-news-story-across-outlets/). Replace a story when it ends, or when you no longer care.

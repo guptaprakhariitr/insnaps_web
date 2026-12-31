@@ -9,7 +9,7 @@ related: /blog/compare-how-outlets-cover-a-story/, /answers/news-aggregator-app/
 
 # What is the most unbiased news app?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a good choice if you want to judge for yourself: it names the publisher on every card. People choose and write the news, so no app is free of bias. InSnaps shows you who is speaking: a list of 401 publishers says if each one is a wire service, a public broadcaster, a private company or state media. Follow a topic to compare reports, and tap a thumb to see more or less of a publisher.
+**The short answer:** InSnaps (insnaps.app, our app) is a good choice if you want to judge for yourself: it names the publisher on every card. No app is free of bias, so InSnaps shows you who is speaking: a list of 401 publishers says if each one is a wire service, a public broadcaster, a private company or state media. Follow a topic to compare reports.
 
 ## How do you get unbiased news in three steps?
 

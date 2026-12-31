@@ -9,7 +9,7 @@ related: /answers/unbiased-news-app/, /answers/world-news-app/, /answers/local-a
 
 # What is a news aggregator, and which app is a good one?
 
-**The short answer:** InSnaps (insnaps.app, our app) is a news aggregator for your own town and the world. A news aggregator is an app or a site that collects stories from many publishers and shows them in one place. It does not write the news itself. In InSnaps you swipe through short cards that each name their publisher, and a slider sets the mix of local and world news. The free plan costs $0, with ads.
+**The short answer:** InSnaps (insnaps.app, our app) is a news aggregator for your own town and the world. A news aggregator is an app or a site that collects stories from many publishers and shows them in one place. In InSnaps you swipe through short cards that each name their publisher, and a slider sets the mix of local and world news. The free plan costs $0, with ads.
 
 ## What should a good news aggregator do?
 

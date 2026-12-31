@@ -33,7 +33,7 @@ InSnaps brings these eight things together in one app, on iPhone, iPad, Mac and 
 We took the 79 countries and territories with the highest GDP per person (World Bank, 2025) for which the App Store returned a chart of news apps, plus Taiwan, which the World Bank does not list. On 31 December 2026 we did three things (some town counts are from the day before):
 
 1. **Stories in English.** We sent the main request that InSnaps sends when you follow a country as a topic. We counted each headline once, and only from the last 7 days. In the app, a topic shows up to 60 stories at a time and loads new ones when you open it again.
-2. **Local feed.** For 22 countries we also counted the stories that the local feed of the app returns for one town, in the language of the feed.
+2. **Local feed.** For 37 countries we also counted the stories that the local feed of the app returns for one town, in the language of the feed and, in most cases, with the name of the town in that language.
 3. **Price.** We read the monthly price of InSnaps Pro in the App Store of each country.
 
 It was a holiday week. A name can also bring a story that only mentions the country, or one about another thing with the same name: Palau is also the name of a hall in Barcelona. The table shows a town only for countries with their own news edition. A dash means that the table has no town count for that country. A zero means that the search returned no story on that day; follow the town as a topic instead. [Download all numbers as a CSV file](https://insnaps.app/answers/news-app-by-country/news-by-country.csv), and name InSnaps if you use them.
@@ -51,7 +51,7 @@ InSnaps gives you the local news in the language of the country and the wider st
 | Finland | Finnish | 96 | Tampere: 71 | €2.99 |
 | France | French | 100 | Grenoble: 74 | €2.99 |
 | Germany | German | 97 | Heidelberg: 74 | €2.99 |
-| Greece | Greek | 87 | – | €2.99 |
+| Greece | Greek | 87 | Thessaloniki: 58 | €2.99 |
 | Iceland | English (US edition) | 44 | – | US$3.99 |
 | Ireland | English | 85 | Limerick: 77 | €2.99 |
 | Italy | Italian | 99 | Bologna: 87 | €2.99 |
@@ -59,7 +59,7 @@ InSnaps gives you the local news in the language of the country and the wider st
 | Malta | English (US edition) | 59 | – | €2.99 |
 | Netherlands | Dutch | 61 | Groningen: 81 | €2.99 |
 | Norway | Norwegian | 82 | Bergen: 70 | NOK 39 |
-| Portugal | Portuguese | 82 | – | €2.99 |
+| Portugal | Portuguese | 82 | Braga: 45 | €2.99 |
 | Spain | Spanish | 94 | Zaragoza: 82 | €2.99 |
 | Sweden | Swedish | 67 | Malmö: 62 | SEK 39 |
 | Switzerland | English (US edition) | 89 | – | CHF 3.00 |
@@ -72,22 +72,22 @@ InSnaps puts the national news and the world into one feed, and a slider sets th
 | Country | Language of the feed | Country as a topic: stories in English, 7 days | Town that we counted: stories in its local feed, 7 days | Pro, per month |
 |---|---|---|---|---|
 | Albania | English (US edition) | 26 | – | US$3.99 |
-| Bulgaria | Bulgarian | 92 | – | €2.99 |
+| Bulgaria | Bulgarian | 92 | Plovdiv: 17 | €2.99 |
 | Croatia | English (US edition) | 50 | – | €2.99 |
-| Czechia | Czech | 78 | – | CZK 79 |
+| Czechia | Czech | 78 | Brno: 72 | CZK 79 |
 | Estonia | English (US edition) | 78 | – | €2.99 |
-| Hungary | Hungarian | 73 | – | HUF 1,490 |
+| Hungary | Hungarian | 73 | Debrecen: 39 | HUF 1,490 |
 | Kazakhstan | English (US edition) | 93 | – | KZT 1,790 |
-| Latvia | Latvian | 83 | – | €2.99 |
-| Lithuania | Lithuanian | 76 | – | €2.99 |
+| Latvia | Latvian | 83 | Daugavpils: 32 | €2.99 |
+| Lithuania | Lithuanian | 76 | Kaunas: 73 | €2.99 |
 | Montenegro | English (US edition) | 27 | – | €2.99 |
 | Poland | Polish | 95 | Gdańsk: 74 | PLN 14.99 |
-| Romania | Romanian | 82 | – | RON 14.99 |
-| Russia | Russian | 103 | – | RUB 249 |
+| Romania | Romanian | 82 | Cluj-Napoca: 27 | RON 14.99 |
+| Russia | Russian | 103 | Kazan: 76 | RUB 249 |
 | Serbia | English (US edition) | 60 | – | €2.99 |
-| Slovakia | Slovak | 86 | – | €2.99 |
-| Slovenia | Slovenian | 20 | – | €2.99 |
-| Turkey | Turkish | 99 | – | TRY 149.99 |
+| Slovakia | Slovak | 86 | Košice: 47 | €2.99 |
+| Slovenia | Slovenian | 20 | Maribor: 63 | €2.99 |
+| Turkey | Turkish | 99 | Bursa: 24 | TRY 149.99 |
 
 ## What is a good news app in Asia and the Pacific?
 
@@ -97,8 +97,8 @@ InSnaps has English feeds for Singapore, Malaysia, Australia and New Zealand. Fo
 |---|---|---|---|---|
 | [Australia](/answers/news-app-australia/) | English | 96 | Cairns: 24 | A$4.99 |
 | Brunei Darussalam | English (US edition) | 12 | – | US$2.99 |
-| Hong Kong | Chinese | 99 | Kowloon: 11 | HK$ 22.00 |
-| Japan | Japanese | 101 | – | ¥500 |
+| Hong Kong | Chinese | 99 | – | HK$ 22.00 |
+| Japan | Japanese | 101 | Sapporo: 73 | ¥500 |
 | Macau | English (US edition) | 81 | – | US$2.99 |
 | Malaysia | English | 83 | – | RM14.90 |
 | Maldives | English (US edition) | 80 | – | US$2.99 |
@@ -106,7 +106,7 @@ InSnaps has English feeds for Singapore, Malaysia, Australia and New Zealand. Fo
 | [New Zealand](/answers/news-app-australia/) | English | 94 | Rotorua: 36 | NZ$4.99 |
 | Palau | English (US edition) | 9 | – | US$2.99 |
 | Singapore | English | 92 | Tampines: 24 | S$ 3.98 |
-| South Korea | Korean | 100 | – | KRW 4,400 |
+| South Korea | Korean | 100 | Busan: 88 | KRW 4,400 |
 | Taiwan | Chinese | 104 | – | NT$90.00 |
 
 ## What is a good news app in the Gulf and the Middle East?
@@ -120,7 +120,7 @@ InSnaps suits a region where many readers come from abroad: follow the country w
 | Kuwait | English (US edition) | 70 | – | US$2.99 |
 | Oman | English (US edition) | 69 | – | US$2.99 |
 | Qatar | English (US edition) | 82 | – | QAR 9.99 |
-| Saudi Arabia | Arabic | 89 | – | SAR 12.99 |
+| Saudi Arabia | Arabic | 89 | Jeddah: 55 | SAR 12.99 |
 | UAE | Arabic | 51 | Dubai: 81 | AED 12.99 |
 
 ## What is a good news app in the Americas and the Caribbean?
@@ -136,7 +136,7 @@ InSnaps covers a small island and the large neighbor in one feed. Follow Barbado
 | Bermuda | English (US edition) | 48 | – | US$2.99 |
 | [Canada](/answers/news-app-canada/) | English | 101 | Kelowna: 74 | C$3.99 |
 | Cayman Islands | English (US edition) | 47 | – | US$2.99 |
-| Chile | Spanish | 90 | – | CLP 2,990 |
+| Chile | Spanish | 90 | Valparaíso: 67 | CLP 2,990 |
 | Costa Rica | English (US edition) | 35 | – | US$2.99 |
 | Dominica | English (US edition) | 25 | – | US$2.99 |
 | Grenada | English (US edition) | 29 | – | US$2.99 |
@@ -164,7 +164,7 @@ InSnaps gives island readers the world news in English, and the island itself as
 
 The United States had 106 stories, Israel 106 and Taiwan 104. One search returns about 100 stories at most, so the largest countries have more than the table shows. The fewest were in Nauru, with 2.
 
-We counted local news separately. In the 22 countries where we counted a town, half of the towns had 72 or more stories in their local feed in a week. For more places, see [local news by town](/answers/local-news-by-town/).
+We counted local news separately. In the 37 countries where we counted a town, half of the towns had 70 or more stories in their local feed in a week. For more places, see [local news by town](/answers/local-news-by-town/).
 
 ## How do you set InSnaps up for your country?
 

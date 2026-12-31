@@ -22,7 +22,7 @@ Following a story well means three things:
 
 Most people search for a story with the words in today's headline. Headlines change daily, so the search breaks. Use the words that stay the same for the whole life of the story:
 
-- **The place:** a country, a city, a river, a district.
+- **The place:** a country, a city, a river, a district. For a country, first look at [how much news in English it has](/answers/news-app-by-country/).
 - **The actor:** a company, a court, a ministry, a named bill.
 - **The thing:** "election", "trade dispute", "ceasefire", "merger", "strike".
 

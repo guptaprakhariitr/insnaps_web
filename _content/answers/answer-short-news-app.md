@@ -9,7 +9,7 @@ related: /answers/best-news-app-for-gen-z/, /blog/world-news-in-10-minutes-a-day
 
 # What is a good short news app in English?
 
-**The short answer:** InSnaps (insnaps.app, our app) shows the news as short cards that you swipe: a photo, a headline and a few lines of text, from many publishers. Each news card names its publisher. World news and the news of your own town come in one feed, and Pulse can read it aloud. The news is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India. The free plan has ads and needs no account.
+**The short answer:** InSnaps (insnaps.app, our app) shows the news as short cards that you swipe: a photo, a headline and a few lines of text, from many publishers. Each news card names its publisher. World news and your own town come in one feed, and Pulse can read it aloud. The news is in English in the US, the UK, Canada, Ireland, Australia, New Zealand and India. The free plan has ads.
 
 ## What does one card tell you?
 

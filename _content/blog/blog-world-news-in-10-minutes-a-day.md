@@ -24,7 +24,7 @@ A short routine also suits how people live. The Reuters Institute found in 2026 
 
 Priya is an invented reader who takes the 8:10 train.
 
-- **8:10:** she looks at about twenty headlines. Four are about her town, six about her country and ten about the world.
+- **8:10:** she looks at about twenty headlines. Four are about her town, six about her country and ten about the world. She also follows [one other country in English](/answers/news-app-by-country/).
 - **8:14:** she opens a report about a drought, because she does not know why grain prices rise.
 - **8:19:** she checks two running stories, an election and a peace talk. Only the election has news.
 - **8:20:** she closes the app.

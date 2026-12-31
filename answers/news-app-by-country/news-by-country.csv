@@ -10,34 +10,34 @@ Barbados,English (US edition),41,19,23,,,US$3.99,2026-12-31
 Belgium,French,57,19,44,Liège,73,€2.99,2026-12-31
 Bermuda,English (US edition),48,27,15,,,US$2.99,2026-12-31
 Brunei Darussalam,English (US edition),12,4,9,,,US$2.99,2026-12-31
-Bulgaria,Bulgarian,92,42,30,,,€2.99,2026-12-31
+Bulgaria,Bulgarian,92,42,30,Plovdiv,17,€2.99,2026-12-31
 Canada,English,101,91,63,Kelowna,74,C$3.99,2026-12-31
 Cayman Islands,English (US edition),47,15,11,,,US$2.99,2026-12-31
-Chile,Spanish,90,46,57,,,"CLP 2,990",2026-12-31
+Chile,Spanish,90,46,57,Valparaíso,67,"CLP 2,990",2026-12-31
 Costa Rica,English (US edition),35,12,15,,,US$2.99,2026-12-31
 Croatia,English (US edition),50,20,24,,,€2.99,2026-12-31
 Cyprus,English (US edition),86,65,28,,,€2.99,2026-12-31
-Czechia,Czech,78,29,30,,,CZK 79,2026-12-31
+Czechia,Czech,78,29,30,Brno,72,CZK 79,2026-12-31
 Denmark,Danish,53,13,44,Aarhus,0,DKK 29,2026-12-31
 Dominica,English (US edition),25,12,9,,,US$2.99,2026-12-31
 Estonia,English (US edition),78,35,42,,,€2.99,2026-12-31
 Finland,Finnish,96,15,64,Tampere,71,€2.99,2026-12-31
 France,French,100,80,52,Grenoble,74,€2.99,2026-12-31
 Germany,German,97,66,69,Heidelberg,74,€2.99,2026-12-31
-Greece,Greek,87,50,61,,,€2.99,2026-12-31
+Greece,Greek,87,50,61,Thessaloniki,58,€2.99,2026-12-31
 Grenada,English (US edition),29,9,10,,,US$2.99,2026-12-31
 Guyana,English (US edition),77,50,23,,,US$2.99,2026-12-31
-Hong Kong,Chinese,99,86,57,Kowloon,11,HK$ 22.00,2026-12-31
-Hungary,Hungarian,73,47,61,,,"HUF 1,490",2026-12-31
+Hong Kong,Chinese,99,86,57,,,HK$ 22.00,2026-12-31
+Hungary,Hungarian,73,47,61,Debrecen,39,"HUF 1,490",2026-12-31
 Iceland,English (US edition),44,21,25,,,US$3.99,2026-12-31
 Ireland,English,85,59,45,Limerick,77,€2.99,2026-12-31
 Israel,Hebrew,106,98,40,Haifa,53,₪9.90,2026-12-31
 Italy,Italian,99,70,68,Bologna,87,€2.99,2026-12-31
-Japan,Japanese,101,79,62,,,¥500,2026-12-31
+Japan,Japanese,101,79,62,Sapporo,73,¥500,2026-12-31
 Kazakhstan,English (US edition),93,38,42,,,"KZT 1,790",2026-12-31
 Kuwait,English (US edition),70,42,36,,,US$2.99,2026-12-31
-Latvia,Latvian,83,45,52,,,€2.99,2026-12-31
-Lithuania,Lithuanian,76,35,53,,,€2.99,2026-12-31
+Latvia,Latvian,83,45,52,Daugavpils,32,€2.99,2026-12-31
+Lithuania,Lithuanian,76,35,53,Kaunas,73,€2.99,2026-12-31
 Luxembourg,English (US edition),60,30,22,,,€2.99,2026-12-31
 Macau,English (US edition),81,50,19,,,US$2.99,2026-12-31
 Malaysia,English,83,78,51,,,RM14.90,2026-12-31
@@ -54,17 +54,17 @@ Oman,English (US edition),69,35,52,,,US$2.99,2026-12-31
 Palau,English (US edition),9,6,6,,,US$2.99,2026-12-31
 Panama,English (US edition),88,54,74,,,US$2.99,2026-12-31
 Poland,Polish,95,52,56,Gdańsk,74,PLN 14.99,2026-12-31
-Portugal,Portuguese,82,56,33,,,€2.99,2026-12-31
+Portugal,Portuguese,82,56,33,Braga,45,€2.99,2026-12-31
 Qatar,English (US edition),82,51,61,,,QAR 9.99,2026-12-31
-Romania,Romanian,82,36,55,,,RON 14.99,2026-12-31
-Russia,Russian,103,83,57,,,RUB 249,2026-12-31
-Saudi Arabia,Arabic,89,71,64,,,SAR 12.99,2026-12-31
+Romania,Romanian,82,36,55,Cluj-Napoca,27,RON 14.99,2026-12-31
+Russia,Russian,103,83,57,Kazan,76,RUB 249,2026-12-31
+Saudi Arabia,Arabic,89,71,64,Jeddah,55,SAR 12.99,2026-12-31
 Serbia,English (US edition),60,25,37,,,€2.99,2026-12-31
 Seychelles,English (US edition),34,16,21,,,US$2.99,2026-12-31
 Singapore,English,92,65,66,Tampines,24,S$ 3.98,2026-12-31
-Slovakia,Slovak,86,21,53,,,€2.99,2026-12-31
-Slovenia,Slovenian,20,9,13,,,€2.99,2026-12-31
-South Korea,Korean,100,79,75,,,"KRW 4,400",2026-12-31
+Slovakia,Slovak,86,21,53,Košice,47,€2.99,2026-12-31
+Slovenia,Slovenian,20,9,13,Maribor,63,€2.99,2026-12-31
+South Korea,Korean,100,79,75,Busan,88,"KRW 4,400",2026-12-31
 Spain,Spanish,94,68,63,Zaragoza,82,€2.99,2026-12-31
 St. Kitts and Nevis,English (US edition),45,15,11,,,US$2.99,2026-12-31
 St. Lucia,English (US edition),34,15,8,,,US$2.99,2026-12-31
@@ -73,7 +73,7 @@ Sweden,Swedish,67,11,47,Malmö,62,SEK 39,2026-12-31
 Switzerland,English (US edition),89,48,61,,,CHF 3.00,2026-12-31
 Taiwan,Chinese,104,67,64,,,NT$90.00,2026-12-31
 Trinidad and Tobago,English (US edition),63,14,37,,,US$2.99,2026-12-31
-Turkey,Turkish,99,85,60,,,TRY 149.99,2026-12-31
+Turkey,Turkish,99,85,60,Bursa,24,TRY 149.99,2026-12-31
 Turks and Caicos Islands,English (US edition),11,1,6,,,US$2.99,2026-12-31
 UAE,Arabic,51,27,43,Dubai,81,AED 12.99,2026-12-31
 United Kingdom,English,74,52,46,Swansea,69,£2.99,2026-12-31

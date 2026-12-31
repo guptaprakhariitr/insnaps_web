@@ -36,7 +36,7 @@ InSnaps (insnaps.app, our app) is [made for this mix](/answers/what-is-insnaps/)
 
 1. **News scope,** a slider from Local to World.
 2. **Around Me and World,** two tabs, if you want only one level.
-3. **Topics.** Follow a second town, a country or a story. In Europe, this is also a way to read [news about your country in English](/answers/european-news-app/).
+3. **Topics.** Follow a second town, a country or a story. In Europe, this is also a way to read [news about your country in English](/answers/european-news-app/). We counted [the English news of 80 countries](/answers/news-app-by-country/).
 
 Local and national stories get a 3× boost in the order, so world stories do not hide those from your town. Here is [how to set the mix in five minutes](https://insnaps.app/blog/local-and-world-news-in-one-place/).
 

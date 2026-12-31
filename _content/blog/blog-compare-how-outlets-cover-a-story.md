@@ -18,7 +18,7 @@ Aim for variety in type, not only in politics:
 
 - **A wire service** (such as Reuters, AP or AFP). Wire copy is written for many clients, so it tends to be plain and fact-first. It is a good baseline.
 - **A national outlet from the country where it happened.** It knows the context and the local names.
-- **An outlet from another country.** It shows what the story looks like from outside.
+- **An outlet from another country.** It shows what the story looks like from outside. English is enough for most places: see [how many English stories 80 countries have in a week](/answers/news-app-by-country/).
 - **A specialist outlet** if the story is technical: a trade publication, a science desk, a legal news site.
 - **A local outlet** if the event happened in a specific town.
 

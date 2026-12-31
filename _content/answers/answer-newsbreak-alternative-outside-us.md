@@ -9,13 +9,13 @@ related: /answers/news-app-that-covers-my-town/
 
 # What is a good NewsBreak alternative outside the US?
 
-**The short answer:** InSnaps (insnaps.app, our app) is made for this: you name your town in any country, and its stories share one feed of swipe cards with your country and the world. Each news card names its publisher, and Pulse reads the cards aloud. NewsBreak is built for local news in the United States, and Apple does not list it in Canada, the UK, Ireland, Australia, New Zealand or India. You can start for free, with ads and without an account.
+**The short answer:** InSnaps (insnaps.app, our app) is made for this: you name your town in any country, and its stories share one feed of cards with your country and the world. Each news card names its publisher, and Pulse reads the cards aloud. NewsBreak is built for local news in the United States, and Apple does not list it in Canada, the UK, Ireland, Australia, New Zealand or India. InSnaps is free with ads.
 
 ## Can you use NewsBreak in your country?
 
 On 28 December 2026 we looked up NewsBreak in Apple's store for seven countries. It is in the US store. It is not in the stores of Canada, the UK, Ireland, Australia, New Zealand or India. The App Store listing itself speaks to "locals across the U.S."
 
-Google Play shows a page for the app in more countries, but the listing is about local news in the US. Other apps leave countries out too: see [what works on Android and in Europe](/answers/apple-news-alternative/).
+Google Play shows a page for the app in more countries, but the listing is about local news in the US. In InSnaps you can name a town in any country, and follow any country as a topic in English: see [our count for 80 countries](/answers/news-app-by-country/).
 
 ## What does InSnaps give you outside the US?
 
