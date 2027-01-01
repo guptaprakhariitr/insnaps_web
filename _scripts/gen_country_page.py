@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = json.load(open(os.path.join(ROOT, "_data", "news-by-country.json"), encoding="utf-8"))
 R, day = D["countries"], D["day_text"]
 B = {r["cc"]: r for r in R}
-PAGE = {"us": "us-news-app", "gb": "news-app-uk", "ca": "news-app-canada", "au": "news-app-australia", "nz": "news-app-australia"}
+PAGE = {"us": "us-news-app", "gb": "news-app-uk", "ca": "news-app-canada", "au": "news-app-australia", "nz": "news-app-australia", "ie": "news-app-ireland"}
 REGIONS = [
     ("western-europe", "What is a good news app in Western and Northern Europe?",
      "InSnaps gives you the local news in the language of the country and the wider story in English. Set Graz or Malmö as your town, then follow Austria or Sweden as a topic. "

@@ -58,7 +58,7 @@ In 2026, **42% of people in 48 markets said that they sometimes or often avoid t
 
 - **Free plan:** the full feed, all 32 topic domains and the conflict map, with ads. Each day you can open 10 full articles on a phone (15 on iPad, 20 on Mac) and hear 10 narrated stories.
 - **InSnaps Pro** removes the ads and the daily limits: $2.99/month, $24.99/year or $149.99 lifetime in the US.
-- **Languages:** in [the US](/answers/us-news-app/), [the UK](/answers/news-app-uk/), [Canada](/answers/news-app-canada/), Ireland, [Australia and New Zealand](/answers/news-app-australia/) and India the news is in English. In many other countries, such as [most of Europe](/answers/european-news-app/), it follows the main language of the country. The menus are in English.
+- **Languages:** in [the US](/answers/us-news-app/), [the UK](/answers/news-app-uk/), [Canada](/answers/news-app-canada/), [Ireland](/answers/news-app-ireland/), [Australia and New Zealand](/answers/news-app-australia/) and India the news is in English. In many other countries, such as [most of Europe](/answers/european-news-app/), it follows the main language of the country. The menus are in English.
 
 ## FAQ
 

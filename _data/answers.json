@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:30:08.338238+00:00",
+  "generatedAt": "2027-01-01T05:49:27.890872+00:00",
   "pages": [
     {
       "slug": "apple-news-alternative",
@@ -108,6 +108,12 @@
       "title": "Best News App for Students: Short, Free, Read Aloud",
       "target": "news app for students",
       "description": "A free news app for students: short cards, 32 subjects to switch on or off, stories read aloud, and a 10-minute plan to keep up with current events."
+    },
+    {
+      "slug": "news-app-ireland",
+      "title": "News App for Ireland: Your Town, Ireland and the World",
+      "target": "best news app ireland",
+      "description": "A news app for Ireland: your own town, all of Ireland and the world in one feed of short cards. See our story counts for 9 Irish towns, and the price."
     },
     {
       "slug": "news-app-like-tiktok",

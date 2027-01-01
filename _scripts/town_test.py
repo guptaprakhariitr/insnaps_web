@@ -26,6 +26,7 @@ MORE = {
     "GB": ["Wrexham", "Inverness", "Swansea", "Doncaster", "Huddersfield", "Grimsby", "Llandudno", "Kirkcaldy", "Milton Keynes", "Enniskillen"],
     "CA": ["Red Deer", "Kamloops", "Moncton", "Thunder Bay", "Lethbridge", "Kelowna", "Fredericton", "Saskatoon", "Whitehorse", "Medicine Hat"],
     "US": ["Boise", "Chattanooga", "Tulsa", "Spokane", "Albuquerque", "Sioux Falls", "Anchorage", "Asheville", "Baton Rouge", "El Paso"],
+    "IE": ["Galway", "Cork", "Limerick", "Tralee", "Sligo", "Letterkenny", "Dundalk", "Athlone", "Kilkenny", "Ennis"],
     "EU": {"DE": ["Heidelberg"], "FR": ["Grenoble"], "NL": ["Groningen"], "NO": ["Bergen"], "SE": ["Uppsala"], "ES": ["Zaragoza"], "IT": ["Bologna"],
            "IE": ["Galway"], "DK": ["Aarhus"], "PL": ["Gdańsk"]}}
 fold = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower().replace("ø", "o")) if not unicodedata.combining(c))

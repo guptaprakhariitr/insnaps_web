@@ -1,0 +1,242 @@
+{
+ "tested": "2027-01-01",
+ "towns": [
+  {
+   "town": "Galway",
+   "cc": "IE",
+   "week": 91,
+   "day": 20,
+   "geo": 70,
+   "named": 87,
+   "publishers": 11,
+   "sample": [
+    "‘A pure gentleman’ — Tributes pour for Galway man who died in farming incident - Irish Independent",
+    "Galway’s Fitzy takes on country music royalty in RTÉ showdown - Connacht Tribune",
+    "Plans lodged for new estate in Claregalway - Galway Bay FM",
+    "Galway's New Year's Eve family party on Forster Street starts at 6pm, with the countdown at 8.30pm - Galway Daily"
+   ],
+   "who": [
+    "Afloat",
+    "BreakingNews.ie",
+    "Connacht Tribune",
+    "Galway Advertiser",
+    "Galway Bay FM",
+    "Galway Daily",
+    "Irish American News",
+    "Irish Independent",
+    "RTE.ie",
+    "The Journal",
+    "Tuam Herald"
+   ]
+  },
+  {
+   "town": "Cork",
+   "cc": "IE",
+   "week": 117,
+   "day": 34,
+   "geo": 71,
+   "named": 105,
+   "publishers": 11,
+   "sample": [
+    "Cork City Council in 'bizarre' situation over taking charge of potholed estate - echo live",
+    "Ronan O'Gara: Feeling, and needing, the love of a Christmas in Cork - Irish Examiner",
+    "Man jailed after assault on teen in Cork city - echo live",
+    "More than 16,000 patients treated without beds in Cork in 2026 - echo live"
+   ],
+   "who": [
+    "BreakingNews.ie",
+    "Cork Beo",
+    "Irish Examiner",
+    "Irish Independent",
+    "RIP.ie",
+    "SportsJOE.ie",
+    "The Avondhu Newspaper",
+    "The Irish Times",
+    "The Southern Star",
+    "echo live",
+    "news.corksafetyalerts.com"
+   ]
+  },
+  {
+   "town": "Limerick",
+   "cc": "IE",
+   "week": 87,
+   "day": 28,
+   "geo": 55,
+   "named": 78,
+   "publishers": 15,
+   "sample": [
+    "Cork, Limerick, Tipperary and Waterford under yellow snow and ice warning - BreakingNews.ie",
+    "Garda appeal for missing man stood down following discovery of body - Limerick Post",
+    "Clare woman with deep Limerick roots to lead Network Ireland Limerick in 2027 - Limerick.ie",
+    "Over €300,000 paid to Limerick farmers under beef weighing scheme - Limerick Post"
+   ],
+   "who": [
+    "BreakingNews.ie",
+    "Chelmsford Weekly News",
+    "Clare Echo",
+    "Cork Beo",
+    "I Love Limerick",
+    "Ireland Live News",
+    "Irish Independent",
+    "Limerick Leader",
+    "Limerick Post",
+    "Limerick's Live 95",
+    "Limerick.ie",
+    "The Irish Times"
+   ]
+  },
+  {
+   "town": "Tralee",
+   "cc": "IE",
+   "week": 33,
+   "day": 7,
+   "geo": 33,
+   "named": 9,
+   "publishers": 2,
+   "sample": [
+    "Here’s Where Residential Property Was Sold Around Tralee In November - Tralee Today",
+    "PHOTOS: Christmas Panto ‘Rapunzel’ Proves Another Hit With Siamsa Audiences - Tralee Today",
+    "Finance: New Tax Rules And A New Investment Account Make 2027 The Year To Review Your Finances - Tralee Today",
+    "Johnny’s Cottage Take Show To Siamsa Tíre Stage For Women’s Christmas - Tralee Today"
+   ],
+   "who": [
+    "Radio Kerry",
+    "Tralee Today"
+   ]
+  },
+  {
+   "town": "Sligo",
+   "cc": "IE",
+   "week": 29,
+   "day": 11,
+   "geo": 25,
+   "named": 24,
+   "publishers": 6,
+   "sample": [
+    "Sligo community groups urged to plan early for year ahead and set clear ambitions - Irish Independent",
+    "Sligo nurse brings patient safety expertise to international stage at Bankok medical congress - Irish Independent",
+    "Sligo learners urged to apply for fully funded ATU digital and cybersecurity courses - Irish Independent",
+    "Top runner Petrova departs North Sligo for Mayo - PressReader"
+   ],
+   "who": [
+    "Irish Independent",
+    "Ocean FM",
+    "PressReader",
+    "RIP.ie",
+    "RTE.ie",
+    "Shannonside"
+   ]
+  },
+  {
+   "town": "Letterkenny",
+   "cc": "IE",
+   "week": 13,
+   "day": 2,
+   "geo": 12,
+   "named": 5,
+   "publishers": 3,
+   "sample": [
+    "Letterkenny hotel, bar and restaurant plans refused on appeal - Donegal News",
+    "Visiting restrictions in place at Letterkenny Hospital amid pressure on emergency department - Irish Independent",
+    "A window to the past – Woodland NS, Letterkenny - Donegal News",
+    "Letterkenny AC celebrates another outstanding year - Donegal News"
+   ],
+   "who": [
+    "Donegal Live",
+    "Donegal News",
+    "Irish Independent"
+   ]
+  },
+  {
+   "town": "Dundalk",
+   "cc": "IE",
+   "week": 74,
+   "day": 40,
+   "geo": 70,
+   "named": 7,
+   "publishers": 5,
+   "sample": [
+    "Dundalk, Pasadena Men Arrested After Glen Burnie Drug Seizure - Patch",
+    "Dundalk Community Calendar: December 31 - Dundalk Eagle",
+    "Baltimore Man Charged In Christmas Robbery In Dundalk - Patch",
+    "Go ahead given for Simon apartments in Dundalk despite local opposition - Louth Live"
+   ],
+   "who": [
+    "Dundalk Eagle",
+    "Ireland Live News",
+    "Irish Independent",
+    "Louth Live",
+    "Patch"
+   ]
+  },
+  {
+   "town": "Athlone",
+   "cc": "IE",
+   "week": 10,
+   "day": 5,
+   "geo": 5,
+   "named": 6,
+   "publishers": 6,
+   "sample": [
+    "Gardaí issue urgent appeal for information on missing Westmeath man (46) last seen in Athlone - Irish Independent",
+    "Gardai ‘concerned’ over man missing from Athlone - Shannonside",
+    "Athlone Town sign defender Feilim Dikcius from St Patrick’s Athletic - extratime.com",
+    "Exciting winger makes Athlone Town return - Westmeath Independent"
+   ],
+   "who": [
+    "Athlone News",
+    "Irish Independent",
+    "Shannonside",
+    "Westmeath Independent",
+    "extratime.com",
+    "https://northernnews.co.za/"
+   ]
+  },
+  {
+   "town": "Kilkenny",
+   "cc": "IE",
+   "week": 44,
+   "day": 15,
+   "geo": 20,
+   "named": 37,
+   "publishers": 8,
+   "sample": [
+    "Dunnes Stores has announced a data breach that could affect customers in Carlow and Kilkenny - KCLR 96FM",
+    "Major funding boost for school in Kilkenny for safety measures - KCLR 96FM",
+    "What €250,000 can buy you in Kildare, Carlow and Kilkenny - Irish Independent",
+    "Kilkenny man opens up about being raped at 16 in bid to save vital mental health service - Irish Independent"
+   ],
+   "who": [
+    "Balls.ie",
+    "Ireland Live News",
+    "Irish Independent",
+    "KCLR 96FM",
+    "Kilkenny Live",
+    "PressReader",
+    "RIP.ie",
+    "RTE.ie"
+   ]
+  },
+  {
+   "town": "Ennis",
+   "cc": "IE",
+   "week": 30,
+   "day": 11,
+   "geo": 29,
+   "named": 5,
+   "publishers": 3,
+   "sample": [
+    "Judge returns Ennis man (72) charged with 24 counts of rape to trial to Central Criminal Court - Clare Echo",
+    "Hopes Ennis Town Bus Service Can Keep Momentum Rolling In 2027 - Clare FM",
+    "Francis Morrissey neé Neylon – Kilmaley and Ennis - Clare FM",
+    "Three beggars in Ennis arrested over Christmas - Clare Echo"
+   ],
+   "who": [
+    "Clare Echo",
+    "Clare FM",
+    "The Clare Champion"
+   ]
+  }
+ ]
+}

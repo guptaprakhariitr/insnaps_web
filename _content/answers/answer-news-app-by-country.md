@@ -53,7 +53,7 @@ InSnaps gives you the local news in the language of the country and the wider st
 | Germany | German | 97 | Heidelberg: 74 | €2.99 |
 | Greece | Greek | 87 | Thessaloniki: 58 | €2.99 |
 | Iceland | English (US edition) | 44 | – | US$3.99 |
-| Ireland | English | 85 | Limerick: 77 | €2.99 |
+| [Ireland](/answers/news-app-ireland/) | English | 85 | Limerick: 77 | €2.99 |
 | Italy | Italian | 99 | Bologna: 87 | €2.99 |
 | Luxembourg | English (US edition) | 60 | – | €2.99 |
 | Malta | English (US edition) | 59 | – | €2.99 |
