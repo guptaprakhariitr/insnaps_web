@@ -2,7 +2,7 @@
   {
     "slug": "ukraine-russia",
     "title": "Ukraine-Russia War",
-    "seoTitle": "Ukraine War Map December 2026: Is the War Over? | InSnaps",
+    "seoTitle": "Ukraine War Map January 2027: Is the War Over? | InSnaps",
     "h1": "Ukraine War: Is It Over, and Who Controls What",
     "region": "Europe",
     "status": "Active War",
@@ -12,13 +12,21 @@
       "Ukraine",
       "Russia"
     ],
-    "summary": "No, the war in Ukraine is not over. A 48-hour New Year truce was due to start on 30 December 2026. A map, who holds which towns and a timeline.",
+    "summary": "No, the war in Ukraine is not over. A 48-hour New Year truce ends late on 1 January 2027. A map, who holds which towns and a timeline.",
     "startYear": 2014,
     "escalationYear": 2022,
     "deepLink": "insnaps://conflict/ukraine-russia",
-    "reviewed": "30 December 2026",
+    "reviewed": "1 January 2027",
     "detail": "ukraine-russia.html",
     "sources": [
+      [
+        "RFE/RL, truce violations (1 January 2027)",
+        "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+      ],
+      [
+        "ABC News (Australia), truce accusations and prisoner exchange (1 January 2027)",
+        "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+      ],
       [
         "Al Jazeera, attacks before the New Year truce (30 December 2026)",
         "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
@@ -1835,7 +1843,7 @@
   {
     "slug": "afghanistan",
     "title": "Afghanistan Conflict",
-    "seoTitle": "Is Afghanistan Still at War? Taliban, Pakistan Strikes, Timeline | InSnaps",
+    "seoTitle": "Is Afghanistan Still at War? Taliban, Pakistan, Timeline | InSnaps",
     "h1": "Afghanistan Conflict: Is It Still a War, and Who Is Fighting?",
     "region": "Asia",
     "status": "Border Conflict With Pakistan",
@@ -2015,7 +2023,7 @@
   {
     "slug": "iran-tensions",
     "title": "US War With Iran",
-    "seoTitle": "Is the US at War With Iran Right Now? December 2026 | InSnaps",
+    "seoTitle": "Is the US at War With Iran Right Now? January 2027 | InSnaps",
     "h1": "Is the US at War With Iran? Where It Stands Now",
     "region": "Middle East",
     "status": "No Settlement, Attacks at Sea",
@@ -2027,11 +2035,19 @@
       "Israel",
       "Gulf States"
     ],
-    "summary": "In practice yes, but Congress never declared it. Where the US–Iran war stands on 30 December 2026: blockade, Strait of Hormuz map, talks, deaths and a timeline.",
+    "summary": "In practice yes, but Congress never declared it. Where the US–Iran war stands on 1 January 2027: blockade, Strait of Hormuz map, talks, deaths and a timeline.",
     "startYear": 2026,
     "deepLink": "insnaps://conflict/iran-tensions",
-    "reviewed": "30 December 2026",
+    "reviewed": "1 January 2027",
     "sources": [
+      [
+        "Gulf News, Trump weighs new strikes (1 January 2027)",
+        "https://gulfnews.com/world/mena/middle-east-war-trump-weighs-new-iran-strikes-blast-heard-in-riyadh-after-aerial-threat-alert-1.500801180"
+      ],
+      [
+        "The New York Times in The Seattle Times, Iran “ready for war” (31 December 2026)",
+        "https://www.seattletimes.com/nation-world/iran-ready-for-war-foreign-minister-says-as-u-s-considers-strikes/"
+      ],
       [
         "Reuters via The Hindu, Iran and direct talks (28 December 2026)",
         "https://www.thehindu.com/news/international/iran-says-it-received-message-from-us-on-direct-talks/article71864544.ece"
@@ -2877,9 +2893,13 @@
     "summary": "The US struck Havana on 28 December 2026. What was hit, why, what Cuba says, whether Congress approved it, casualties and a dated timeline.",
     "startYear": 2026,
     "deepLink": "insnaps://conflict/us-cuba",
-    "reviewed": "31 December 2026",
+    "reviewed": "1 January 2027",
     "detail": "us-cuba.html",
     "sources": [
+      [
+        "AP via WSLS, Cuba on a possible dialogue (31 December 2026)",
+        "https://www.wsls.com/news/world/2026/12/31/cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+      ],
       [
         "Air Journal, US and European flight advice (30 December 2026)",
         "https://www.air-journal.fr/en/2026-12-30-cuba-the-faa-reopens-its-airspace-to-us-airlines-except-in-the-east-whilst-easa-maintains-its-alert-5286312.html"

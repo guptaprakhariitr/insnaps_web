@@ -33,7 +33,7 @@ On 31 December 2026 we sent the main request that InSnaps sends when you follow 
 | Portugal | 82 | 56 | 33 | Portuguese |
 | Italy | 99 | 70 | 68 | Italian |
 
-One search returns about 100 stories at most, and it was a holiday week. A few stories only mention the country or a thing with the same name. The page [news app by country](/answers/news-app-by-country/) has all 80 countries, with prices.
+One search returns little more than 100 stories, and it was a holiday week. A few stories only mention the country or a thing with the same name. The page [news app by country](/answers/news-app-by-country/) has all 80 countries, with prices.
 
 ## How do you set up InSnaps when you live abroad?
 

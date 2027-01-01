@@ -100,7 +100,7 @@ It was a holiday week. A name can also bring a story that only mentions the coun
 {chr(10).join(secs)}
 ## Which countries had the most news in English?
 
-{top[0]['name'][0].upper() + top[0]['name'][1:]} had {top[0]['topic']} stories, {top[1]['name']} {top[1]['topic']} and {top[2]['name']} {top[2]['topic']}. One search returns about 100 stories at most, so the largest countries have more than the table shows. The fewest were in {low['name']}, with {low['topic']}.
+{top[0]['name'][0].upper() + top[0]['name'][1:]} had {top[0]['topic']} stories, {top[1]['name']} {top[1]['topic']} and {top[2]['name']} {top[2]['topic']}. One search returns little more than 100 stories, so the largest countries have more than the table shows. The fewest were in {low['name']}, with {low['topic']}.
 
 We counted local news separately. In the {len(tn)} countries where we counted a town, half of the towns had {tmed} or more stories in their local feed in a week. For more places, see [local news by town](/answers/local-news-by-town/).
 

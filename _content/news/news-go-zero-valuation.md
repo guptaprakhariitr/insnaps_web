@@ -2,16 +2,16 @@
 slug: go-zero-valuation
 section: companies
 title: Go Zero valuation: Rs 600 crore, and the buyer is taking a loan
-search_title: Go Zero Valuation, Revenue and Founder: The Rs 600 Crore Deal
+search_title: Go Zero Valuation, Revenue, Founder: The Rs 600 Crore Deal
 dateline: Mumbai
 published: 29 December 2026
-summary: Go Zero is valued at Rs 600 crore on FY26 turnover of Rs 103 crore. Kwality Wall's is buying 63.67% and has approved a one-year loan to pay for it.
+summary: Go Zero is valued at Rs 600 crore on FY26 turnover of Rs 103 crore. Kwality Wall's is buying 63.67% and signed the deal on 16 December 2026. On 29 December its board approved a one-year loan of up to $49 million to pay for it.
 image: news/assets/go-zero-valuation-hero.webp
 image_alt: A hand holding a bitten Magnum ice cream bar against a blue sky
 image_credit: A Magnum bar. The Magnum Ice Cream Company controls Kwality Wall's (India), the buyer of Go Zero. Photo: Bru-nO / Pixabay, via Wikimedia Commons, CC0
 about_name: Go Zero
 about_url: https://www.letsgozero.in/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Indian ice cream brand with no added sugar, owned by SKKY Desserts Private Limited, founded in 2022 by Kiran Shah and sold mainly through quick-commerce apps.
 founders: Kiran Shah

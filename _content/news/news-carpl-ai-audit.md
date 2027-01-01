@@ -5,13 +5,13 @@ title: CARPL sells the tools to check whether medical AI works. Its own FDA clea
 search_title: CARPL.ai Funding, Founder and What Its FDA Clearance Covers
 dateline: New Delhi
 published: 23 August 2026
-summary: CARPL.ai raised $10 million led by the IFC in July 2026 to run a platform that validates and monitors other companies' radiology AI. Its own FDA clearance is for image management, and carries no diagnostic performance claim.
+summary: CARPL.ai raised $10 million led by the IFC in July 2026 to run a platform that validates and monitors other companies' radiology AI. Its own FDA clearance is for image management, and carries no claim about how well any AI finds disease.
 image: news/assets/carpl-ai-audit-hero.webp
 image_alt: CARPL.ai product interface showing radiology AI overlays and a model monitoring dashboard
 image_credit: CARPL's own product graphic, showing AI overlays on chest imaging and a model-performance dashboard. Image: CARPL.ai
 about_name: CARPL.ai
 about_url: https://carpl.ai/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Delhi radiology AI platform company that lets hospitals discover, validate, deploy and monitor third-party medical imaging algorithms, incorporated in 2018 and founded by Dr Vidur Mahajan.
 founders: Vidur Mahajan; Harsh Mahajan

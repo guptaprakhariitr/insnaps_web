@@ -1,4 +1,4 @@
-# How Do You Get a Daily News Briefing That Isn't Overwhelming?
+# How Do You Get a Daily News Briefing That Doesn't Overwhelm?
 
 _Published 24 December 2026 · Updated 30 December 2026_
 
@@ -90,7 +90,7 @@ You can also switch on Daily news briefings in Settings: [short round-ups of top
   "@graph": [
     {
       "@type": "Article",
-      "headline": "How Do You Get a Daily News Briefing That Isn't Overwhelming?",
+      "headline": "How Do You Get a Daily News Briefing That Doesn't Overwhelm?",
       "description": "What makes a news briefing too much, which kind suits you, a pattern for ten stories, and how to build your own briefing in ten minutes.",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-30"

@@ -73,6 +73,8 @@ Yes, in the subscription settings of the App Store or of Google Play. You keep P
 - InSnaps free plan, Pro and free trial: https://insnaps.app/pro/
 - InSnaps on the App Store: https://apps.apple.com/us/app/insnaps-read-share-world-news/id6762338049
 - InSnaps on Google Play: https://play.google.com/store/apps/details?id=com.prakshaappthree.appthree
+- Apple, how to cancel a subscription (24 hours before a trial ends): https://support.apple.com/en-us/118428
+- Google Play Help, how to cancel a subscription: https://support.google.com/googleplay/answer/7018481
 
 ## Structured Data (JSON-LD)
 

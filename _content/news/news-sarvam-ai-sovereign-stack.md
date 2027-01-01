@@ -5,13 +5,13 @@ title: Sarvam took the government's compute and gave the weights away
 search_title: Sarvam AI Valuation, Founders and Open Models Explained
 dateline: Bengaluru
 published: 22 August 2026
-summary: Sarvam AI reached a $1.5 billion valuation in June 2026 on a $234 million Series B led by HCLTech, four months after open-sourcing two foundation models trained on IndiaAI Mission compute under Apache 2.0.
+summary: Sarvam AI reached a $1.5 billion valuation in June 2026 on a $234 million Series B led by HCLTech, four months after open-sourcing two foundation models trained on IndiaAI Mission compute under Apache 2.0. Anyone can download the weights and use them commercially.
 image: news/assets/sarvam-ai-sovereign-stack-hero.webp
 image_alt: Sarvam AI Series B announcement graphic reading "Announcing Series B, $300 Million"
 image_credit: Sarvam's own announcement graphic for the round. Image: Sarvam AI
 about_name: Sarvam AI
 about_url: https://www.sarvam.ai/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Bengaluru AI company building multilingual foundation models and voice systems for Indian languages, founded in 2023 by Vivek Raghavan and Pratyush Kumar, and selected under the IndiaAI Mission to build a sovereign foundation model.
 about_same: https://en.wikipedia.org/wiki/Sarvam_AI

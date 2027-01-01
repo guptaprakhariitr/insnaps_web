@@ -99,7 +99,7 @@
 <div class="container">
 
 <h1>Privacy Policy</h1>
-<p class="subtitle">InSnaps &mdash; Last updated: December 31, 2026</p>
+<p class="subtitle">InSnaps &mdash; Last updated: January 1, 2027</p>
 
 <p>InSnaps ("the App", "we", "us", or "our") is a geopolitics and world news aggregator developed by Renu Gupta. This Privacy Policy explains what information we collect, how we use it, and your choices regarding your data.</p>
 
@@ -119,6 +119,7 @@
 </ul>
 <p>On iPhone and iPad you can also use Sign in with Apple. We then receive your Apple user ID, your email address and, if you share it, your name. If you choose "Hide My Email", we receive a relay address from Apple instead of your real email address.</p>
 <p>You can use the App, and buy InSnaps Pro, without signing in. Sign in to sync your preferences and saved articles, to use Pro on devices with a different store account (for example iPhone and Android), and to apply for Creator Pro.</p>
+<p><strong>If you apply for Creator Pro</strong> (you must be signed in), we also receive the name you enter, the social media accounts you list, your reason for applying, your account email address and user ID, and the date. We store the application in Firebase Firestore and use it to decide on the application.</p>
 
 <h3>b) Information collected automatically</h3>
 
@@ -129,7 +130,7 @@
         <th>Stored Where</th>
     </tr>
     <tr>
-        <td>App usage analytics (screens viewed, features used, session duration)</td>
+        <td>App usage analytics (screens viewed, features used, session duration, your selected country, and the first 40 characters of text you type in the publisher search)</td>
         <td>Improve the app experience</td>
         <td>Firebase Analytics (Google)</td>
     </tr>
@@ -156,7 +157,7 @@
     <tr>
         <td>Approximate location (city-level), only if you allow location access during onboarding</td>
         <td>Detect and save your city/country once to personalize your initial feed and local notifications</td>
-        <td>Saved as preference on device + Firebase Firestore (if signed in)</td>
+        <td>Saved as preference on device + Firebase Firestore (if signed in). To find the city name, your coordinates may be sent to a map service (see section 4)</td>
     </tr>
 </table>
 
@@ -176,7 +177,7 @@
     <li><strong>Premium subscriptions:</strong> To verify your subscription status and manage your Pro features.</li>
     <li><strong>Personalization:</strong> To save your language preference, theme, notification settings, and country selection.</li>
     <li><strong>Location during onboarding (optional):</strong> If you grant location permission, we use it one time during onboarding to identify your city/country and set your local content defaults. We do not continuously track your location in the background.</li>
-    <li><strong>Analytics:</strong> To understand how the App is used and improve it. Analytics data is aggregated and not used to identify individual users.</li>
+    <li><strong>Analytics:</strong> To understand how the App is used and improve it. Analytics data is linked to a random app-instance ID. We do not send your name, email address or account ID with it.</li>
     <li><strong>Advertising:</strong> To display ads via Google AdMob. Pro subscribers see no ads.</li>
     <li><strong>Notifications:</strong> To send you news notifications. Daily briefings are scheduled on your device at fixed times. News alerts, when we send them, come through Firebase Cloud Messaging, which gives your device a push token. If you sign in, we store this token, your platform (iOS or Android) and the time of the update with your account. If you do not sign in, we do not store it in our database; only your device and Google Firebase hold it.</li>
 </ul>
@@ -185,7 +186,8 @@
 <ul>
     <li><strong>Firebase Firestore</strong> (Google Cloud): Stores user profiles, premium status, and preferences for signed-in users. Data is encrypted in transit and at rest.</li>
     <li><strong>Local device storage</strong> (SharedPreferences, SQLite): Stores cached articles, preferences, and engagement stats. This data stays on your device unless you sign in.</li>
-    <li>We do <strong>not</strong> operate our own backend servers for user data. All cloud storage is through Google Firebase.</li>
+    <li>We do <strong>not</strong> operate our own backend servers for user data. All cloud storage of user data is through Google Firebase.</li>
+    <li><strong>Our news feed service</strong> (hosted on Cloudflare, Vercel and Netlify) receives your chosen city, country, language and news settings with each request. The App can send the same request to more than one of these hosts. The App does not send your name, email address or account ID with these requests.</li>
 </ul>
 
 <h2>4. Third-Party Services</h2>
@@ -218,6 +220,21 @@
         <td><a href="https://policies.google.com/technologies/ads" target="_blank">policies.google.com/technologies/ads</a></td>
     </tr>
     <tr>
+        <td>BigDataCloud</td>
+        <td>Turns your coordinates into a city name, only if you allow location access. On iPhone, iPad and Android, the device first uses the location service of Apple or Google. If that fails, and always on Mac, the App sends the coordinates to BigDataCloud</td>
+        <td><a href="https://www.bigdatacloud.com/privacy-and-cookie-policy" target="_blank">bigdatacloud.com/privacy-and-cookie-policy</a></td>
+    </tr>
+    <tr>
+        <td>OpenStreetMap (Nominatim)</td>
+        <td>Finds your town when you type its name during setup</td>
+        <td><a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank">osmfoundation.org/wiki/Privacy_Policy</a></td>
+    </tr>
+    <tr>
+        <td>Google News, Google Trends, Google Search suggestions and YouTube</td>
+        <td>Finds news, trends and videos for your city, state, country and topics, and suggests topics while you type</td>
+        <td><a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
+    </tr>
+    <tr>
         <td>Apple App Store / Google Play Store</td>
         <td>In-app purchases</td>
         <td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a> / <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></td>
@@ -237,7 +254,10 @@
 </div>
 <p>Your data may be shared only in these circumstances:</p>
 <ul>
-    <li><strong>With Google:</strong> As part of Firebase and AdMob services described above.</li>
+    <li><strong>With Google:</strong> As part of the Google services described above (Firebase, sign-in, AdMob, and the news, trend, video and topic searches).</li>
+    <li><strong>With map services:</strong> Apple or Google (through your device) and BigDataCloud can receive your coordinates, and OpenStreetMap receives the town name you type, as described in section 4. The App does not send your name, email address or account ID with these requests.</li>
+    <li><strong>With hosting providers:</strong> Cloudflare, Vercel and Netlify run our news feed service and process the requests described in section 3.</li>
+    <li><strong>With news sources:</strong> The App also loads articles, pictures and data directly from publishers and public data services. As with any internet connection, these companies, and the services named above, can see your IP address.</li>
     <li><strong>Legal requirements:</strong> If required by law, court order, or governmental authority.</li>
     <li><strong>Safety:</strong> To protect the rights, property, or safety of our users or the public.</li>
 </ul>
@@ -264,7 +284,7 @@
 </ul>
 
 <h2>10. International Users</h2>
-<p>Your data is processed and stored on Google Firebase servers, which may be located outside your country of residence. By using the App, you consent to the transfer of your information to these servers. Google Firebase complies with applicable data protection regulations including GDPR.</p>
+<p>Your data is processed on Google Firebase servers and by the other services named in sections 3 and 4, which may be located outside your country of residence. By using the App, you consent to the transfer of your information to these servers. Google Firebase complies with applicable data protection regulations including GDPR.</p>
 
 <h2>11. Changes to This Policy</h2>
 <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. We encourage you to review this policy periodically. Continued use of the App after changes constitutes acceptance of the updated policy.</p>

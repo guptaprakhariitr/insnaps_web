@@ -33,7 +33,7 @@ InSnaps brings these eight things together in one app, on iPhone, iPad, Mac and 
 We took the 79 countries and territories with the highest GDP per person (World Bank, 2025) for which the App Store returned a chart of news apps, plus Taiwan, which the World Bank does not list. On 31 December 2026 we did three things (some town counts are from the day before):
 
 1. **Stories in English.** We sent the main request that InSnaps sends when you follow a country as a topic. We counted each headline once, and only from the last 7 days. In the app, a topic shows up to 60 stories at a time and loads new ones when you open it again.
-2. **Local feed.** For 37 countries we also counted the stories that the local feed of the app returns for one town, in the language of the feed and, in most cases, with the name of the town in that language.
+2. **Local feed.** For 36 countries we also counted the stories that the local feed of the app returns for one town, in the language of the feed and, in most cases, with the name of the town in that language.
 3. **Price.** We read the monthly price of InSnaps Pro in the App Store of each country.
 
 It was a holiday week. A name can also bring a story that only mentions the country, or one about another thing with the same name: Palau is also the name of a hall in Barcelona. The table shows a town only for countries with their own news edition. A dash means that the table has no town count for that country. A zero means that the search returned no story on that day; follow the town as a topic instead. [Download all numbers as a CSV file](https://insnaps.app/answers/news-app-by-country/news-by-country.csv), and name InSnaps if you use them.
@@ -47,7 +47,7 @@ InSnaps gives you the local news in the language of the country and the wider st
 | Austria | German | 57 | Graz: 70 | €2.99 |
 | Belgium | French | 57 | Liège: 73 | €2.99 |
 | Cyprus | English (US edition) | 86 | – | €2.99 |
-| Denmark | Danish | 53 | Aarhus: 0 | DKK 29 |
+| Denmark | Danish | 53 | – | DKK 29 |
 | Finland | Finnish | 96 | Tampere: 71 | €2.99 |
 | France | French | 100 | Grenoble: 74 | €2.99 |
 | Germany | German | 97 | Heidelberg: 74 | €2.99 |
@@ -162,9 +162,9 @@ InSnaps gives island readers the world news in English, and the island itself as
 
 ## Which countries had the most news in English?
 
-The United States had 106 stories, Israel 106 and Taiwan 104. One search returns about 100 stories at most, so the largest countries have more than the table shows. The fewest were in Nauru, with 2.
+The United States had 106 stories, Israel 106 and Taiwan 104. One search returns little more than 100 stories, so the largest countries have more than the table shows. The fewest were in Nauru, with 2.
 
-We counted local news separately. In the 37 countries where we counted a town, half of the towns had 70 or more stories in their local feed in a week. For more places, see [local news by town](/answers/local-news-by-town/).
+We counted local news separately. In the 36 countries where we counted a town, half of the towns had 70 or more stories in their local feed in a week. For more places, see [local news by town](/answers/local-news-by-town/).
 
 ## How do you set InSnaps up for your country?
 

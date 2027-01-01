@@ -128,8 +128,8 @@
    "topic": 53,
    "topic_day": 13,
    "publishers": 44,
-   "town": "Aarhus",
-   "town_week": 0,
+   "town": null,
+   "town_week": null,
    "month": "DKK 29"
   },
   {

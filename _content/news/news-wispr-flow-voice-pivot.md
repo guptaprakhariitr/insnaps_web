@@ -5,13 +5,13 @@ title: Wispr spent three years on a wristband that read silent speech. The test 
 search_title: Wispr Flow Valuation and Funding: $2 Billion, ARR Not Disclosed
 dateline: San Francisco
 published: 22 August 2026
-summary: Wispr raised $280 million at a $2 billion valuation on 17 August 2026 for a dictation app that began life as scaffolding for the neural wristband it spent its first three years failing to ship.
+summary: Wispr raised $280 million at a $2 billion valuation on 17 August 2026 for a dictation app that began life as scaffolding for the neural wristband it spent its first three years failing to ship. Menlo Ventures led the round.
 image: news/assets/wispr-flow-voice-pivot-hero.webp
 image_alt: Wispr Flow Series B announcement graphic
 image_credit: Wispr's own graphic for its Series B. Image: Wispr Flow
 about_name: Wispr
 about_url: https://wisprflow.ai/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: San Francisco company behind Wispr Flow, a voice dictation tool that types into any application, founded in 2021 by Tanay Kothari and Sahaj Garg and originally built around a neural wristband for silent speech.
 founders: Tanay Kothari; Sahaj Garg

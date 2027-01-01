@@ -11,7 +11,7 @@ image_alt: Navi and Navi UPI branding with the app interface on a handset
 image_credit: Navi's own brand creative from its app store listing. Image: Navi
 about_name: Navi
 about_url: https://navi.com/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Bengaluru financial services group founded in 2018 by Flipkart co-founder Sachin Bansal, combining an NBFC lender, a UPI payments app, a mutual fund and a general insurer.
 founders: Sachin Bansal; Ankit Agarwal

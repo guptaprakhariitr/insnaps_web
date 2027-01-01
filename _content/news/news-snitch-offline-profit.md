@@ -2,7 +2,7 @@
 slug: snitch-offline-profit
 section: companies
 title: Snitch was an online brand. Its growth now comes from shops
-search_title: Snitch Valuation, FY26 Revenue and Profit: Shops Drive Growth
+search_title: Snitch Valuation, FY26 Revenue and Profit: Shops Lead
 dateline: Bengaluru
 published: 22 August 2026
 summary: Snitch reported FY26 revenue up about 80% to roughly Rs 900 crore and its first profitable year, with offline stores growing at about 75% year on year and a target of 300 outlets by the end of 2026.
@@ -11,7 +11,7 @@ image_alt: Siddharth Dungarwal presenting the Snitch range on Shark Tank India
 image_credit: Founder Siddharth Dungarwal pitching Snitch on Shark Tank India, the appearance that made the brand widely known. Photo: Shark Tank India / Sony LIV
 about_name: Snitch
 about_url: https://www.snitch.com/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Bengaluru men's fast-fashion brand founded in 2018 by Siddharth Dungarwal, selling online and through more than 100 own-brand stores across India.
 founders: Siddharth Dungarwal

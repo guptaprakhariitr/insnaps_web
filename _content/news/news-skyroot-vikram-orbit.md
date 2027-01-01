@@ -11,7 +11,7 @@ image_alt: Engineers working on carbon-composite rocket stages and a payload fai
 image_credit: Stage sections and a payload fairing inside Skyroot's integration hall in Hyderabad. This is a manufacturing facility, not a launch site. Photo: Skyroot Aerospace
 about_name: Skyroot Aerospace
 about_url: https://www.skyroot.in/
-disclosure: InSnaps has no commercial relationship with them.
+disclosure: InSnaps wrote it from public sources, which are named on this page.
 about_type: Organization
 about_desc: Hyderabad launch vehicle company founded in 2018 by two former ISRO engineers, and the first private Indian company to place a payload in orbit, with the Vikram-1 rocket in July 2026.
 founders: Pawan Kumar Chandana; Naga Bharath Daka
