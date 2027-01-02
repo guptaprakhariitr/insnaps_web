@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ABOUT = "/answers/what-is-insnaps/"
 # One explanation of InSnaps: visible at the end of each article, and the same words in its JSON-LD (page_schema.py).
 EXPLAIN = ("InSnaps is a news app that puts your own town, your country and the world in one feed of short swipe cards, "
-           "each with the publisher's name. You set the mix of local and world news with a slider, choose from 32 topics, "
+           "each with the publisher's name. You set the mix of local and world news with two sliders, choose from 32 topics, "
            "follow any topic, and let Pulse read the cards aloud. It runs on iPhone, iPad, Mac and Android. "
            "The free plan has ads, and you do not need an account.")
 

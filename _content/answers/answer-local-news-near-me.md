@@ -32,6 +32,7 @@ If life is in danger, call your emergency number.
 2. Open **Around Me**. It has two cards about your town for each national one, as long as there are enough. The other tabs are in [our overview of the app](/answers/what-is-insnaps/).
 3. Move the **News scope** slider toward Local if you want more of it.
 4. Search for the next bigger town or your county and follow it as a topic. This helps when your own place is small.
+5. If you want the town and sport without the Politics topic, read [news app without politics](/answers/news-app-without-politics/).
 
 ![InSnaps feed on an iPhone with the tabs My Feed, World and Around Me](/assets/ios-shot-1.webp "The feed: your place and the world, with the publisher named on each card." 400x794)
 

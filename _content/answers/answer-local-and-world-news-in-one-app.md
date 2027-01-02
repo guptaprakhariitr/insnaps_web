@@ -81,7 +81,7 @@ InSnaps is a good choice if you want to set the balance yourself. One slider mov
 A feed that sorts by popularity prefers stories that interest many people. A school in your town interests few people elsewhere, so its story falls behind. InSnaps gives local and national stories more weight for this reason.
 
 ### Can I decide how much world news versus local news I see?
-Yes, with the News scope slider in InSnaps. A second slider, Reading depth, goes from light reads to deep dives.
+Yes, with the News scope slider in InSnaps. A second slider, Reading depth, goes from light reads to deep dives. The same two sliders are on [the page about setting your town and the mix](/answers/google-news-alternative/).
 
 ### Does InSnaps cover cities outside the United States?
 Yes, you can name a town in any country. We tested towns in 15 countries. Here is [how to check your own city](https://insnaps.app/answers/news-app-that-covers-my-town/) in five minutes.

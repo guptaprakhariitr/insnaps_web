@@ -61,7 +61,7 @@ for n, c in enumerate(conflicts):
         with open(os.path.join('_content/conflicts', c['detail']), encoding='utf-8') as d:
             overview = d.read().strip()
     if c.get('reviewed'):
-        meta_note = 'Last reviewed ' + esc(c['reviewed'])
+        meta_note = 'Explainer reviewed ' + esc(c['reviewed']) + '. Latest reports update below.'
     if c.get('sources'):
         source_note = 'Sources: ' + '; '.join(f'<a href=\"{esc(u)}\" target=\"_blank\" rel=\"noopener\">{esc(t)}</a>' for t, u in c['sources']) + '.'
 
@@ -179,6 +179,14 @@ for n, c in enumerate(conflicts):
       </header>
 
       {overview}
+
+      <section class=\"conflict-detail conflict-live\" id=\"conflictLive\" data-slug=\"{esc(slug)}\" data-terms=\"{esc(' | '.join([slug.replace('-', ' '), c.get('title', '')] + list(c.get('parties') or [])))}\">
+        <h2>Latest reports</h2>
+        <p class=\"conflict-meta\">This list updates from the InSnaps feed. The explanation above does not follow each new strike. <span id=\"conflictLiveStamp\"></span></p>
+        <ul id=\"conflictLiveList\"><li>Loading the latest reports.</li></ul>
+        <p><a href=\"/t/{slug}/\">More reports on this conflict</a> &middot; <a href=\"/live/\">All live headlines</a></p>
+      </section>
+      <script defer src=\"/conflict-live.js\"></script>
 
       <section class=\"conflict-parties\">
         <h2>Key Parties</h2>

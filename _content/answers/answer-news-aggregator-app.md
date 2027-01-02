@@ -50,7 +50,7 @@ For the first time, more people in 48 markets get news from social media and vid
 ## FAQ
 
 ### What does news aggregator mean?
-A news aggregator collects news from many publishers and shows it in one place, usually with a headline, a short text and a link to the original article.
+A news aggregator collects news from many publishers and shows it in one place, usually with a headline, a short text and a link to the original article. If you also want to name your own town, read [how InSnaps sets the town and the local and world mix](/answers/google-news-alternative/).
 
 ### Is there a free news aggregator?
 Yes. InSnaps has a free plan with the full feed of local and world news, all 32 topic domains and a conflict map. It shows ads.

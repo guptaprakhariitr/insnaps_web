@@ -47,6 +47,11 @@
   text-decoration: none;
 }
 .conflict-follow:hover { background: var(--bg-card-hover, var(--bg-card)); }
+
+.conflict-live { margin: 1.5rem 0 2rem; }
+.conflict-live ul { margin: 0.75rem 0 0.5rem; padding-left: 1.2rem; }
+.conflict-live li { margin: 0.45rem 0; line-height: 1.45; }
+.conflict-live-meta { color: var(--fg-muted); font-size: 0.9rem; }
 .conflict-follow img { border-radius: 6px; }
 
 .conflict-status-row {

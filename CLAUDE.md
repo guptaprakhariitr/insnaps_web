@@ -79,7 +79,8 @@ reader-facing surface: site copy, buzz posts, JSON-LD, llms.txt.
 
 - **32 topic domains.** Not 41+.
 - **No store ratings or review counts.** There are none to cite.
-- **11 interface languages, English-only news content** — always stated together.
+- **Languages: menus in English only; the news follows the country** (from the app code, owner, 29 Dec 2026).
+  Never write "11 languages" or "English-only news".
 - Positioning: *global apps miss the local level, apps that track around you miss
   the world picture; InSnaps carries both.* Coverage reaches small towns, not
   just metros.
@@ -89,8 +90,8 @@ reader-facing surface: site copy, buzz posts, JSON-LD, llms.txt.
   is better, never list or link rivals, never call InSnaps early-stage, small or
   unreviewed, and write no "What it won't do" section. A rival's name appears
   only on a page whose search query holds that name.
-- Facts stay true. State once, neutrally, what a buyer must know: news in
-  English, the free-plan limits, and on the Ground News page that InSnaps does
+- Facts stay true. State once, neutrally, what a buyer must know: menus in
+  English only, the free-plan limits, and on the Ground News page that InSnaps does
   not score bias. Say "our app" once per page.
 - `_scripts/check_brand.py` checks these rules; a local `build.sh` stops if it fails.
 

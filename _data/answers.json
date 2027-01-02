@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:36:24.193333+00:00",
+  "generatedAt": "2027-01-02T09:44:55.831203+00:00",
   "pages": [
     {
       "slug": "apple-news-alternative",
@@ -30,6 +30,12 @@
       "title": "European News App: Europe News in English and Local",
       "target": "european news app",
       "description": "A European news app for your town, your country and the world. How to get Europe news in English, and our test of 10 towns. Free on iPhone and Android."
+    },
+    {
+      "slug": "google-news-alternative",
+      "title": "Google News Alternative: Your Town and the World",
+      "target": "google news alternative",
+      "description": "InSnaps is a Google News alternative when you want the news of your own town, your country and the world in one feed of short cards that you can swipe."
     },
     {
       "slug": "ground-news-alternative-cheaper",
@@ -144,6 +150,12 @@
       "title": "News App Without Ads: Your Options and Costs",
       "target": "news app without ads",
       "description": "InSnaps Pro is an ad-free news app for local and world news: $2.99 a month, $24.99 a year or once $149.99. The first week is free on monthly and yearly."
+    },
+    {
+      "slug": "news-app-without-politics",
+      "title": "News App Without Politics: Choose Your Topics",
+      "target": "news app without politics",
+      "description": "InSnaps lets you choose topics such as science, sport and your town, with world news in the same feed. Leave politics off when you do not want that topic."
     },
     {
       "slug": "news-app-without-subscription",
